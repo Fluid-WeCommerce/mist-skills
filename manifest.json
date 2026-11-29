@@ -1432,7 +1432,7 @@
       "path": "bots/data_insights_lead/v1.json",
       "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
       "files": {
-        "instructions.md": "20efafcc01c28aa4c29e8b75c16fdf77285eb46611614ea9d073554abd359a2d",
+        "instructions.md": "7dfdd06e65c6b84aad75076b28c3f1fc1e5d00a3a7483d5584f16b643417e68d",
         "persona.md": "cb4dba7eee0194d6181aaa5889afcf679ca7e6fac1b86e7d4666356c3574b438"
       },
       "updated_at": "2026-11-29T00:00:00Z"
