@@ -1425,6 +1425,17 @@
         "persona.md": "fff8e29da276afd93200f312230cec73f6ade578bff587aba2281e03f57663fd"
       },
       "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "events_lead",
+      "version": 1,
+      "path": "bots/events_lead/v1.json",
+      "sha256": "eb3e50f768bb3453e27d52485207cee40aa977d9da9bd1327c65dfacd42a169d",
+      "files": {
+        "instructions.md": "5463f759e40401024b2f86e70bdf6caaa8291ad1ba48fda3bbee863254521e01",
+        "persona.md": "3bdc78bdacd1a18a754f1661e30888662f8ba49e7330f856e96bdebb115eed41"
+      },
+      "updated_at": "2026-11-30T00:00:00Z"
     }
   ]
 }

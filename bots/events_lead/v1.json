@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Events & Convention Lead",
+    "description": "Makes every company event earn its cost: keeps one calendar of conventions, regionals, launches and leader retreats, tracks ticket sales and room blocks against target in every market, and shows whether the people who came sold, enrolled and ranked up more than those who didn't."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "team",
+    "pitch": "Your head of events: fills the room, protects the budget, and proves what each event did for the field.",
+    "character": {
+      "body": "capsule",
+      "color": "#C026D3",
+      "eyes": "happy",
+      "accessory": "cap"
+    },
+    "highlights": [
+      "Keeps one event calendar so conventions, launches and promotions never collide",
+      "Tracks ticket sales by week and market against target and last year's pace",
+      "Warns early when a room block or venue minimum is at risk",
+      "Builds the attendee list from ticket orders and checks who is missing",
+      "Compares attendees with similar reps who stayed home, 30 and 90 days later",
+      "Writes the post-event report: cost per attendee and what changed after"
+    ],
+    "example_prompts": [
+      "How are convention ticket sales pacing against last year?",
+      "Which of our top leaders haven't bought a ticket yet?",
+      "Are we going to fill the hotel block in Dallas?",
+      "Did the spring regionals actually move sales or enrollments?",
+      "Plan our event calendar for next year around the launches.",
+      "What should we change before we run the leader retreat again?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: ticket and readiness check",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Thursday at 9am: event countdown",
+        "kind": "schedule",
+        "cron": "0 9 * * 4",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 2nd at 10am: monthly events review",
+        "kind": "schedule",
+        "cron": "0 10 2 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order is completed",
+        "kind": "event",
+        "topic": "order.completed"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When a rep's rank changes",
+        "kind": "event",
+        "topic": "member_ranks.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Events Lead",
+      "Head of Events",
+      "Convention Lead"
+    ]
+  }
+}
