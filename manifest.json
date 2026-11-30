@@ -798,6 +798,15 @@
       "updated_at": "2026-11-17T12:00:00Z"
     },
     {
+      "slug": "marketing/ai-assistant-traffic",
+      "name": "AI assistant traffic",
+      "description": "Show how many visitors ChatGPT, Perplexity, Claude, Gemini, Copilot and other AI assistants sent to the store, whether they bought, how they compare with Google and every other source, and which AI hosts the report cannot see.",
+      "category": "marketing",
+      "icon": "message-square-text",
+      "path": "marketing/ai-assistant-traffic.md",
+      "updated_at": "2026-11-30T12:00:00Z"
+    },
+    {
       "slug": "finance/points-liability-report",
       "name": "Reward points liability report",
       "description": "Close the month on reward points \u2014 what customers earned, spent and got back on refunds, what the unspent balance is worth in each currency, and which markets or refunds need fixing before the books close.",
