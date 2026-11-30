@@ -47,6 +47,15 @@
       "updated_at": "2026-11-14T12:00:00Z"
     },
     {
+      "slug": "finance/stuck-refunds",
+      "name": "Stuck refunds",
+      "description": "Find refunds customers are still waiting for — ones the payment provider accepted but never settled, ones paid out but never recorded in Fluid, and ones that failed with no retry — age them, draft a note for each waiting customer, and retry a failed refund only when you approve it.",
+      "category": "finance",
+      "icon": "hourglass",
+      "path": "finance/stuck-refunds.md",
+      "updated_at": "2026-11-30T12:00:00Z"
+    },
+    {
       "slug": "themes/scrape-into-theme",
       "name": "Scrape a URL into the active theme",
       "description": "Fetch a page, extract its layout and copy, scaffold a matching Fluid theme section.",
