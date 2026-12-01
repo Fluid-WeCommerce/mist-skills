@@ -14,7 +14,7 @@ In the active theme project, build every storefront link with the shared credit 
 
 Storefront pages are cached once and served to every visitor, so the page itself never names a rep. Rails renders its links as `/home/...` (`{{ product.url }}`, `{{ collection.url }}`, `{{ company.shop_page_url }}`, menu `item.url`). In the browser, FairShare swaps the leading `home` of the page's links for the rep the visit came in with, so `/home/products/x` becomes `/<rep>/products/x` and a copied address keeps the rep's credit. A visit without a rep keeps `/home/...`.
 
-So the rules are:
+These rules cover only links to the store's own Fluid storefront pages. Links to other websites keep their full `https://` address and are never rewritten. So the rules are:
 
 - **Prefer the drop or helper URL** when one exists: `{{ product.url }}`, `{{ collection.url }}`, `{{ enrollment_pack.url }}`, `{{ post.url }}`, `{{ company.shop_page_url }}`, `{{ company.join_page_url }}`, menu `{{ item.url }}`. They already render `/home/...`.
 - **Otherwise write `/home/...`** as a path on the store's own host: `href="/home/shop"`, `"url": "/home/enrollments/affiliate-enrollment"`.
@@ -47,7 +47,7 @@ So the rules are:
    - `<a href="{{ company.home_page_url }}" class="logo">` → `<a href="/home" class="logo">`
    - `{% assign logo_link = company.home_page_url | append: affiliate_guid %}` → `{% assign logo_link = '/home' %}`
 
-5. **Absolute links to the store's own host** — `https://<subdomain>.fluid.app/...` or the company's custom domain, pointing at a storefront path → the relative `/home/...` path. FairShare only rewrites links on the page's own host, and a store can be served from more than one host:
+5. **Absolute links to the store's own host** — only `https://<subdomain>.fluid.app/...` or the company's own custom domain, pointing at a Fluid storefront path → the relative `/home/...` path. Never turn a link to another website into a path. FairShare only rewrites links on the page's own host, and a store can be served from more than one host:
    - `https://acme.fluid.app/shop` → `/home/shop`
    - `https://acme.fluid.app/home/products/x` → `/home/products/x`
 
@@ -61,7 +61,7 @@ So the rules are:
 - **`data-fluid-affiliate-href="my_site_url"`** and the `<fluid-affiliate-*>` elements. They link to or show the rep through FairShare on purpose.
 - **`{{ username }}` outside a URL**, for example in text. Prefer `<fluid-affiliate-name>` for names, but this skill only fixes links.
 - **JS/SDK field names and property reads.** The parameter key `share_guid:` in `FairShareSDK.lookupAffiliate({ share_guid: ... })` and property access like `newAffiliateData.share_guid` are API contract names.
-- **External URLs on other domains**, asset/CDN paths, anchor links (`#...`), `mailto:`/`tel:` links.
+- **External URLs on other domains**: they keep their full `https://` address, even when the path contains `/home/` or `/shop`. Also leave asset/CDN paths, anchor links (`#...`), `mailto:`/`tel:` links.
 - **Code comments describing URL shapes** — documentation, not links.
 
 # Process
