@@ -762,6 +762,15 @@
       "updated_at": "2026-11-13T12:45:00Z"
     },
     {
+      "slug": "compliance/product-recall",
+      "name": "Product recall",
+      "description": "Run a product recall or safety hold \u2014 list every customer who bought the affected product in the window (narrowed by warehouse, ship dates and country), every autoship, kit and unshipped order that still holds it, stop sales and pause autoships only with approval, send the recall notice the user approves, and re-run to show who has been reached.",
+      "category": "compliance",
+      "icon": "siren",
+      "path": "compliance/product-recall.md",
+      "updated_at": "2026-12-01T12:00:00Z"
+    },
+    {
       "slug": "sales/orphaned-customer-handoff",
       "name": "Orphaned customer handoff",
       "description": "Find customers still credited to reps who have left or gone inactive, rank them by what they spend and their active autoships, pick an active rep to look after each group under your policy, and reassign only what you approve.",
