@@ -22,7 +22,7 @@ The point of a theme is that the _company_ can edit it without touching code. An
   <h2 style="font-size:48px;color:white;">Our Bestsellers</h2>
   <p>Browse this season's most popular picks.</p>
   <img src="https://cdn.example.com/static/banner.jpg" alt="Banner" />
-  <a href="/shop?sort=popular" class="btn">Shop now</a>
+  <a href="/home/shop?sort=popular" class="btn">Shop now</a>
 </section>
 ```
 
@@ -42,7 +42,7 @@ Every one of those values — background, padding, heading text, body text, imag
     { "type": "color",            "id": "text_color",    "label": "Text color",      "default": "#ffffff" },
     { "type": "padding",          "id": "section_pad",   "label": "Section padding" },
     { "type": "text",             "id": "cta_label",     "label": "Button label",    "default": "Shop now" },
-    { "type": "url",              "id": "cta_url",       "label": "Button link",     "default": "/shop?sort=popular" },
+    { "type": "url",              "id": "cta_url",       "label": "Button link",     "default": "/home/shop?sort=popular" },
     { "type": "checkbox",         "id": "show_cta",      "label": "Show button",     "default": true }
   ]
 }
