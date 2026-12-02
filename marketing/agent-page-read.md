@@ -14,14 +14,15 @@ This skill fetches {{company.name}}'s product pages as plain pages and reports w
 
 1. **Pick the products.**
    - `fluid_api("/api/v202604/products?country=<ISO>&page[limit]=25", "GET")` - the public catalog, live products only. Use the store's main country unless the user names one. If the user names products, check those first and say so.
-   - Choose up to 12: the first 8 listed, plus up to 4 with more than one variant or a subscription plan. Keep each product's `title`, `canonical_url`, price, stock (`available`) and variant option values from the API. These are the reference values.
+   - Choose up to 12: the first 8 listed, plus up to 4 with `has_subscription_plans` true. Keep each product's `title`, `slug`, `canonical_url`, `pricing.price` and `in_stock` from the index. These are the reference values. The index has no variants.
+   - For each chosen product, `fluid_api("/api/v202604/products/<slug>?country=<ISO>", "GET")` and keep the variant `title` values (for example "12 oz") and each variant's `buyable` flag from `variants[].variant_countries.<ISO>`.
    - If the store has no live products, say so and stop.
 2. **Fetch each page without running scripts.** `web_fetch` the product's `canonical_url`. Record the status. If the response redirects to another host, note it and read the final page. If the fetch tool returns rendered text rather than the raw page, say that in **Not checked**.
 3. **Compare the page with the API.** For each page, flag:
    - **No price in the page:** the price from step 1 does not appear in the page text, or only a placeholder or zero appears.
    - **Wrong price:** a price appears but differs from the API price for the country. Agents notice mismatches.
-   - **No stock state:** the page does not say in stock or out of stock, or says in stock for a product with zero units available.
-   - **Options hidden:** the API lists variants with option values (size, colour) and the page text names none of them.
+   - **No stock state:** the page does not say in stock or out of stock, or says in stock for a product with `in_stock` false.
+   - **Options hidden:** the product has more than one variant and the page text names none of the variant titles.
    - **Thin or missing title:** the page title or main heading does not contain the product title.
    - **No structured data:** the page carries no product block in `application/ld+json` with `name`, `offers` and `price`. Present or missing is enough; do not grade its content beyond price and availability matching the API.
    - **Page fails:** a non-200 final status, an empty body, or a sign-in or cookie wall instead of the product.
