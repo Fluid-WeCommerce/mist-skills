@@ -136,7 +136,7 @@ Any reference to an external CDN URL, hardcoded path, or `https://cdn.example.co
 | `<link rel="stylesheet" href="/some-static.css">`                                | `blocker` | `{{ 'some-static.css' \| asset_url \| stylesheet_tag }}`.                                                                                    |
 | `<script src="https://unpkg.com/some-lib"></script>` (third-party library)       | `should`  | Vendor it into `assets/` and reference via `asset_url`. unpkg/jsDelivr can go down and you have no control over what loads.                  |
 | Image URL hardcoded in CSS (`background-image: url(/assets/x.png)`)              | `should`  | Move the rule into Liquid where `asset_url` is available, or pre-process the CSS, or use a CSS variable injected via inline `<style>` block. |
-| Hardcoded route paths (`href="/products"`, `href="/cart"`)                       | `nit`     | Acceptable when they're well-known engine routes. Surface only if the route ever changes per company.                                        |
+| Storefront route without the credit (`href="/products/x"`, `href="/shop"`) or with a rep in it (`href="/{{ username }}/shop"`) | `should`  | Use the drop or helper URL (`{{ product.url }}`, `{{ company.shop_page_url }}`) or a literal `/home/...` path. A path with no credit drops the rep on click; `{{ username }}` renders a placeholder on cached pages. `/cart` is the exception: it never takes a credit. |
 
 **Why these matter:**
 
