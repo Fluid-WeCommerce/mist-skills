@@ -2116,7 +2116,7 @@ Both states are built from these documented primitives. The old `affiliate_setti
 | Rep's name / email / initials in text | `<fluid-affiliate-name>Fallback</fluid-affiliate-name>`, `<fluid-affiliate-email>`, `<fluid-affiliate-initials>` |
 | Rep avatar image | `<img data-fluid-affiliate-src="avatar" data-fluid-affiliate-alt="name" alt="" data-fluid-affiliate-show-if="avatar" style="display:none">` (never put an avatar URL in `src`) |
 | Link to the rep's site | `<a data-fluid-affiliate-href="my_site_url">` |
-| Rep username inside a URL | `href="/{{ username }}/shop"`. Anonymous visitors fall back to `home` |
+| A storefront link that should carry the rep | `href="{{ product.url }}"`, `href="{{ company.shop_page_url }}"`, or a literal `href="/home/shop"`. FairShare swaps the leading `home` for the visit's rep in the browser. Never put `{{ username }}` in a URL: on a cached page it renders the placeholder `__fluid_affiliate_username__` |
 | Show only when attributed | `data-fluid-affiliate-show-if="affiliate"` + `style="display:none"` (pre-hide to avoid a flash) |
 | Hide when attributed | `data-fluid-affiliate-hide-if="affiliate"` |
 | Signed-in rep check | `affiliate.logged_in_rep_for_store`, never `affiliate.name != blank` (that's a sentinel on cached pages) |
