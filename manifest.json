@@ -1425,6 +1425,17 @@
         "persona.md": "fff8e29da276afd93200f312230cec73f6ade578bff587aba2281e03f57663fd"
       },
       "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "security_lead",
+      "version": 1,
+      "path": "bots/security_lead/v1.json",
+      "sha256": "65318cf9d091beb03246ba4cf3bdf83ab26d4d37950f34105a7704a2e9b7da63",
+      "files": {
+        "instructions.md": "f16cc452acc9bc15b7e5f303c37e6140161892914d5720795cdb2f13a727866a",
+        "persona.md": "69587903f306cbe35435f82ea1534da73cdf76cb413c7d3151957bb04c5de6db"
+      },
+      "updated_at": "2026-12-02T12:00:00Z"
     }
   ]
 }
