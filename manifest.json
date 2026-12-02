@@ -662,11 +662,11 @@
     {
       "slug": "themes/affiliate-url-standardization",
       "name": "Affiliate URL standardization",
-      "description": "Rewrite every affiliate/storefront link in the active theme to the /{{username}}/ prefix \u2014 replacing affiliate_guid/share_guid outputs, hardcoded guid segments, and hardcoded \"home\" prefixes.",
+      "description": "Rewrite every storefront link in the active theme to the shared /home/ credit \u2014 replacing {{username}}, share_guid/affiliate_guid outputs, hardcoded guid segments, credit-less paths and absolute links to the store's own host.",
       "category": "themes",
       "icon": "link",
       "path": "themes/affiliate-url-standardization.md",
-      "updated_at": "2026-10-10T18:00:00Z"
+      "updated_at": "2026-12-01T23:30:00Z"
     },
     {
       "slug": "onboarding/brand-from-source",
