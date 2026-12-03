@@ -1425,6 +1425,17 @@
         "persona.md": "fff8e29da276afd93200f312230cec73f6ade578bff587aba2281e03f57663fd"
       },
       "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 1,
+      "path": "bots/marketplace_lead/v1.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "5a1b30d7848845d79f33906c59d34fb19efc5f808ceef1d9ed983ab3ecf50286",
+        "persona.md": "bf0458f3ae306a03753bc8faf99294af1dc14230244797bf5e50cb3b3995bb9a"
+      },
+      "updated_at": "2026-12-03T12:00:00Z"
     }
   ]
 }
