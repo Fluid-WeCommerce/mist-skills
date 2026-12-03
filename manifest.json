@@ -841,6 +841,15 @@
       "icon": "package-search",
       "path": "operations/autoship-stock-runway.md",
       "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "slug": "sales/tiktok-creator-credit",
+      "name": "TikTok creator credit",
+      "description": "Find TikTok Shop sales from creators Fluid couldn't match to a rep, work out which rep each creator is, and match only the ones you approve, so their open orders and every later sale credit the right person before the orders ship.",
+      "category": "sales",
+      "icon": "badge-check",
+      "path": "sales/tiktok-creator-credit.md",
+      "updated_at": "2026-12-03T12:00:00Z"
     }
   ],
   "workflows": [
