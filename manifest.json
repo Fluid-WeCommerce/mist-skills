@@ -1443,7 +1443,7 @@
       "path": "bots/developer/v5.json",
       "sha256": "356b552e1c1d07612518c0db3f22495cff47c075bdc3f835114c3e528c3ef1d6",
       "files": {
-        "instructions.md": "be5db23cc84362aa810a4b180ca1ee4e153f2678a4ad181f8c1fa16cd594e820",
+        "instructions.md": "020a07bb2c0deccc1f25b99582e0d162de9d1c70c67e706daabbb3d16169e5c7",
         "persona.md": "3413c96b30475a7c934c584edc10f9c15c99ffce2acf0681da2a50df3b41aa4c"
       },
       "updated_at": "2026-11-23T12:00:00Z"
@@ -1454,8 +1454,8 @@
       "path": "bots/qa_specialist/v9.json",
       "sha256": "b9efd5eeb3b13cf09d4e27802cf70409e1dfa985fa427fb3b513007fcbee2753",
       "files": {
-        "instructions.md": "59e62798706efbcd614ce8bbefedc6f7757abb72fca001966215810809fbe1da",
-        "persona.md": "3ee2d48cd3bf5921e08c7a021e9a3c27c97da1a7b1aeb06b79b382f5e376c7c7"
+        "instructions.md": "b0bc54eaae868b7344da7593c029d6afba7c8c05827a8d17138746f27ee81d1e",
+        "persona.md": "2b8aef2b4b34aac6445ae1861e493cd3093ba01fc3d24b136722032b1cec345b"
       },
       "updated_at": "2026-11-23T12:00:00Z"
     },
@@ -1465,7 +1465,7 @@
       "path": "bots/chief_of_staff/v6.json",
       "sha256": "e307d16f3a13bc86272b57bb37fc599f29c94d85ed8396e44b2db4002d05eeef",
       "files": {
-        "instructions.md": "be810f5311ef24aa40d4cb8fe482c89790c66d7da6ea0815511549ad26b32232",
+        "instructions.md": "387fbb8f0ae51293a557bcb5af94da03f74b1dbec1d450dcd0cc9e8cee351ca4",
         "persona.md": "5ed8b40acb5f5206bfa8ab3e29ba7ef25c8a9836b1ab7e7224ff166d3adb2ed6"
       },
       "updated_at": "2026-11-24T12:00:00Z"
@@ -1476,7 +1476,7 @@
       "path": "bots/moderator/v6.json",
       "sha256": "a90ca0382c77f4cab4de391bcba590533d0eddbe8770cf366f8716ac6f69eff0",
       "files": {
-        "instructions.md": "cf97d10adf402808a6dffc8953f39afc16282468ca384a706ae83fc74fddfee8",
+        "instructions.md": "a622a8c27c256ff1cd3fe8fab7bda7c9f1a5e8967442d69c4a9f3216e266466c",
         "persona.md": "40afcec37db0e48a7032af0db79a3a8758f979684a69ec84aab8113d37e6f07e"
       },
       "updated_at": "2026-11-28T12:00:00Z"
@@ -1487,7 +1487,7 @@
       "path": "bots/revenue_head/v9.json",
       "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
       "files": {
-        "instructions.md": "0d669029cbe2731ad9bdea9a28568cbb4f4462217c4db39b86fcbe29dc613af6",
+        "instructions.md": "e1b663abd80030efb615c1e4bfc01f4894939f5b75a6623d0ec4342ea416e15b",
         "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
       },
       "updated_at": "2026-11-24T12:00:00Z"
@@ -1531,7 +1531,7 @@
       "path": "bots/finance_controller/v2.json",
       "sha256": "0421a65e4a92ae659dfcb198f8669cc80af966d57d521a0fb41f6023c34a1b83",
       "files": {
-        "instructions.md": "d5d94e6de0a3e275a402878242d5a6962d6c9372e417607b955d20afad1c4873",
+        "instructions.md": "5c1ba852fbf0b09521f3ced5644c467c1ff7fc77061f654753b0f5145353a427",
         "persona.md": "d434856d1c5bf56f839f548a63f3f22d1d886420f4efde3a8bbe82b7f1e0777c"
       },
       "updated_at": "2026-11-25T12:00:00Z"
