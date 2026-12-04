@@ -841,6 +841,15 @@
       "icon": "package-search",
       "path": "operations/autoship-stock-runway.md",
       "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "slug": "operations/holiday-order-cutoffs",
+      "name": "Holiday order cutoffs",
+      "description": "Work out the last day customers and reps can order in each market and still get it by a holiday, from each warehouse's real handling time, its current backlog and the carriers' published deadlines, then hand over a dated cutoff calendar and ready-to-post wording for the storefront, the field and customers.",
+      "category": "operations",
+      "icon": "calendar-clock",
+      "path": "operations/holiday-order-cutoffs.md",
+      "updated_at": "2026-12-04T12:00:00Z"
     }
   ],
   "workflows": [
