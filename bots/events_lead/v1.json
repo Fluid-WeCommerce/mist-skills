@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Events & Convention Lead",
+    "description": "Runs your event program as a business: keeps one plan of conventions, retreats, regional rallies and launch events, keeps every listing correct for the right countries, tracks ticket sales against the goal in time to act, checks launches, offers, stage content and recognition are ready, follows up with guests and new reps, and reports what each event returned in new reps, sales, rank advances and reps who stayed."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "team",
+    "pitch": "Your head of events: conventions that sell out, launches that are ready on stage, and proof of what each event brought back.",
+    "character": {
+      "body": "capsule",
+      "color": "#9333EA",
+      "eyes": "happy",
+      "accessory": "cap"
+    },
+    "highlights": [
+      "Keeps one 12-month plan of every event with its goal, budget and dates",
+      "Keeps event listings correct and switches off past events still showing",
+      "Tracks ticket sales against the goal and last year, and names who hasn't registered",
+      "Checks launch products, event offers, stage content and recognition are ready",
+      "Follows up with guests, new reps and no-shows through their reps",
+      "Reports new reps, sales, rank advances and retention after each event, against its cost"
+    ],
+    "example_prompts": [
+      "Are convention ticket sales on pace compared with last year?",
+      "Which of our top leaders haven't bought a convention ticket yet?",
+      "Is everything ready for the product we're launching on stage?",
+      "Did our spring regional events bring in reps who stayed?",
+      "Which past events are still showing to reps as upcoming?",
+      "Give me a plan for next year's events with a goal for each one."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: weekly event update",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly event review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order is completed",
+        "kind": "event",
+        "topic": "order.completed"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When someone enrolls",
+        "kind": "event",
+        "topic": "enrollment.completed"
+      }
+    ],
+    "name_suggestions": [
+      "Events & Convention Lead",
+      "Head of Events",
+      "Convention Producer"
+    ]
+  }
+}
