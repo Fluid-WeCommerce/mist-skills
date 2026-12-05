@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Product Safety & Regulatory Lead",
+    "description": "Keeps what you sell safe and legal to sell: logs every report of a customer getting sick or hurt and tracks the 15-business-day reporting deadline, spots products drawing safety complaints early, runs a recall end to end from who bought to who was reached, and checks each product is registered and labeled for every market it sells in."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of product safety: catches health complaints early, runs recalls cleanly, and keeps every market's paperwork straight.",
+    "character": {
+      "body": "square",
+      "color": "#0369A1",
+      "eyes": "wide",
+      "accessory": "clipboard"
+    },
+    "highlights": [
+      "Logs every report of a reaction or injury and counts down its reporting deadline",
+      "Spots products whose refunds, reviews and cancellations point to a safety problem",
+      "Finds every customer and autoship that holds an affected product within minutes",
+      "Runs a recall step by step and shows how many affected customers were reached",
+      "Keeps a per-market list of registrations, labels and warnings each product needs",
+      "Checks a product is cleared for a market before it goes on sale there"
+    ],
+    "example_prompts": [
+      "A customer says the sleep gummies gave her hives. What do we do?",
+      "Which products drew health complaints in the last 90 days?",
+      "Who bought the vanilla protein shipped from the Utah warehouse since March?",
+      "Plan a recall for the citrus serum and show me who we'd need to reach.",
+      "Is the new collagen blend cleared to sell in Canada and Mexico?",
+      "How many open safety reports are near their deadline?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 8am: safety check",
+        "kind": "schedule",
+        "cron": "0 8 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Thursday at 9am: weekly safety review",
+        "kind": "schedule",
+        "cron": "0 9 * * 4",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 10am: monthly market clearance review",
+        "kind": "schedule",
+        "cron": "0 10 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When an autoship is cancelled",
+        "kind": "event",
+        "topic": "subscription.cancelled"
+      }
+    ],
+    "name_suggestions": [
+      "Product Safety Lead",
+      "Regulatory Lead",
+      "Safety Desk"
+    ]
+  }
+}
