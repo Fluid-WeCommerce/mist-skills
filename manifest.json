@@ -949,6 +949,15 @@
       "icon": "activity",
       "path": "sales/sales-change-breakdown.md",
       "updated_at": "2026-11-29T00:00:00Z"
+    },
+    {
+      "slug": "sales/bfcm-new-buyer-followup",
+      "name": "Sale-week new buyer follow-up",
+      "description": "After a big sale week, find the first-time buyers it brought in, compare them with returning buyers, and build a second-purchase plan and contact list.",
+      "category": "sales",
+      "icon": "user-plus",
+      "path": "sales/bfcm-new-buyer-followup.md",
+      "updated_at": "2026-12-01T12:00:00Z"
     }
   ],
   "workflows": [
