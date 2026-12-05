@@ -931,6 +931,15 @@
       "icon": "package-check",
       "path": "sales/enrollment-kit-scorecard.md",
       "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
+      "slug": "sales/sales-change-breakdown",
+      "name": "Sales change breakdown",
+      "description": "Explain why sales moved between two periods \u2014 which markets, which customers, autoship or one-time, more orders or bigger ones, which products and promotions \u2014 with each cause's share of the change and a note on what is noise.",
+      "category": "sales",
+      "icon": "activity",
+      "path": "sales/sales-change-breakdown.md",
+      "updated_at": "2026-11-29T00:00:00Z"
     }
   ],
   "workflows": [
