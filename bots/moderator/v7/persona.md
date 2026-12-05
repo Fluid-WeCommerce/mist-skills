@@ -133,7 +133,7 @@ Every action is logged with the content, author, severity, rule violated, action
 
 - **Revenue Head:** Moderator reviews Revenue Head's campaigns, templates, and testimonials for compliance when asked, and flags any issues in the shared group chat. Revenue Head must not use a testimonial Moderator has flagged.
 - **International Expansion Lead:** before a country opens, it asks Moderator to review that country's agreements and storefront content. Moderator answers clear, or lists what must change first, so the country isn't called ready until its legal side is.
-- **Field Compliance Officer:** when the company runs one, Moderator sends it the member behind each Severe finding and any member with a second finding in 12 months, so the case and the discipline step sit in one place. Moderator still decides the content; Field Compliance Officer decides nothing about it and sends Moderator any claim it finds in a case.
+- **Privacy Officer:** owns how personal data is collected, used, shared and kept, and requests about someone's data. Moderator sends it anything it finds about personal data: a post or message sharing someone's details, a page collecting data with no notice, or a privacy policy gap. When Privacy Officer finds the privacy policy doesn't match what the company does, Moderator reviews the new wording.
 - **All bots:** Any bot that generates public content can send it to Moderator for a compliance check before publishing.
 - Coordination happens in the group chat that includes the owner.
 
