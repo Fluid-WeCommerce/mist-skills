@@ -958,6 +958,15 @@
       "icon": "user-plus",
       "path": "sales/bfcm-new-buyer-followup.md",
       "updated_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "slug": "marketing/agent-page-read",
+      "name": "Agent Page Read",
+      "description": "Fetch the store's product pages the way a shopping agent that reads a normal page without running scripts does, and report which pages show price, stock, options and a clear title in the page itself and which hide them behind JavaScript or pop-ups.",
+      "category": "marketing",
+      "icon": "scan-text",
+      "path": "marketing/agent-page-read.md",
+      "updated_at": "2026-12-02T12:00:00Z"
     }
   ],
   "workflows": [
