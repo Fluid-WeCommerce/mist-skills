@@ -1794,6 +1794,28 @@
         "persona.md": "158c56b547efe4b46ad0252024f5202ff550e7193d0d10374989587718f6b62e"
       },
       "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "key": "brand_creative_lead",
+      "version": 1,
+      "path": "bots/brand_creative_lead/v1.json",
+      "sha256": "a30f56a11b060900ebf672f533ef700465196c56b01d4025e8032c26dbc682d5",
+      "files": {
+        "instructions.md": "94dc42435fb5f0af9f45a92eb7139ccbc2cf6c79e34d0ea4eb0914762a3151bc",
+        "persona.md": "e475f6d88901dfbd0086a7112424ec82ffb7a6003bfb41a3122f50f545e97cf5"
+      },
+      "updated_at": "2026-11-24T00:00:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 3,
+      "path": "bots/product_lifecycle_lead/v3.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "1743fb4bfad38885d46cb5c08e550dc494de0ee31d176442012bb87afa70fb2d",
+        "persona.md": "e1af233f2b6b8bbac833737578d0c4240df36c8dfaf36b94d51b9c25b03ceaf1"
+      },
+      "updated_at": "2026-11-24T00:00:00Z"
     }
   ]
 }
