@@ -861,6 +861,15 @@
       "updated_at": "2026-11-24T12:00:00Z"
     },
     {
+      "slug": "marketing/meta-catalog-coverage",
+      "name": "Meta catalog coverage",
+      "description": "Check which live products are in the store's Meta catalog and which are stuck, rejected or failed, so Muse and Instagram shoppers can find them, then retry the failed publishes you approve.",
+      "category": "marketing",
+      "icon": "store",
+      "path": "marketing/meta-catalog-coverage.md",
+      "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
       "slug": "operations/autoship-billing-days",
       "name": "Autoship billing days",
       "description": "Map which days of the month autoship renewals bill on, find the days that hurt (month-end dates that slip past the commission close, overloaded peaks, days that decline more), then design, preview and save blackout rules that move them, with your approval.",
