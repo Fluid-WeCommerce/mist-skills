@@ -834,6 +834,15 @@
       "updated_at": "2026-11-17T12:00:00Z"
     },
     {
+      "slug": "marketing/ai-assistant-traffic",
+      "name": "AI assistant traffic",
+      "description": "Show how many visitors ChatGPT, Perplexity, Claude, Gemini, Copilot and other AI assistants sent to the store, whether they bought, how they compare with Google and every other source, and which AI hosts the report cannot see.",
+      "category": "marketing",
+      "icon": "message-square-text",
+      "path": "marketing/ai-assistant-traffic.md",
+      "updated_at": "2026-11-30T12:00:00Z"
+    },
+    {
       "slug": "finance/points-liability-report",
       "name": "Reward points liability report",
       "description": "Close the month on reward points \u2014 what customers earned, spent and got back on refunds, what the unspent balance is worth in each currency, and which markets or refunds need fixing before the books close.",
@@ -931,6 +940,51 @@
       "icon": "package-check",
       "path": "sales/enrollment-kit-scorecard.md",
       "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
+      "slug": "sales/sales-change-breakdown",
+      "name": "Sales change breakdown",
+      "description": "Explain why sales moved between two periods \u2014 which markets, which customers, autoship or one-time, more orders or bigger ones, which products and promotions \u2014 with each cause's share of the change and a note on what is noise.",
+      "category": "sales",
+      "icon": "activity",
+      "path": "sales/sales-change-breakdown.md",
+      "updated_at": "2026-11-29T00:00:00Z"
+    },
+    {
+      "slug": "sales/bfcm-new-buyer-followup",
+      "name": "Sale-week new buyer follow-up",
+      "description": "After a big sale week, find the first-time buyers it brought in, compare them with returning buyers, and build a second-purchase plan and contact list.",
+      "category": "sales",
+      "icon": "user-plus",
+      "path": "sales/bfcm-new-buyer-followup.md",
+      "updated_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "slug": "marketing/agent-page-read",
+      "name": "Agent Page Read",
+      "description": "Fetch the store's product pages the way a shopping agent that reads a normal page without running scripts does, and report which pages show price, stock, options and a clear title in the page itself and which hide them behind JavaScript or pop-ups.",
+      "category": "marketing",
+      "icon": "scan-text",
+      "path": "marketing/agent-page-read.md",
+      "updated_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "slug": "sales/tiktok-creator-credit",
+      "name": "TikTok creator credit",
+      "description": "Find TikTok Shop sales from creators Fluid couldn't match to a rep, work out which rep each creator is, and match only the ones you approve, so their open orders and every later sale credit the right person before the orders ship.",
+      "category": "sales",
+      "icon": "badge-check",
+      "path": "sales/tiktok-creator-credit.md",
+      "updated_at": "2026-12-03T12:00:00Z"
+    },
+    {
+      "slug": "operations/holiday-order-cutoffs",
+      "name": "Holiday order cutoffs",
+      "description": "Work out the last day customers and reps can order in each market and still get it by a holiday, from each warehouse's real handling time, its current backlog and the carriers' published deadlines, then hand over a dated cutoff calendar and ready-to-post wording for the storefront, the field and customers.",
+      "category": "operations",
+      "icon": "calendar-clock",
+      "path": "operations/holiday-order-cutoffs.md",
+      "updated_at": "2026-12-04T12:00:00Z"
     }
   ],
   "workflows": [
@@ -1889,6 +1943,39 @@
         "persona.md": "cb4dba7eee0194d6181aaa5889afcf679ca7e6fac1b86e7d4666356c3574b438"
       },
       "updated_at": "2026-11-29T00:00:00Z"
+    },
+    {
+      "key": "product_safety_lead",
+      "version": 1,
+      "path": "bots/product_safety_lead/v1.json",
+      "sha256": "b441f97236a50306fea1fa3fa67a397b8da17b5707a38a0c8e3ebddb42147fa3",
+      "files": {
+        "instructions.md": "2a0bdbbd2931bc37fd9d61753c3c442fa682c891b6c6048796fba4c6ab71508a",
+        "persona.md": "93118e3cff8c0b487c8d82751e562f2c28a97eb69616fc4d9efd175e20d7e7a2"
+      },
+      "updated_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "key": "security_lead",
+      "version": 1,
+      "path": "bots/security_lead/v1.json",
+      "sha256": "65318cf9d091beb03246ba4cf3bdf83ab26d4d37950f34105a7704a2e9b7da63",
+      "files": {
+        "instructions.md": "f16cc452acc9bc15b7e5f303c37e6140161892914d5720795cdb2f13a727866a",
+        "persona.md": "69587903f306cbe35435f82ea1534da73cdf76cb413c7d3151957bb04c5de6db"
+      },
+      "updated_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 1,
+      "path": "bots/marketplace_lead/v1.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "5a1b30d7848845d79f33906c59d34fb19efc5f808ceef1d9ed983ab3ecf50286",
+        "persona.md": "bf0458f3ae306a03753bc8faf99294af1dc14230244797bf5e50cb3b3995bb9a"
+      },
+      "updated_at": "2026-12-03T12:00:00Z"
     },
     {
       "key": "field_compliance_officer",
