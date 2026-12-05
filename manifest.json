@@ -2009,6 +2009,39 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "events_lead",
+      "version": 1,
+      "path": "bots/events_lead/v1.json",
+      "sha256": "121cd72e5d674d0a4e445a5dfd40639b0e895d00e8ce827567debabeae56aad2",
+      "files": {
+        "instructions.md": "0c4644d97290714d3aa5962d2d52514e53204a3d37a86094ec270132e2d3ef00",
+        "persona.md": "7bb2e003e2caadb3433f1a1d3f6f0e0ff5078b638091dd56d5b0f224f77e36fd"
+      },
+      "updated_at": "2026-12-05T12:00:00Z"
+    },
+    {
+      "key": "field_communications_lead",
+      "version": 4,
+      "path": "bots/field_communications_lead/v4.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "5aafe9b6b36838e3e08a5ae86c363d5e0e04308aa4436e7cc6503f5e73923b24",
+        "persona.md": "155bc14105e3e304df28e8a6ee0d544b53600dbd314b3d276ff185435beb0738"
+      },
+      "updated_at": "2026-12-05T12:00:00Z"
+    },
+    {
+      "key": "incentives_recognition_lead",
+      "version": 2,
+      "path": "bots/incentives_recognition_lead/v2.json",
+      "sha256": "9aba1e5c2fca8af78db4bfd77d58f3181b05ce745e5f057d294eaa8df34ed54e",
+      "files": {
+        "instructions.md": "c14c7b2fd24a87f82fb644d81a699d4c153aff8e1af59a6444ca65a2a09df41f",
+        "persona.md": "c9d3f8f47d12a1d030fc2f80b8f6f4d85fb34313c869653a639c456147452848"
+      },
+      "updated_at": "2026-12-05T12:00:00Z"
     }
   ]
 }
