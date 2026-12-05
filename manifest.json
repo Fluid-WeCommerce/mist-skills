@@ -744,6 +744,15 @@
       "updated_at": "2026-11-11T12:45:00Z"
     },
     {
+      "slug": "compliance/keys-and-webhooks-review",
+      "name": "Keys and webhooks review",
+      "description": "Review every API key, app client, public key, webhook and AI agent access request that can reach the company's Fluid data, get each one confirmed or retired by the user, revoke or pause only what they approve, and save a dated record for auditors.",
+      "category": "compliance",
+      "icon": "key-round",
+      "path": "compliance/keys-and-webhooks-review.md",
+      "updated_at": "2026-12-02T12:00:00Z"
+    },
+    {
       "slug": "sales/retire-a-product",
       "name": "Retire a product",
       "description": "Discontinue a product without stranding anyone \u2014 find every autoship, enrollment kit, bundle, plan and collection that holds it, move autoship customers to a replacement, swap it out of kits, and archive it last, applying only what you approve.",
