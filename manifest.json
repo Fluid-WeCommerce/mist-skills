@@ -47,6 +47,15 @@
       "updated_at": "2026-11-14T12:00:00Z"
     },
     {
+      "slug": "finance/stuck-refunds",
+      "name": "Stuck refunds",
+      "description": "Find refunds customers are still waiting for — ones the payment provider accepted but never settled, ones paid out but never recorded in Fluid, and ones that failed with no retry — age them, draft a note for each waiting customer, and retry a failed refund only when you approve it.",
+      "category": "finance",
+      "icon": "hourglass",
+      "path": "finance/stuck-refunds.md",
+      "updated_at": "2026-11-30T12:00:00Z"
+    },
+    {
       "slug": "themes/scrape-into-theme",
       "name": "Scrape a URL into the active theme",
       "description": "Fetch a page, extract its layout and copy, scaffold a matching Fluid theme section.",
@@ -735,6 +744,15 @@
       "updated_at": "2026-11-11T12:45:00Z"
     },
     {
+      "slug": "compliance/keys-and-webhooks-review",
+      "name": "Keys and webhooks review",
+      "description": "Review every API key, app client, public key, webhook and AI agent access request that can reach the company's Fluid data, get each one confirmed or retired by the user, revoke or pause only what they approve, and save a dated record for auditors.",
+      "category": "compliance",
+      "icon": "key-round",
+      "path": "compliance/keys-and-webhooks-review.md",
+      "updated_at": "2026-12-02T12:00:00Z"
+    },
+    {
       "slug": "sales/retire-a-product",
       "name": "Retire a product",
       "description": "Discontinue a product without stranding anyone \u2014 find every autoship, enrollment kit, bundle, plan and collection that holds it, move autoship customers to a replacement, swap it out of kits, and archive it last, applying only what you approve.",
@@ -769,6 +787,15 @@
       "icon": "package-search",
       "path": "compliance/inventory-loading-check.md",
       "updated_at": "2026-11-25T12:00:00Z"
+    },
+    {
+      "slug": "compliance/product-recall",
+      "name": "Product recall",
+      "description": "Run a product recall or safety hold \u2014 list every customer who bought the affected product in the window (narrowed by warehouse, ship dates and country), every autoship, kit and unshipped order that still holds it, stop sales and pause autoships only with approval, send the recall notice the user approves, and re-run to show who has been reached.",
+      "category": "compliance",
+      "icon": "siren",
+      "path": "compliance/product-recall.md",
+      "updated_at": "2026-12-01T12:00:00Z"
     },
     {
       "slug": "sales/orphaned-customer-handoff",
@@ -868,6 +895,15 @@
       "icon": "store",
       "path": "marketing/meta-catalog-coverage.md",
       "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
+      "slug": "operations/autoship-billing-days",
+      "name": "Autoship billing days",
+      "description": "Map which days of the month autoship renewals bill on, find the days that hurt (month-end dates that slip past the commission close, overloaded peaks, days that decline more), then design, preview and save blackout rules that move them, with your approval.",
+      "category": "operations",
+      "icon": "calendar-clock",
+      "path": "operations/autoship-billing-days.md",
+      "updated_at": "2026-11-26T12:00:00Z"
     }
   ],
   "workflows": [
@@ -1597,6 +1633,50 @@
       "updated_at": "2026-11-25T12:00:00Z"
     },
     {
+      "key": "field_technology_lead",
+      "version": 1,
+      "path": "bots/field_technology_lead/v1.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "b47987a260f200dca96dd5b4e0b1f7be5f5bd41495fe7c0394db04a242226501",
+        "persona.md": "73a2fd6083780715fdaafa93987195ae292157d23af86322181069e18ea88e18"
+      },
+      "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "key": "field_success_lead",
+      "version": 5,
+      "path": "bots/field_success_lead/v5.json",
+      "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
+      "files": {
+        "instructions.md": "d8a004404ce7c25ac68667894b705310159b8b778117d84f6b92de7d6d502230",
+        "persona.md": "8c84154c30003ac09283999c13ec637af81d5e37f5e48be79c902af22b593647"
+      },
+      "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "key": "developer",
+      "version": 6,
+      "path": "bots/developer/v6.json",
+      "sha256": "356b552e1c1d07612518c0db3f22495cff47c075bdc3f835114c3e528c3ef1d6",
+      "files": {
+        "instructions.md": "020a07bb2c0deccc1f25b99582e0d162de9d1c70c67e706daabbb3d16169e5c7",
+        "persona.md": "125218413627bc76916e9400b589834aa591c0e6efec848eee66e6ee224ad446"
+      },
+      "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "key": "finance_controller",
+      "version": 3,
+      "path": "bots/finance_controller/v3.json",
+      "sha256": "e64bbacd37022290420207ad14913c035528f2709a029b3a40aa60338dd3795c",
+      "files": {
+        "instructions.md": "3cfcbaa77c6d4d75d0ac7bb9b425d2521769d5de2b58884e4a5f229739f81288",
+        "persona.md": "64a6c2d63a2823efef52cc09865ae67b9b9c2ef6c969f05d4404adf77ea90b71"
+      },
+      "updated_at": "2026-11-21T19:45:00Z"
+    },
+    {
       "key": "incentives_recognition_lead",
       "version": 1,
       "path": "bots/incentives_recognition_lead/v1.json",
@@ -1631,12 +1711,12 @@
     },
     {
       "key": "field_success_lead",
-      "version": 5,
-      "path": "bots/field_success_lead/v5.json",
+      "version": 6,
+      "path": "bots/field_success_lead/v6.json",
       "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
       "files": {
-        "instructions.md": "7f9bbd41353941f4b58000fba4f48ed56e2c86f9bbfc2ef0d6d8bd7424831a31",
-        "persona.md": "63aa7f798d7da786b8fc1375eeea5967a6346051d56090b68396d6dc13dadbbd"
+        "instructions.md": "d8a004404ce7c25ac68667894b705310159b8b778117d84f6b92de7d6d502230",
+        "persona.md": "f3fbdf5033d20cd7b3e29ffe66f95dca8dc551f88cf0d4b68f533020907861f9"
       },
       "updated_at": "2026-11-22T12:00:00Z"
     },
