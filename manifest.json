@@ -1664,6 +1664,17 @@
         "persona.md": "125218413627bc76916e9400b589834aa591c0e6efec848eee66e6ee224ad446"
       },
       "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "key": "finance_controller",
+      "version": 3,
+      "path": "bots/finance_controller/v3.json",
+      "sha256": "e64bbacd37022290420207ad14913c035528f2709a029b3a40aa60338dd3795c",
+      "files": {
+        "instructions.md": "3cfcbaa77c6d4d75d0ac7bb9b425d2521769d5de2b58884e4a5f229739f81288",
+        "persona.md": "64a6c2d63a2823efef52cc09865ae67b9b9c2ef6c969f05d4404adf77ea90b71"
+      },
+      "updated_at": "2026-11-21T19:45:00Z"
     }
   ]
 }
