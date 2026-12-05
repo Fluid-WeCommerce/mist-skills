@@ -47,6 +47,15 @@
       "updated_at": "2026-11-14T12:00:00Z"
     },
     {
+      "slug": "finance/stuck-refunds",
+      "name": "Stuck refunds",
+      "description": "Find refunds customers are still waiting for — ones the payment provider accepted but never settled, ones paid out but never recorded in Fluid, and ones that failed with no retry — age them, draft a note for each waiting customer, and retry a failed refund only when you approve it.",
+      "category": "finance",
+      "icon": "hourglass",
+      "path": "finance/stuck-refunds.md",
+      "updated_at": "2026-11-30T12:00:00Z"
+    },
+    {
       "slug": "themes/scrape-into-theme",
       "name": "Scrape a URL into the active theme",
       "description": "Fetch a page, extract its layout and copy, scaffold a matching Fluid theme section.",
@@ -735,6 +744,15 @@
       "updated_at": "2026-11-11T12:45:00Z"
     },
     {
+      "slug": "compliance/keys-and-webhooks-review",
+      "name": "Keys and webhooks review",
+      "description": "Review every API key, app client, public key, webhook and AI agent access request that can reach the company's Fluid data, get each one confirmed or retired by the user, revoke or pause only what they approve, and save a dated record for auditors.",
+      "category": "compliance",
+      "icon": "key-round",
+      "path": "compliance/keys-and-webhooks-review.md",
+      "updated_at": "2026-12-02T12:00:00Z"
+    },
+    {
       "slug": "sales/retire-a-product",
       "name": "Retire a product",
       "description": "Discontinue a product without stranding anyone \u2014 find every autoship, enrollment kit, bundle, plan and collection that holds it, move autoship customers to a replacement, swap it out of kits, and archive it last, applying only what you approve.",
@@ -771,6 +789,15 @@
       "updated_at": "2026-11-25T12:00:00Z"
     },
     {
+      "slug": "compliance/product-recall",
+      "name": "Product recall",
+      "description": "Run a product recall or safety hold \u2014 list every customer who bought the affected product in the window (narrowed by warehouse, ship dates and country), every autoship, kit and unshipped order that still holds it, stop sales and pause autoships only with approval, send the recall notice the user approves, and re-run to show who has been reached.",
+      "category": "compliance",
+      "icon": "siren",
+      "path": "compliance/product-recall.md",
+      "updated_at": "2026-12-01T12:00:00Z"
+    },
+    {
       "slug": "sales/orphaned-customer-handoff",
       "name": "Orphaned customer handoff",
       "description": "Find customers still credited to reps who have left or gone inactive, rank them by what they spend and their active autoships, pick an active rep to look after each group under your policy, and reassign only what you approve.",
@@ -805,6 +832,15 @@
       "icon": "door-open",
       "path": "marketing/agent-door-check.md",
       "updated_at": "2026-11-17T12:00:00Z"
+    },
+    {
+      "slug": "marketing/ai-assistant-traffic",
+      "name": "AI assistant traffic",
+      "description": "Show how many visitors ChatGPT, Perplexity, Claude, Gemini, Copilot and other AI assistants sent to the store, whether they bought, how they compare with Google and every other source, and which AI hosts the report cannot see.",
+      "category": "marketing",
+      "icon": "message-square-text",
+      "path": "marketing/ai-assistant-traffic.md",
+      "updated_at": "2026-11-30T12:00:00Z"
     },
     {
       "slug": "finance/points-liability-report",
@@ -868,6 +904,51 @@
       "icon": "store",
       "path": "marketing/meta-catalog-coverage.md",
       "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
+      "slug": "operations/autoship-billing-days",
+      "name": "Autoship billing days",
+      "description": "Map which days of the month autoship renewals bill on, find the days that hurt (month-end dates that slip past the commission close, overloaded peaks, days that decline more), then design, preview and save blackout rules that move them, with your approval.",
+      "category": "operations",
+      "icon": "calendar-clock",
+      "path": "operations/autoship-billing-days.md",
+      "updated_at": "2026-11-26T12:00:00Z"
+    },
+    {
+      "slug": "compliance/privacy-request",
+      "name": "Privacy request",
+      "description": "Work one person's request to see, correct or delete their data, or to stop all marketing — confirm it's really them, find every record Fluid holds on them, check what must be kept, make only the changes you approve, and draft the reply before the legal deadline.",
+      "category": "compliance",
+      "icon": "user-lock",
+      "path": "compliance/privacy-request.md",
+      "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "slug": "finance/promo-code-leak-check",
+      "name": "Promo code leak check",
+      "description": "Find promo codes that are costing more than you meant \u2014 open-ended or deep codes, codes that still pay full volume, codes whose use suddenly jumped, and codes listed on public coupon sites \u2014 estimate what each cost in the last 30 days, and tighten or retire only the ones you approve.",
+      "category": "finance",
+      "icon": "ticket-x",
+      "path": "finance/promo-code-leak-check.md",
+      "updated_at": "2026-11-27T12:00:00Z"
+    },
+    {
+      "slug": "sales/enrollment-kit-scorecard",
+      "name": "Enrollment kit scorecard",
+      "description": "Judge each enrollment kit by what happens to the reps who join with it — reorders, autoship, refunds and who is still active 30, 60 and 90 days later — so you keep the kits that build a field and fix the ones that only sell a box.",
+      "category": "sales",
+      "icon": "package-check",
+      "path": "sales/enrollment-kit-scorecard.md",
+      "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
+      "slug": "sales/sales-change-breakdown",
+      "name": "Sales change breakdown",
+      "description": "Explain why sales moved between two periods \u2014 which markets, which customers, autoship or one-time, more orders or bigger ones, which products and promotions \u2014 with each cause's share of the change and a note on what is noise.",
+      "category": "sales",
+      "icon": "activity",
+      "path": "sales/sales-change-breakdown.md",
+      "updated_at": "2026-11-29T00:00:00Z"
     },
     {
       "slug": "sales/bfcm-new-buyer-followup",
@@ -1604,6 +1685,237 @@
         "persona.md": "71bb7f85f8e0897fbdae16376133a8426025b4eda19d4ee49e7a77d9c0049992"
       },
       "updated_at": "2026-11-25T12:00:00Z"
+    },
+    {
+      "key": "field_technology_lead",
+      "version": 1,
+      "path": "bots/field_technology_lead/v1.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "b47987a260f200dca96dd5b4e0b1f7be5f5bd41495fe7c0394db04a242226501",
+        "persona.md": "73a2fd6083780715fdaafa93987195ae292157d23af86322181069e18ea88e18"
+      },
+      "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "key": "field_success_lead",
+      "version": 5,
+      "path": "bots/field_success_lead/v5.json",
+      "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
+      "files": {
+        "instructions.md": "d8a004404ce7c25ac68667894b705310159b8b778117d84f6b92de7d6d502230",
+        "persona.md": "8c84154c30003ac09283999c13ec637af81d5e37f5e48be79c902af22b593647"
+      },
+      "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "key": "developer",
+      "version": 6,
+      "path": "bots/developer/v6.json",
+      "sha256": "356b552e1c1d07612518c0db3f22495cff47c075bdc3f835114c3e528c3ef1d6",
+      "files": {
+        "instructions.md": "020a07bb2c0deccc1f25b99582e0d162de9d1c70c67e706daabbb3d16169e5c7",
+        "persona.md": "125218413627bc76916e9400b589834aa591c0e6efec848eee66e6ee224ad446"
+      },
+      "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "key": "finance_controller",
+      "version": 3,
+      "path": "bots/finance_controller/v3.json",
+      "sha256": "e64bbacd37022290420207ad14913c035528f2709a029b3a40aa60338dd3795c",
+      "files": {
+        "instructions.md": "3cfcbaa77c6d4d75d0ac7bb9b425d2521769d5de2b58884e4a5f229739f81288",
+        "persona.md": "64a6c2d63a2823efef52cc09865ae67b9b9c2ef6c969f05d4404adf77ea90b71"
+      },
+      "updated_at": "2026-11-21T19:45:00Z"
+    },
+    {
+      "key": "incentives_recognition_lead",
+      "version": 1,
+      "path": "bots/incentives_recognition_lead/v1.json",
+      "sha256": "9aba1e5c2fca8af78db4bfd77d58f3181b05ce745e5f057d294eaa8df34ed54e",
+      "files": {
+        "instructions.md": "c14c7b2fd24a87f82fb644d81a699d4c153aff8e1af59a6444ca65a2a09df41f",
+        "persona.md": "ac98d3603d639924a9e9869237742c3c83a584e604f188b3150b4ce52eacb0f8"
+      },
+      "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "revenue_head",
+      "version": 10,
+      "path": "bots/revenue_head/v10.json",
+      "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
+      "files": {
+        "instructions.md": "e969827e84d75ca1ea1e42d0cb0d997b20e9beb8389c9e4e04ace34a185fdb7c",
+        "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
+      },
+      "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "comp_plan_strategist",
+      "version": 2,
+      "path": "bots/comp_plan_strategist/v2.json",
+      "sha256": "b1b3ecb978221320b6ce2cd528fad25718e96f007365fb4daeb8a0ff28466d51",
+      "files": {
+        "instructions.md": "351f99b4c6cfd693982002cba3abbffb60d8a563bb069d0777f00a84eb46006e",
+        "persona.md": "4892919f5bdddb20fc983880d735339e65ba2ba1eb2e34fd01f2ed416406dd88"
+      },
+      "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "field_success_lead",
+      "version": 6,
+      "path": "bots/field_success_lead/v6.json",
+      "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
+      "files": {
+        "instructions.md": "d8a004404ce7c25ac68667894b705310159b8b778117d84f6b92de7d6d502230",
+        "persona.md": "f3fbdf5033d20cd7b3e29ffe66f95dca8dc551f88cf0d4b68f533020907861f9"
+      },
+      "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "social_selling_coach",
+      "version": 2,
+      "path": "bots/social_selling_coach/v2.json",
+      "sha256": "60ac571f5f43da3730eb1f7147a09d6f76e615d5cc23d164a89f5f1d51afa15e",
+      "files": {
+        "instructions.md": "b6b656d6eb4965b83e056d839dbbb401bad33608d31dc0de33c444150db5c47d",
+        "persona.md": "eb9c199477a17ef09bddce30e7b3225620e63975ffad741e5588040fb7e8f3d4"
+      },
+      "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "privacy_officer",
+      "version": 1,
+      "path": "bots/privacy_officer/v1.json",
+      "sha256": "8370ca6e36f47b3715f2fced11c8f72ae41bfefab92c134ba68e19811c4f9673",
+      "files": {
+        "instructions.md": "77f264253d72c35197121a70dfad4a6a4754f9ee5e4dc56acfb1f76a7a6c3c02",
+        "persona.md": "ebc067634b00a5c741afaf51e000a7cf06dc9faa1a2c62317cb5fab1e9415fe0"
+      },
+      "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "key": "moderator",
+      "version": 7,
+      "path": "bots/moderator/v7.json",
+      "sha256": "a90ca0382c77f4cab4de391bcba590533d0eddbe8770cf366f8716ac6f69eff0",
+      "files": {
+        "instructions.md": "a622a8c27c256ff1cd3fe8fab7bda7c9f1a5e8967442d69c4a9f3216e266466c",
+        "persona.md": "e0d765e674b1c8f4e9191e967d23ce70cf7cd6f611e7cbdd3379773d207f6866"
+      },
+      "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 3,
+      "path": "bots/customer_experience_lead/v3.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "5cd09219c7c77dde0bd7d904015b2ae38c9f7a0d9447211716c92dc63bc4a5ac",
+        "persona.md": "a9190d1368d7c3a40f3eeba0892f8e72f1e04405e2edeb805d6c483ab098523a"
+      },
+      "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "key": "field_communications_lead",
+      "version": 3,
+      "path": "bots/field_communications_lead/v3.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "47cb6988668bb11ec7eddfac5bbb5b4b5c5e56d5049173faf4f8b981fc70e3d4",
+        "persona.md": "e7397c63ccde63c10b0d27e420b54482cc25e4e553ec8add6a0431d581cc4d83"
+      },
+      "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 3,
+      "path": "bots/international_expansion_lead/v3.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "85afcc8c8ec6269f1780eedcce22172aeb84de34d1d05fbdd38b80da0d25b999",
+        "persona.md": "158c56b547efe4b46ad0252024f5202ff550e7193d0d10374989587718f6b62e"
+      },
+      "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "key": "brand_creative_lead",
+      "version": 1,
+      "path": "bots/brand_creative_lead/v1.json",
+      "sha256": "a30f56a11b060900ebf672f533ef700465196c56b01d4025e8032c26dbc682d5",
+      "files": {
+        "instructions.md": "94dc42435fb5f0af9f45a92eb7139ccbc2cf6c79e34d0ea4eb0914762a3151bc",
+        "persona.md": "e475f6d88901dfbd0086a7112424ec82ffb7a6003bfb41a3122f50f545e97cf5"
+      },
+      "updated_at": "2026-11-24T00:00:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 3,
+      "path": "bots/product_lifecycle_lead/v3.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "1743fb4bfad38885d46cb5c08e550dc494de0ee31d176442012bb87afa70fb2d",
+        "persona.md": "e1af233f2b6b8bbac833737578d0c4240df36c8dfaf36b94d51b9c25b03ceaf1"
+      },
+      "updated_at": "2026-11-24T00:00:00Z"
+    },
+    {
+      "key": "field_training_lead",
+      "version": 1,
+      "path": "bots/field_training_lead/v1.json",
+      "sha256": "7858e513ee007b10061e9646708ba42d98fb20cc58e1fb8080a00c0c51469406",
+      "files": {
+        "instructions.md": "1f9a41c1688d32393d1ab9b7cb2c38efeecade5e5aa0623c99095a3b32529ba5",
+        "persona.md": "afba5e72e22a630834cbfac498ec36cfa5f12587299c79a241db3219f661445a"
+      },
+      "updated_at": "2026-11-25T12:00:00Z"
+    },
+    {
+      "key": "leader_relations_lead",
+      "version": 1,
+      "path": "bots/leader_relations_lead/v1.json",
+      "sha256": "5e1cd5e0fd68c0e5461f3b5ec60a6c2042717cfcff3a2fc14acb0028f06e5d7a",
+      "files": {
+        "instructions.md": "d1eebffa48cb7960876a11fe18c87e2ce5d53ca0fccb30e9ac05a3a0b33d1f90",
+        "persona.md": "203233110dc154ff4729c33ab55a962aa5e769446d135f164f454c1a8b705ccb"
+      },
+      "updated_at": "2026-11-26T12:00:00Z"
+    },
+    {
+      "key": "comp_plan_strategist",
+      "version": 3,
+      "path": "bots/comp_plan_strategist/v3.json",
+      "sha256": "b1b3ecb978221320b6ce2cd528fad25718e96f007365fb4daeb8a0ff28466d51",
+      "files": {
+        "instructions.md": "351f99b4c6cfd693982002cba3abbffb60d8a563bb069d0777f00a84eb46006e",
+        "persona.md": "55888938f7c3811353fe61e380764954121774c951b565738509bf9cc46c45eb"
+      },
+      "updated_at": "2026-11-26T12:00:00Z"
+    },
+    {
+      "key": "recruiting_lead",
+      "version": 1,
+      "path": "bots/recruiting_lead/v1.json",
+      "sha256": "7c205eeda429f97fe5e7421de10e84cd752f7721f60730087f4a025b880cebaa",
+      "files": {
+        "instructions.md": "0ca6655d7cccd44ec7ba729ceb340af9adfb8989193a73f2ffbd126013ac5950",
+        "persona.md": "ab558fc5a34d61b23ca2ac24877ad223bc0b1ee6c133ebf8bb9558a2d637bb4b"
+      },
+      "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
+      "key": "data_insights_lead",
+      "version": 1,
+      "path": "bots/data_insights_lead/v1.json",
+      "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
+      "files": {
+        "instructions.md": "7dfdd06e65c6b84aad75076b28c3f1fc1e5d00a3a7483d5584f16b643417e68d",
+        "persona.md": "cb4dba7eee0194d6181aaa5889afcf679ca7e6fac1b86e7d4666356c3574b438"
+      },
+      "updated_at": "2026-11-29T00:00:00Z"
     }
   ]
 }
