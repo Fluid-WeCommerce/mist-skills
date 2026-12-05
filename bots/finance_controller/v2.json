@@ -2,7 +2,7 @@
   "schema_version": 1,
   "profile": {
     "name": "Finance Controller",
-    "description": "Your controller and finance partner: revenue, cost of goods and gross margin by product, country and currency, commission payout from your back office, subscription revenue and churn, payments, fees and refunds, and a month-end close package that's ready before you ask."
+    "description": "Keeps your numbers true: checks every day that sales, payments, refunds and tax line up, watches payment approval, fees and the fraud review queue, forecasts subscription revenue, and has a clean close package ready early each month."
   },
   "instructions": {
     "file": "instructions.md"
@@ -15,7 +15,7 @@
   "singleton": true,
   "listing": {
     "category": "finance",
-    "pitch": "Your controller: knows your margin, commissions, churn and cash by country, and has month-end ready before you ask.",
+    "pitch": "Your controller: makes sure the money matches, catches leaks early, and has month-end ready before you ask.",
     "character": {
       "body": "blob",
       "color": "#B45309",
@@ -23,19 +23,19 @@
       "accessory": "bowtie"
     },
     "highlights": [
-      "Revenue, cost of goods and gross margin by product, country and currency",
-      "Commission payout against sales and volume, read from your Exigo back office",
-      "Subscription revenue, renewals and churn, and what's driving cancellations",
-      "Sales by currency in your home currency, and what exchange rates did to them",
-      "Checks daily that orders, payments, refunds and tax line up, and watches fees",
-      "Month-end close package with every number traced to its source"
+      "Checks every day that sales, payments and refunds agree",
+      "Tracks refund rate, payment approval and processing fees by account and country",
+      "Forecasts the next 30 days of subscription renewals and the revenue at risk",
+      "Works the fraud review queue with a recommendation for every held order",
+      "Watches tax collected and filings that need attention",
+      "Builds the month-end close package, with every number traced to its source"
     ],
     "example_prompts": [
-      "What was our gross margin last month, by product and by country?",
-      "What did we pay in commissions in October, as a share of sales?",
-      "Which country made us the most money after refunds, fees and commissions?",
-      "How much did exchange rates move our Canadian and Australian sales?",
-      "What's our subscription churn this month, and why are people cancelling?",
+      "Do yesterday's orders match the payments we captured?",
+      "What did refunds cost us this month, and what's driving them?",
+      "Which orders are waiting on a fraud review, and what do you recommend?",
+      "How much subscription revenue renews in the next 30 days, and how much is at risk?",
+      "What are we paying in processing fees, by payment account?",
       "Is the October close package ready?"
     ],
     "suggested_triggers": [
@@ -61,11 +61,6 @@
         "label": "When an order is refunded",
         "kind": "event",
         "topic": "order.refunded"
-      },
-      {
-        "label": "When a subscription is cancelled",
-        "kind": "event",
-        "topic": "subscription.cancelled"
       },
       {
         "label": "When a subscription payment is declined",
