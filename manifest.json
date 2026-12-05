@@ -1976,6 +1976,39 @@
         "persona.md": "bf0458f3ae306a03753bc8faf99294af1dc14230244797bf5e50cb3b3995bb9a"
       },
       "updated_at": "2026-12-03T12:00:00Z"
+    },
+    {
+      "key": "field_compliance_officer",
+      "version": 1,
+      "path": "bots/field_compliance_officer/v1.json",
+      "sha256": "4724aa52acf8e2f548ae05815144a7c691e0f4ebccf54bdade4f6d2083a2403a",
+      "files": {
+        "instructions.md": "03aaa0b3513673ebd528f2b7cacf3cc15840912708b5dfee778c43aa9507b1fe",
+        "persona.md": "ec8843ccbc5dfd3578bc6514451345ea7f0aaa1ee62344abc78564f59bc72331"
+      },
+      "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "moderator",
+      "version": 8,
+      "path": "bots/moderator/v8.json",
+      "sha256": "a90ca0382c77f4cab4de391bcba590533d0eddbe8770cf366f8716ac6f69eff0",
+      "files": {
+        "instructions.md": "a622a8c27c256ff1cd3fe8fab7bda7c9f1a5e8967442d69c4a9f3216e266466c",
+        "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
+      },
+      "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "comp_plan_strategist",
+      "version": 4,
+      "path": "bots/comp_plan_strategist/v4.json",
+      "sha256": "b1b3ecb978221320b6ce2cd528fad25718e96f007365fb4daeb8a0ff28466d51",
+      "files": {
+        "instructions.md": "351f99b4c6cfd693982002cba3abbffb60d8a563bb069d0777f00a84eb46006e",
+        "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
+      },
+      "updated_at": "2026-12-05T03:00:00Z"
     }
   ]
 }
