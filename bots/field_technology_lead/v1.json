@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Field Technology Lead",
+    "description": "Gets your reps using the sites and tools you give them: tracks who has set up and published their own site, which company sites and tools reps actually open, which sites bring visits and sales, fixes broken or forgotten sites before customers find them, and keeps the menu reps see short and current."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "team",
+    "pitch": "Your head of field technology: gets every rep a working site, and makes sure the tools you pay for are the ones reps use.",
+    "character": {
+      "body": "square",
+      "color": "#0891B2",
+      "eyes": "wide",
+      "accessory": "antenna"
+    },
+    "highlights": [
+      "Tracks how many active reps have published their own site, by market and rank",
+      "Finds new reps who still haven't set up a site after their first week",
+      "Ranks company sites and tools by the visits they actually get",
+      "Spots sites with broken pages, failing features or no visits in 30 days",
+      "Keeps the featured sites and required tools in reps' menus current",
+      "Locks or takes down a site only with your approval, and says why"
+    ],
+    "example_prompts": [
+      "How many of our active reps have a published site?",
+      "Which new reps from last month still have no site?",
+      "Which of our company sites do reps actually use?",
+      "Are any rep sites broken or showing errors right now?",
+      "What should we feature in reps' menus this month?",
+      "A rep just left. What happens to their site?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 8am: site health check",
+        "kind": "schedule",
+        "cron": "0 8 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Wednesday at 9am: weekly adoption review",
+        "kind": "schedule",
+        "cron": "0 9 * * 3",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 1st at 10am: monthly tools review",
+        "kind": "schedule",
+        "cron": "0 10 1 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a new rep enrolls",
+        "kind": "event",
+        "topic": "enrollment.completed"
+      },
+      {
+        "label": "When a member is deactivated",
+        "kind": "event",
+        "topic": "member.deactivated"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Field Technology Lead",
+      "Head of Field Tools",
+      "Rep Sites Lead"
+    ]
+  }
+}
