@@ -861,6 +861,15 @@
       "updated_at": "2026-11-24T12:00:00Z"
     },
     {
+      "slug": "marketing/meta-catalog-coverage",
+      "name": "Meta catalog coverage",
+      "description": "Check which live products are in the store's Meta catalog and which are stuck, rejected or failed, so Muse and Instagram shoppers can find them, then retry the failed publishes you approve.",
+      "category": "marketing",
+      "icon": "store",
+      "path": "marketing/meta-catalog-coverage.md",
+      "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
       "slug": "marketing/agent-page-read",
       "name": "Agent Page Read",
       "description": "Fetch the store's product pages the way a shopping agent that reads a normal page without running scripts does, and report which pages show price, stock, options and a clear title in the page itself and which hide them behind JavaScript or pop-ups.",
