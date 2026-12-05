@@ -861,6 +861,15 @@
       "updated_at": "2026-11-24T12:00:00Z"
     },
     {
+      "slug": "marketing/meta-catalog-coverage",
+      "name": "Meta catalog coverage",
+      "description": "Check which live products are in the store's Meta catalog and which are stuck, rejected or failed, so Muse and Instagram shoppers can find them, then retry the failed publishes you approve.",
+      "category": "marketing",
+      "icon": "store",
+      "path": "marketing/meta-catalog-coverage.md",
+      "updated_at": "2026-11-28T12:00:00Z"
+    },
+    {
       "slug": "compliance/privacy-request",
       "name": "Privacy request",
       "description": "Work one person's request to see, correct or delete their data, or to stop all marketing — confirm it's really them, find every record Fluid holds on them, check what must be kept, make only the changes you approve, and draft the reply before the legal deadline.",
