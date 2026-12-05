@@ -985,6 +985,15 @@
       "icon": "calendar-clock",
       "path": "operations/holiday-order-cutoffs.md",
       "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "slug": "compliance/rep-exit-buyback-check",
+      "name": "Rep exit buyback check",
+      "description": "Check that every rep who left or asked to cancel got the refund or inventory buyback your policy and the law promise — work out what each one is owed from their own purchases in the buyback window, compare it with what was actually refunded, list who is short or overdue, and refund returned stock only with your approval.",
+      "category": "compliance",
+      "icon": "package-x",
+      "path": "compliance/rep-exit-buyback-check.md",
+      "updated_at": "2026-12-05T12:00:00Z"
     }
   ],
   "workflows": [
