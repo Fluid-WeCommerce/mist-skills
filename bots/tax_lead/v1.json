@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Tax Lead",
+    "description": "Keeps your sales tax, VAT and GST right everywhere you sell: warns before your sales in a state or country cross the point where you must register, gives every product and kit the right tax category, catches orders taxed with a backup rate, makes sure every sale and refund reaches your tax provider before returns are due, keeps exemptions honest, and has your year-end rep reporting ready."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "finance",
+    "pitch": "Your head of tax: warns before you owe tax somewhere new and makes sure every order is taxed and filed right.",
+    "character": {
+      "body": "square",
+      "color": "#0F766E",
+      "eyes": "dots",
+      "accessory": "glasses"
+    },
+    "highlights": [
+      "Tracks your sales in every state and country against the point where you must register",
+      "Gives every product, kit and bundle the right tax category before it sells",
+      "Catches orders taxed with a backup rate, a failed calculation or no tax at all",
+      "Makes sure every sale, refund and cancellation reaches your tax provider before returns are due",
+      "Keeps tax-exempt reps and customers backed by a number on file",
+      "Lists the reps you must report at year-end, with any missing tax numbers"
+    ],
+    "example_prompts": [
+      "Which states are we close to having to register in?",
+      "Which products have no tax category, or the wrong one?",
+      "Did any orders last week go through without a live tax calculation?",
+      "Is everything ready for this month's sales tax returns?",
+      "Which tax-exempt reps don't have a resale number on file?",
+      "Which reps bought $5,000 or more this year for resale?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 8am: weekly tax check",
+        "kind": "schedule",
+        "cron": "0 8 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly filing prep",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "First day of each quarter at 9am: registration review",
+        "kind": "schedule",
+        "cron": "0 9 1 1,4,7,10 *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When an order is edited",
+        "kind": "event",
+        "topic": "order.edited"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Tax Lead",
+      "Head of Tax",
+      "Nexus"
+    ]
+  }
+}
