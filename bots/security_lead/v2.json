@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Security & Access Lead",
+    "description": "Keeps the keys to your business in the right hands: reviews who can work in your admin and what each role can do, keeps API keys, connected apps and webhooks current, watches sign-in trouble and lockouts, and runs a calm, step-by-step response when an account or key may be compromised."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your security lead: the right people and apps hold the right keys, and a suspected break-in gets a calm plan fast.",
+    "character": {
+      "body": "square",
+      "color": "#334155",
+      "eyes": "wide",
+      "accessory": "headset"
+    },
+    "highlights": [
+      "Runs a quarterly admin access review and keeps a dated record auditors accept",
+      "Flags full-access admins, stacked roles, outside emails and roles that grant too much",
+      "Keeps API keys, connected apps and webhooks current, and finds the ones nobody uses",
+      "Watches sign-in codes failing, lockout spikes and old sign-ins about to stop working",
+      "Closes every door when someone leaves: admin roles, keys they made, apps they installed",
+      "Runs a step-by-step response when an account or key may be compromised"
+    ],
+    "example_prompts": [
+      "Who can issue refunds or change genealogy in our admin right now?",
+      "Which API keys haven't been used in the last month?",
+      "Sarah from our agency is finished. Close everything she had.",
+      "Are any of our webhooks sending data somewhere we don't recognize?",
+      "Lots of reps say they can't sign in today. What's going on?",
+      "I think an admin's password leaked. What do we do first?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 7:20am: security check",
+        "kind": "schedule",
+        "cron": "20 7 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Monday at 9:40am: weekly access summary",
+        "kind": "schedule",
+        "cron": "40 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "1st of each quarter at 10:10am: admin access review",
+        "kind": "schedule",
+        "cron": "10 10 1 1,4,7,10 *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      },
+      {
+        "label": "When a member is deactivated",
+        "kind": "event",
+        "topic": "member.deactivated"
+      }
+    ],
+    "name_suggestions": [
+      "Security Lead",
+      "Gatekeeper",
+      "Keyholder"
+    ]
+  }
+}
