@@ -985,6 +985,15 @@
       "icon": "calendar-clock",
       "path": "operations/holiday-order-cutoffs.md",
       "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "slug": "finance/open-card-holds",
+      "name": "Open card holds",
+      "description": "Find card holds still tying up customers' money with no sale behind them (checkouts that never became an order, cancelled orders, a second hold beside a paid charge) and open orders whose hold will lapse before it is captured, then release the ones you approve and hand over a list for the payment provider.",
+      "category": "finance",
+      "icon": "credit-card",
+      "path": "finance/open-card-holds.md",
+      "updated_at": "2026-12-07T12:22:13Z"
     }
   ],
   "workflows": [
