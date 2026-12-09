@@ -452,7 +452,7 @@
       "category": "compliance",
       "icon": "globe",
       "path": "compliance/open-a-country.md",
-      "updated_at": "2026-10-03T04:20:41Z"
+      "updated_at": "2026-12-09T20:38:59Z"
     },
     {
       "slug": "compliance/compliance-manager",
@@ -991,7 +991,7 @@
     {
       "slug": "open-country",
       "path": "workflows/open-country.workflow.json",
-      "updated_at": "2026-10-10T18:00:00Z"
+      "updated_at": "2026-12-09T20:38:59Z"
     },
     {
       "slug": "finalize-otg-country",
