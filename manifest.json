@@ -985,6 +985,15 @@
       "icon": "calendar-clock",
       "path": "operations/holiday-order-cutoffs.md",
       "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "slug": "sales/cancel-flow-tune-up",
+      "name": "Cancel flow tune-up",
+      "description": "Read what your autoship cancel flow saved and lost reason by reason, find the offers that don't fit the reason or cost more than they save, check that cancelling stays simple, then draft one change and test it against today's flow, with your approval.",
+      "category": "sales",
+      "icon": "life-buoy",
+      "path": "sales/cancel-flow-tune-up.md",
+      "updated_at": "2026-12-09T03:00:00Z"
     }
   ],
   "workflows": [
