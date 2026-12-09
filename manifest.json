@@ -969,6 +969,15 @@
       "updated_at": "2026-12-02T12:00:00Z"
     },
     {
+      "slug": "marketing/agent-price-copy-check",
+      "name": "Agent Price & Copy Check",
+      "description": "Read the store's live product prices and descriptions the way a shopping agent ranks them, and list the products priced just over a round budget line, described with vague praise instead of numbers, or pushed with fake urgency, so you can decide what to change.",
+      "category": "marketing",
+      "icon": "tag",
+      "path": "marketing/agent-price-copy-check.md",
+      "updated_at": "2026-12-09T12:00:00Z"
+    },
+    {
       "slug": "sales/tiktok-creator-credit",
       "name": "TikTok creator credit",
       "description": "Find TikTok Shop sales from creators Fluid couldn't match to a rep, work out which rep each creator is, and match only the ones you approve, so their open orders and every later sale credit the right person before the orders ship.",
