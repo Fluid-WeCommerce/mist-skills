@@ -2009,6 +2009,28 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "paid_media_lead",
+      "version": 1,
+      "path": "bots/paid_media_lead/v1.json",
+      "sha256": "b937aca30ac233735dd2a0806be067667b8e8807fcc95f245c5dc14dffaea39f",
+      "files": {
+        "instructions.md": "81067327b3abc02e34be1b52c5070300988224b62411f29dbac7e5bb3e7a4ee7",
+        "persona.md": "f825a98de2583c5aa7c84b3d08d4d8aa58958beaf9ac4757ac4cee6a9bc6ce67"
+      },
+      "updated_at": "2026-12-07T12:00:00Z"
+    },
+    {
+      "key": "revenue_head",
+      "version": 11,
+      "path": "bots/revenue_head/v11.json",
+      "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
+      "files": {
+        "instructions.md": "b94fa5a5b55325224df0d565893b9a7588886922ed1c5a3705fbb37f6a40a610",
+        "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
+      },
+      "updated_at": "2026-12-07T12:00:00Z"
     }
   ]
 }
