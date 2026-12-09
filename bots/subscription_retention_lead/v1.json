@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Subscription & Retention Lead",
+    "description": "Runs your autoship program as a product: measures how long subscribers really stay, tunes the cancel flow and its save offers, tests one change at a time, recovers failed renewals, rewards customers who stay with milestone gifts and tenure pricing, and keeps cancelling simple and every renewal notice on time."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "sales",
+    "pitch": "Your head of autoship: keeps subscribers longer with offers that earn their cost, and cancelling always one click away.",
+    "character": {
+      "body": "capsule",
+      "color": "#0F766E",
+      "eyes": "happy",
+      "accessory": "heart"
+    },
+    "highlights": [
+      "Tracks how many subscribers reach their second, third and sixth renewal, by plan and market",
+      "Reads what your cancel flow saves, reason by reason, and what each save offer costs",
+      "Tests one cancel-flow change at a time and calls the winner only on enough customers",
+      "Works failed renewals: what is still recoverable, when to retry, who needs a reminder",
+      "Designs milestone gifts and loyalty pricing for customers who stay, with the cost up front",
+      "Checks that cancelling stays one click and annual renewal notices go out on time"
+    ],
+    "example_prompts": [
+      "How many new subscribers make it to their third renewal?",
+      "Which cancel reason is our save offer losing the most on?",
+      "Should we test a skip offer against the discount for too much product?",
+      "Which failed renewals from this week can we still win back?",
+      "What would a 10% discount after the sixth order cost us?",
+      "Is our cancel flow compliant with the auto-renewal rules?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: weekly retention review",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly subscriber cohorts",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an autoship is cancelled",
+        "kind": "event",
+        "topic": "subscription.cancelled"
+      },
+      {
+        "label": "When an autoship renewal is declined",
+        "kind": "event",
+        "topic": "subscription.declined"
+      },
+      {
+        "label": "When an autoship resumes after a payment fix",
+        "kind": "event",
+        "topic": "subscription.resumed_after_payment_fix"
+      },
+      {
+        "label": "When an autoship is paused",
+        "kind": "event",
+        "topic": "subscription.paused"
+      }
+    ],
+    "name_suggestions": [
+      "Subscription & Retention Lead",
+      "Head of Autoship",
+      "Retention Lead"
+    ]
+  }
+}
