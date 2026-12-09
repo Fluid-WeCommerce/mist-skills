@@ -2009,6 +2009,28 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "subscription_retention_lead",
+      "version": 1,
+      "path": "bots/subscription_retention_lead/v1.json",
+      "sha256": "be4c2b84dcb83dfba75c440e8996693d439299bdcf0aa5efbcb748e7d9104c6e",
+      "files": {
+        "instructions.md": "6c327560900becbcb9c2402f810b45f38ccd30b332ec40ae1cc421bb5c114ef8",
+        "persona.md": "e406c73515b1d87fdc05d0fb0c5759d45d2c0c91c1a930fef62f7ac412178ed8"
+      },
+      "updated_at": "2026-12-09T03:00:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 4,
+      "path": "bots/customer_experience_lead/v4.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "5cd09219c7c77dde0bd7d904015b2ae38c9f7a0d9447211716c92dc63bc4a5ac",
+        "persona.md": "4147ea5d4cd29e4a33784980f0a55bb0db1cd84379620c0646b5e83f52e4a05f"
+      },
+      "updated_at": "2026-12-09T03:00:00Z"
     }
   ]
 }
