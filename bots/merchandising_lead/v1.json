@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Merchandising Lead",
+    "description": "Decides what shoppers see first and what they buy together: keeps collections, categories and bundles current, puts products that sell and are in stock where people look, fixes product pages that get visits but no orders, and shows whether each change sold more."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "sales",
+    "pitch": "Your head of merchandising: the right products in front of shoppers, pages that convert, and bundles that lift every order.",
+    "character": {
+      "body": "capsule",
+      "color": "#9333EA",
+      "eyes": "happy",
+      "accessory": "star"
+    },
+    "highlights": [
+      "Ranks product pages by visits against orders and fixes the ones that leak",
+      "Keeps every collection and category current: no dead, empty or out-of-stock shelves",
+      "Puts this month's best sellers and new launches where shoppers and reps look first",
+      "Finds the products people buy together and proposes bundles and pairings",
+      "Checks each product page has the images, text and search details it needs",
+      "Measures every change against the weeks before it, so you keep only what sells"
+    ],
+    "example_prompts": [
+      "Which product pages get lots of visits but few orders?",
+      "Are any of our collections showing products that are out of stock or retired?",
+      "What do customers usually buy together, and should that be a bundle?",
+      "What should we feature on the shop this month?",
+      "Which products are missing images or a proper description?",
+      "Did last month's new collection actually sell more?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Tuesday at 9am: weekly merchandising review",
+        "kind": "schedule",
+        "cron": "0 9 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly assortment review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When stock changes",
+        "kind": "event",
+        "topic": "inventory.adjusted"
+      }
+    ],
+    "name_suggestions": [
+      "Merchandising Lead",
+      "Head of Merchandising",
+      "Shelf Keeper"
+    ]
+  }
+}

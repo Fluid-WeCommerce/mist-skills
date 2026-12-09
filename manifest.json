@@ -2009,6 +2009,28 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "merchandising_lead",
+      "version": 1,
+      "path": "bots/merchandising_lead/v1.json",
+      "sha256": "1f2520c6bd1fa170134b5c1885f351c302c7dcd57a98a3bffaec0d9547c75006",
+      "files": {
+        "instructions.md": "6adfd738b178df9c5ffbea6770f99fdcc2548d9fe217cac3e55d09d2266ee1b5",
+        "persona.md": "a2adb1a0080ec60cd94df390c070f43fa8626692c1b7a1c2ebdca757345d140a"
+      },
+      "updated_at": "2026-12-08T00:00:00Z"
+    },
+    {
+      "key": "agentic_commerce_lead",
+      "version": 3,
+      "path": "bots/agentic_commerce_lead/v3.json",
+      "sha256": "752d2363a00b6f98ad2a6ea87d7c4a13b660872c34ebdcfe1095d8c251111e81",
+      "files": {
+        "instructions.md": "6d6443b36356b6f80fa48d8d6d3f0c70600d7032e467b8c35a226b133237eba2",
+        "persona.md": "02b39a60dbdc219e411d114c67863d0138b59d42402e58b28e7f5332e3c0cc51"
+      },
+      "updated_at": "2026-12-08T00:00:00Z"
     }
   ]
 }
