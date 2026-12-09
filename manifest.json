@@ -985,6 +985,15 @@
       "icon": "calendar-clock",
       "path": "operations/holiday-order-cutoffs.md",
       "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "slug": "finance/tax-calculation-check",
+      "name": "Tax calculation check",
+      "description": "Find the orders whose sales tax came from a backup rate, a failed or timed-out calculation, or a product with no tax category, trace each to its cause, and get a fix list ranked by the tax you may owe but didn't collect.",
+      "category": "finance",
+      "icon": "calculator",
+      "path": "finance/tax-calculation-check.md",
+      "updated_at": "2026-12-06T03:00:00Z"
     }
   ],
   "workflows": [
