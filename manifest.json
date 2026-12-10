@@ -2009,6 +2009,28 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "internal_audit_lead",
+      "version": 1,
+      "path": "bots/internal_audit_lead/v1.json",
+      "sha256": "017f3b1db4a7370bcbf74af8f0b2fbcbcd5203a4c1441f2da5b84956a5160b1d",
+      "files": {
+        "instructions.md": "a0f48e1430cd06fb5551944bf4269afe51ba18da2054a214d4010e59ff17b3c4",
+        "persona.md": "282fd34d6c8b2dc9fef79bdbdfcf55833f596c89e3a887b8fcaff70458d64631"
+      },
+      "updated_at": "2026-12-10T03:00:00Z"
+    },
+    {
+      "key": "field_compliance_officer",
+      "version": 2,
+      "path": "bots/field_compliance_officer/v2.json",
+      "sha256": "4724aa52acf8e2f548ae05815144a7c691e0f4ebccf54bdade4f6d2083a2403a",
+      "files": {
+        "instructions.md": "03aaa0b3513673ebd528f2b7cacf3cc15840912708b5dfee778c43aa9507b1fe",
+        "persona.md": "9c43d4e6f63b47536f0d5eee7b113da2c8ca73b962f866cec04d9d3dd34ac9e4"
+      },
+      "updated_at": "2026-12-10T03:00:00Z"
     }
   ]
 }
