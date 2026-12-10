@@ -81,7 +81,8 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
 
     PERMISSION_TALK = re.compile(
         r"\b(?:my|your|their|its|owner's|the bot's) permissions?\b"
-        r"|\bwhat you may call\b",
+        r"|\bwhat you may (?:call|do)\b"
+        r"|\b(?:my|your|their|the) owner's role\b",
         re.IGNORECASE,
     )
 
@@ -106,6 +107,11 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
     def test_the_check_catches_the_words_it_is_for(self) -> None:
         line = "When my owner asks me to do something their permissions allow, I do it."
         self.assertIsNotNone(self.PERMISSION_TALK.search(line))
+        self.assertIsNotNone(
+            self.PERMISSION_TALK.search(
+                "What you may do comes from your owner's role and from what your owner tells you."
+            )
+        )
         self.assertIsNone(
             self.PERMISSION_TALK.search("Who holds sensitive permissions: refunds and exports.")
         )
