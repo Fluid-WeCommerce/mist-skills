@@ -933,6 +933,15 @@
       "updated_at": "2026-11-27T12:00:00Z"
     },
     {
+      "slug": "finance/staff-order-overrides",
+      "name": "Staff order overrides",
+      "description": "List every order your own staff changed by hand in a period (created in the admin, marked paid with cash, marked free, edited after checkout, refunded or moved to another rep), group it by who did it, and flag the patterns an auditor would ask about, such as month-end bunching, the same reps benefiting, or staff changing orders on their own team.",
+      "category": "finance",
+      "icon": "user-search",
+      "path": "finance/staff-order-overrides.md",
+      "updated_at": "2026-12-10T03:00:00Z"
+    },
+    {
       "slug": "sales/enrollment-kit-scorecard",
       "name": "Enrollment kit scorecard",
       "description": "Judge each enrollment kit by what happens to the reps who join with it — reorders, autoship, refunds and who is still active 30, 60 and 90 days later — so you keep the kits that build a field and fix the ones that only sell a box.",
