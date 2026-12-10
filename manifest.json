@@ -1615,6 +1615,17 @@
       "updated_at": "2026-11-24T12:00:00Z"
     },
     {
+      "key": "chief_of_staff",
+      "version": 7,
+      "path": "bots/chief_of_staff/v7.json",
+      "sha256": "e307d16f3a13bc86272b57bb37fc599f29c94d85ed8396e44b2db4002d05eeef",
+      "files": {
+        "instructions.md": "74c261a22925326ca4fd223e0ce1a936111a81c054668617e119ca23538a5171",
+        "persona.md": "5ed8b40acb5f5206bfa8ab3e29ba7ef25c8a9836b1ab7e7224ff166d3adb2ed6"
+      },
+      "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
       "key": "moderator",
       "version": 6,
       "path": "bots/moderator/v6.json",
@@ -1769,6 +1780,17 @@
       "updated_at": "2026-12-04T12:00:00Z"
     },
     {
+      "key": "developer",
+      "version": 7,
+      "path": "bots/developer/v7.json",
+      "sha256": "356b552e1c1d07612518c0db3f22495cff47c075bdc3f835114c3e528c3ef1d6",
+      "files": {
+        "instructions.md": "35a2e2bb8ca3fd711304f59ea30f5633905ae49d5b7a5267b408f63939104f2b",
+        "persona.md": "125218413627bc76916e9400b589834aa591c0e6efec848eee66e6ee224ad446"
+      },
+      "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
       "key": "finance_controller",
       "version": 3,
       "path": "bots/finance_controller/v3.json",
@@ -1822,6 +1844,17 @@
         "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
       },
       "updated_at": "2026-11-22T12:00:00Z"
+    },
+    {
+      "key": "revenue_head",
+      "version": 11,
+      "path": "bots/revenue_head/v11.json",
+      "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
+      "files": {
+        "instructions.md": "f9714ef1556753ef5f895fcef62af107635492b575da1f78b8eeafe27d00ceb5",
+        "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
+      },
+      "updated_at": "2026-12-10T09:00:00Z"
     },
     {
       "key": "comp_plan_strategist",
@@ -2163,6 +2196,17 @@
         "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "moderator",
+      "version": 9,
+      "path": "bots/moderator/v9.json",
+      "sha256": "a90ca0382c77f4cab4de391bcba590533d0eddbe8770cf366f8716ac6f69eff0",
+      "files": {
+        "instructions.md": "c5e6dddf8a26e92219355a57477799abda4dea33986539c390c81380dc2eebe6",
+        "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
+      },
+      "updated_at": "2026-12-10T09:00:00Z"
     },
     {
       "key": "comp_plan_strategist",
