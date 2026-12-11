@@ -985,6 +985,15 @@
       "icon": "calendar-clock",
       "path": "operations/holiday-order-cutoffs.md",
       "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "slug": "onboarding/old-site-redirects",
+      "name": "Old Site Redirects",
+      "description": "When a store moves onto Fluid, map every address from its old site to the closest Fluid page, set up permanent redirects for the ones that changed, and prove each old link now lands on the right page.",
+      "category": "onboarding",
+      "icon": "signpost",
+      "path": "onboarding/old-site-redirects.md",
+      "updated_at": "2026-12-11T03:00:00Z"
     }
   ],
   "workflows": [
