@@ -2009,6 +2009,39 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "organic_search_lead",
+      "version": 1,
+      "path": "bots/organic_search_lead/v1.json",
+      "sha256": "9399edf19d274e36bae7029a9650bfbded6db330868c6cfc8c262f224a462b9c",
+      "files": {
+        "instructions.md": "c2c47555e53decf340d0a10c8128cc910c35a1c7ace7173471e38a01da63c960",
+        "persona.md": "dcfce7b77dee5b7880100eb6a1a98aa58a2614a223a35df3570a2f5250cc6b4f"
+      },
+      "updated_at": "2026-12-11T03:00:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 4,
+      "path": "bots/product_lifecycle_lead/v4.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "1743fb4bfad38885d46cb5c08e550dc494de0ee31d176442012bb87afa70fb2d",
+        "persona.md": "eb2d869a812ce3fb3d4a7c86a0b974a2fbc8a4b84e3cb90fbb13231666512c89"
+      },
+      "updated_at": "2026-12-11T03:00:00Z"
+    },
+    {
+      "key": "field_technology_lead",
+      "version": 2,
+      "path": "bots/field_technology_lead/v2.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "b47987a260f200dca96dd5b4e0b1f7be5f5bd41495fe7c0394db04a242226501",
+        "persona.md": "1b0a512e65b8bb215e65dcd65682d3d58415468368c7fa63529c0d67e6a01b1c"
+      },
+      "updated_at": "2026-12-11T03:00:00Z"
     }
   ]
 }
