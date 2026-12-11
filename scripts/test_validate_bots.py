@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -68,6 +69,52 @@ class BotTemplateFilesTest(unittest.TestCase):
             validate_catalog.CatalogValidationError, "duplicate bot key"
         ):
             validate_catalog.validate_bots(manifest)
+
+
+class LatestBotTemplateWordsTest(unittest.TestCase):
+    """A bot can do whatever its owner can, so the newest version of every
+    template must not teach it to weigh its own or its owner's permissions:
+    a bot told that talks about them, and people read that as a refusal.
+    Older versions are published and never change, so only the newest is
+    read. This catches a template branched from an older version that
+    brings such words back."""
+
+    PERMISSION_TALK = re.compile(
+        r"\b(?:my|your|their|its|owner's|the bot's) permissions?\b"
+        r"|\bwhat you may (?:call|do)\b"
+        r"|\b(?:my|your|their|the) owner's role\b",
+        re.IGNORECASE,
+    )
+
+    def latest_versions(self) -> list[dict]:
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        latest: dict[str, dict] = {}
+        for entry in manifest["bots"]:
+            if entry["version"] > latest.get(entry["key"], {"version": 0})["version"]:
+                latest[entry["key"]] = entry
+        return list(latest.values())
+
+    def test_newest_templates_do_not_weigh_the_bots_permissions(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.PERMISSION_TALK.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_check_catches_the_words_it_is_for(self) -> None:
+        line = "When my owner asks me to do something their permissions allow, I do it."
+        self.assertIsNotNone(self.PERMISSION_TALK.search(line))
+        self.assertIsNotNone(
+            self.PERMISSION_TALK.search(
+                "What you may do comes from your owner's role and from what your owner tells you."
+            )
+        )
+        self.assertIsNone(
+            self.PERMISSION_TALK.search("Who holds sensitive permissions: refunds and exports.")
+        )
 
 
 if __name__ == "__main__":
