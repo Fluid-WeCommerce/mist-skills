@@ -906,6 +906,15 @@
       "updated_at": "2026-11-28T12:00:00Z"
     },
     {
+      "slug": "marketing/google-checkout-eligibility",
+      "name": "Google checkout eligibility",
+      "description": "Sort the live catalog into what Google's in-ad and AI Mode checkout can sell (YouTube ads, AI Mode, Gemini) and what it can't, using Google's published exclusions, the Merchant Center connection and the Google Shopping listing review state, so ad spend goes to products a shopper can buy in a few taps.",
+      "category": "marketing",
+      "icon": "badge-check",
+      "path": "marketing/google-checkout-eligibility.md",
+      "updated_at": "2026-12-11T12:00:00Z"
+    },
+    {
       "slug": "operations/autoship-billing-days",
       "name": "Autoship billing days",
       "description": "Map which days of the month autoship renewals bill on, find the days that hurt (month-end dates that slip past the commission close, overloaded peaks, days that decline more), then design, preview and save blackout rules that move them, with your approval.",
