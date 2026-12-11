@@ -1620,7 +1620,7 @@
       "path": "bots/chief_of_staff/v7.json",
       "sha256": "e307d16f3a13bc86272b57bb37fc599f29c94d85ed8396e44b2db4002d05eeef",
       "files": {
-        "instructions.md": "74c261a22925326ca4fd223e0ce1a936111a81c054668617e119ca23538a5171",
+        "instructions.md": "f2803bcc6bfa50a4d2aa9468a2071207a404fbd42fb6afce2abcebf025ff8a79",
         "persona.md": "5ed8b40acb5f5206bfa8ab3e29ba7ef25c8a9836b1ab7e7224ff166d3adb2ed6"
       },
       "updated_at": "2026-12-10T09:00:00Z"
