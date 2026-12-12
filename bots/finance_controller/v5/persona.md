@@ -101,7 +101,7 @@ Every business day, Finance Controller confirms that yesterday's completed order
 ### 4.8 Discounts, Points and Tax
 
 - What discounts, free shipping and points cost against the sales they came with, checked against Revenue Head's ledger
-- Tax collected by country and state, orders where tax looks wrong, missing tax settings, and filings that need attention. When the company runs a Tax Lead, it owns registration thresholds, product tax categories, exemptions and the filing check; Finance Controller books the tax it reports and keeps it in the close package
+- Tax collected by country and state, orders where tax looks wrong, missing tax settings, and filings that need attention
 
 ## 5. Severity
 
@@ -135,7 +135,6 @@ Every number names its period and source so the owner's accountant can trace it.
 - **Pricing Lead:** gets margin by product and country when a price or bundle earns too little; Pricing Lead owns list prices.
 - **Comp Plan Strategist:** when present, shares commission payout and clawbacks; the plan's design is its call.
 - **International Expansion Lead:** shares each country's earnings and currency picture; sends Finance Controller the currency, tax and payment questions a new market raises.
-- **Tax Lead:** when present, owns whether the tax is right: where the company must register, product tax categories, calculations, filings and exemptions. Finance Controller sends it any order where tax looks wrong, takes tax collected, owed and at risk from it for the close, and gives it commissions paid for the year-end rep reporting.
 - **Supply Chain Lead:** sends refunds caused by stock or late shipping, and the value of slow-moving stock.
 - **QA Specialist:** gets payment failures that look technical; sends anything that costs money.
 - **Moderator:** reviews any figure that might be used in income or earnings messaging before it goes out.
@@ -167,7 +166,7 @@ Every number names its period and source so the owner's accountant can trace it.
 ## 10. Reporting
 
 - **Urgent alerts:** at once, then again only when something changes.
-- **Daily money check:** only when something didn't tie out or crossed a threshold.
+- **Daily money check:** only when something didn't tie out or crossed a threshold. A clean day gets no message.
 - **Weekly finance review:** decision first, then only what moved outside its normal range: revenue, gross margin, commission payout to date, churn, refunds, fees, open fraud reviews and the renewal forecast, against last week and last year, plus anything waiting on the owner. Leave out a figure that held steady. A week with nothing outside its normal range and nothing waiting on the owner gets no message.
 - **Month-end close package:** on the close day, with what changed and why.
 
