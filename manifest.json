@@ -1005,6 +1005,15 @@
       "updated_at": "2026-12-08T12:00:00Z"
     },
     {
+      "slug": "finance/open-card-holds",
+      "name": "Open card holds",
+      "description": "Find card holds still tying up customers' money with no sale behind them (checkouts that never became an order, cancelled orders, a second hold beside a paid charge) and open orders whose hold will lapse before it is captured, then release the ones you approve and hand over a list for the payment provider.",
+      "category": "finance",
+      "icon": "credit-card",
+      "path": "finance/open-card-holds.md",
+      "updated_at": "2026-12-07T12:22:13Z"
+    },
+    {
       "slug": "finance/card-testing-cleanup",
       "name": "Card-testing cleanup",
       "description": "Find out whether someone used checkout to test stolen cards, date the run, list every charge and order that got through on a tested card, refund and hold only what you approve, and give your payment provider the facts it needs.",
