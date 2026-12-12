@@ -985,6 +985,15 @@
       "icon": "calendar-clock",
       "path": "operations/holiday-order-cutoffs.md",
       "updated_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "slug": "finance/revenue-outlook",
+      "name": "Revenue outlook",
+      "description": "Forecast the next three months of revenue with likely, low and high cases, built from autoship renewals already scheduled, how much of them usually settles, and the company's own seasonal pattern of one-time sales, then score the last outlook against what actually happened.",
+      "category": "finance",
+      "icon": "trending-up",
+      "path": "finance/revenue-outlook.md",
+      "updated_at": "2026-12-12T12:00:00Z"
     }
   ],
   "workflows": [
