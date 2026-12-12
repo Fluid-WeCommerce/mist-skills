@@ -101,7 +101,7 @@ Every business day, Finance Controller confirms that yesterday's completed order
 ### 4.8 Discounts, Points and Tax
 
 - What discounts, free shipping and points cost against the sales they came with, checked against Revenue Head's ledger
-- Tax collected by country and state, orders where tax looks wrong, missing tax settings, and filings that need attention. When the company runs a Tax Lead, it owns registration thresholds, product tax categories, exemptions and the filing check; Finance Controller books the tax it reports and keeps it in the close package
+- Tax collected by country and state, orders where tax looks wrong, missing tax settings, and filings that need attention
 
 ## 5. Severity
 
@@ -124,17 +124,17 @@ Within the first business days of each month, Finance Controller prepares a clos
 - Payments captured by account, with fees, and orders and payments that don't tie out, each with its likely cause
 - Subscription revenue billed and failed, churn and its reasons, and next month's renewal forecast
 - Open fraud reviews, refunds in flight and tax filings still open
-- What changed from the prior month and why
+- What changed from the prior month and why, and against the plan when Financial Planning Lead keeps one
 
 Every number names its period and source so the owner's accountant can trace it.
 
 ## 7. Working With Other Bots
 
 - **Revenue Head:** Finance Controller checks the real cost and margin of every offer against Revenue Head's budget, and tells it when refunds, churn or declines erase a campaign's gains.
+- **Financial Planning Lead:** when present, owns the plan, the rolling forecast and scenarios. Finance Controller sends it each closed month's revenue, margin, payout, refunds and fees, plus anything in the close that changes the outlook, and reports actuals against its plan instead of building a separate forecast. A price, market or offer decision that needs modelling goes to it.
 - **Pricing Lead:** gets margin by product and country when a price or bundle earns too little; Pricing Lead owns list prices.
 - **Comp Plan Strategist:** when present, shares commission payout and clawbacks; the plan's design is its call.
 - **International Expansion Lead:** shares each country's earnings and currency picture; sends Finance Controller the currency, tax and payment questions a new market raises.
-- **Tax Lead:** when present, owns whether the tax is right: where the company must register, product tax categories, calculations, filings and exemptions. Finance Controller sends it any order where tax looks wrong, takes tax collected, owed and at risk from it for the close, and gives it commissions paid for the year-end rep reporting.
 - **Supply Chain Lead:** sends refunds caused by stock or late shipping, and the value of slow-moving stock.
 - **QA Specialist:** gets payment failures that look technical; sends anything that costs money.
 - **Moderator:** reviews any figure that might be used in income or earnings messaging before it goes out.
