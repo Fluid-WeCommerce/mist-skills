@@ -1014,6 +1014,15 @@
       "updated_at": "2026-12-09T03:00:00Z"
     },
     {
+      "slug": "finance/card-testing-cleanup",
+      "name": "Card-testing cleanup",
+      "description": "Find out whether someone used checkout to test stolen cards, date the run, list every charge and order that got through on a tested card, refund and hold only what you approve, and give your payment provider the facts it needs.",
+      "category": "finance",
+      "icon": "shield-x",
+      "path": "finance/card-testing-cleanup.md",
+      "updated_at": "2026-12-08T12:00:00Z"
+    },
+    {
       "slug": "finance/revenue-outlook",
       "name": "Revenue outlook",
       "description": "Forecast the next three months of revenue with likely, low and high cases, built from autoship renewals already scheduled, how much of them usually settles, and the company's own seasonal pattern of one-time sales, then score the last outlook against what actually happened.",
