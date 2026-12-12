@@ -987,6 +987,15 @@
       "updated_at": "2026-12-04T12:00:00Z"
     },
     {
+      "slug": "marketing/agent-shipping-promise-check",
+      "name": "Agent shipping promise check",
+      "description": "Check, country by country, whether a shopper's AI agent could quote this store's shipping price, free-shipping threshold and delivery time before checkout, from the store's shipping methods and rate tables, and list the gaps to fix first.",
+      "category": "marketing",
+      "icon": "truck",
+      "path": "marketing/agent-shipping-promise-check.md",
+      "updated_at": "2026-12-08T12:00:00Z"
+    },
+    {
       "slug": "finance/revenue-outlook",
       "name": "Revenue outlook",
       "description": "Forecast the next three months of revenue with likely, low and high cases, built from autoship renewals already scheduled, how much of them usually settles, and the company's own seasonal pattern of one-time sales, then score the last outlook against what actually happened.",
