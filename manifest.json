@@ -906,6 +906,15 @@
       "updated_at": "2026-11-28T12:00:00Z"
     },
     {
+      "slug": "marketing/chatgpt-ads-shortlist",
+      "name": "ChatGPT Ads shortlist",
+      "description": "Before the store buys ChatGPT product ads, check which best sellers are actually in Fluid's OpenAI product feed, rank the ones worth advertising, and write a one-page brief to paste into OpenAI's Ads Manager.",
+      "category": "marketing",
+      "icon": "megaphone",
+      "path": "marketing/chatgpt-ads-shortlist.md",
+      "updated_at": "2026-12-12T12:00:00Z"
+    },
+    {
       "slug": "operations/autoship-billing-days",
       "name": "Autoship billing days",
       "description": "Map which days of the month autoship renewals bill on, find the days that hurt (month-end dates that slip past the commission close, overloaded peaks, days that decline more), then design, preview and save blackout rules that move them, with your approval.",
