@@ -994,6 +994,15 @@
       "icon": "package-x",
       "path": "compliance/rep-exit-buyback-check.md",
       "updated_at": "2026-12-05T12:00:00Z"
+    },
+    {
+      "slug": "finance/revenue-outlook",
+      "name": "Revenue outlook",
+      "description": "Forecast the next three months of revenue with likely, low and high cases, built from autoship renewals already scheduled, how much of them usually settles, and the company's own seasonal pattern of one-time sales, then score the last outlook against what actually happened.",
+      "category": "finance",
+      "icon": "trending-up",
+      "path": "finance/revenue-outlook.md",
+      "updated_at": "2026-12-12T12:00:00Z"
     }
   ],
   "workflows": [
@@ -2018,6 +2027,39 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "financial_planning_lead",
+      "version": 1,
+      "path": "bots/financial_planning_lead/v1.json",
+      "sha256": "09e0637a85512c0cecdf8b17f01e02612962a172ec2261466a56e5629589406c",
+      "files": {
+        "instructions.md": "6dd363c5408b81a8d6173e05e2a8569026f25cb68cc7c9a6cb1bdabf5c0b7a6f",
+        "persona.md": "38233ec18d79f2dc1f11283c014f752d01a19bb60ecb0f72294dff75bbaac3f4"
+      },
+      "updated_at": "2026-12-12T12:00:00Z"
+    },
+    {
+      "key": "finance_controller",
+      "version": 4,
+      "path": "bots/finance_controller/v4.json",
+      "sha256": "e64bbacd37022290420207ad14913c035528f2709a029b3a40aa60338dd3795c",
+      "files": {
+        "instructions.md": "3cfcbaa77c6d4d75d0ac7bb9b425d2521769d5de2b58884e4a5f229739f81288",
+        "persona.md": "6aaabc8fe81c085e8d6a22c25c9c18322787912e706632c85cd22bdb799c2bc9"
+      },
+      "updated_at": "2026-12-12T12:00:00Z"
+    },
+    {
+      "key": "data_insights_lead",
+      "version": 2,
+      "path": "bots/data_insights_lead/v2.json",
+      "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
+      "files": {
+        "instructions.md": "7dfdd06e65c6b84aad75076b28c3f1fc1e5d00a3a7483d5584f16b643417e68d",
+        "persona.md": "805dcc6da14009160d370ef69ba0d9d37e3ab38815b3616ae2d02d8f9cc5ce65"
+      },
+      "updated_at": "2026-12-12T12:00:00Z"
     }
   ]
 }
