@@ -2058,6 +2058,17 @@
       "updated_at": "2026-12-12T12:00:00Z"
     },
     {
+      "key": "financial_planning_lead",
+      "version": 2,
+      "path": "bots/financial_planning_lead/v2.json",
+      "sha256": "09e0637a85512c0cecdf8b17f01e02612962a172ec2261466a56e5629589406c",
+      "files": {
+        "instructions.md": "2b6c0d912ad8e64402d6081250e62082dc8ac844960c9b6170ff2eaa9c5a0b7c",
+        "persona.md": "e85ae423447b2c6b930d80420dde059bb672a0cbf1446c4274300ef4669c3941"
+      },
+      "updated_at": "2026-12-13T11:00:00Z"
+    },
+    {
       "key": "finance_controller",
       "version": 4,
       "path": "bots/finance_controller/v4.json",
