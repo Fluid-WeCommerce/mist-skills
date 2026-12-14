@@ -116,6 +116,32 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             self.PERMISSION_TALK.search("Who holds sensitive permissions: refunds and exports.")
         )
 
+    # An authoring note left in a template ("**Pending:** X's script will be
+    # added here") is read by the bot as part of its job, and it can repeat
+    # it to the owner.
+    AUTHORING_NOTE = re.compile(
+        r"\*\*(?:Pending|TODO|TBD)\b|\bTODO\b|\bwill be added here\b",
+        re.IGNORECASE,
+    )
+
+    def test_newest_templates_carry_no_authoring_notes(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.AUTHORING_NOTE.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_note_check_catches_a_placeholder(self) -> None:
+        self.assertIsNotNone(
+            self.AUTHORING_NOTE.search("**Pending:** Sarah's QA droplet script will be added here.")
+        )
+        self.assertIsNone(
+            self.AUTHORING_NOTE.search("- Pending requests from AI agents asking for access")
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
