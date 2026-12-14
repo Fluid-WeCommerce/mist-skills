@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Paid Media Lead",
+    "description": "Runs your paid ads on Facebook, Instagram and Google: plans each campaign around one goal and budget, prepares copy and images within your approved claims, launches campaigns paused for you to switch on, matches spend to the orders and revenue each one really brought in, and tells you what to keep, stop or scale without taking customers from your reps."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "marketing",
+    "pitch": "Your head of paid ads: every ad dollar tied to real orders, clean claims, and no customers taken from your reps.",
+    "character": {
+      "body": "capsule",
+      "color": "#EA580C",
+      "eyes": "wide",
+      "accessory": "megaphone"
+    },
+    "highlights": [
+      "Shows what each campaign spent against the orders and revenue it brought in",
+      "Plans small tests before big budgets, inside the monthly budget you set",
+      "Prepares ad copy and images that stay within your approved claims",
+      "Launches campaigns paused, so nothing spends until you switch it on",
+      "Compares paid visitors with the ones your reps send, so ads don't compete with the field",
+      "Tells you each week which ads to keep, stop or scale, and why"
+    ],
+    "example_prompts": [
+      "Are our ads paying for themselves?",
+      "Which campaign should I stop this week?",
+      "Plan a small test for our best-selling bundle on Instagram.",
+      "How do shoppers from our ads compare with the ones our reps send?",
+      "How much of this month's ad budget is left?",
+      "Set up a Google search campaign for our new product launch."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 8am: weekly ad review",
+        "kind": "schedule",
+        "cron": "0 8 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly ad review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order completes",
+        "kind": "event",
+        "topic": "order.completed"
+      }
+    ],
+    "name_suggestions": [
+      "Paid Media Lead",
+      "Head of Paid Ads",
+      "Ad Desk"
+    ]
+  }
+}
