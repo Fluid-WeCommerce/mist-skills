@@ -2256,6 +2256,17 @@
       "updated_at": "2026-12-12T18:00:00Z"
     },
     {
+      "key": "data_insights_lead",
+      "version": 4,
+      "path": "bots/data_insights_lead/v4.json",
+      "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
+      "files": {
+        "instructions.md": "94c50e496c75843d8dc59280a0c06bacace00e84accceda458076c08bab18d90",
+        "persona.md": "6a3b090c493763fb211a67fdcc550cb9da94f222e50eb39d502bb789c4dcaf53"
+      },
+      "updated_at": "2026-12-14T11:00:00Z"
+    },
+    {
       "key": "product_safety_lead",
       "version": 2,
       "path": "bots/product_safety_lead/v2.json",
