@@ -1640,6 +1640,17 @@
       "updated_at": "2026-11-23T12:00:00Z"
     },
     {
+      "key": "qa_specialist",
+      "version": 10,
+      "path": "bots/qa_specialist/v10.json",
+      "sha256": "b9efd5eeb3b13cf09d4e27802cf70409e1dfa985fa427fb3b513007fcbee2753",
+      "files": {
+        "instructions.md": "b0bc54eaae868b7344da7593c029d6afba7c8c05827a8d17138746f27ee81d1e",
+        "persona.md": "29dd542d8f152430f12b3ba9dfbce3cdcbf1563e12eae82e7f54c86cd4ca48c5"
+      },
+      "updated_at": "2026-12-14T11:00:00Z"
+    },
+    {
       "key": "chief_of_staff",
       "version": 6,
       "path": "bots/chief_of_staff/v6.json",
