@@ -1964,8 +1964,8 @@
       "path": "bots/leader_relations_lead/v2.json",
       "sha256": "5e1cd5e0fd68c0e5461f3b5ec60a6c2042717cfcff3a2fc14acb0028f06e5d7a",
       "files": {
-        "instructions.md": "87c08d83172394497903d52eb2603965822b7015f797aecf24f8664d48484656",
-        "persona.md": "90a35a2a19696062050abb381594c647ff6c405883f55ad269c320e7b0e3a14c"
+        "instructions.md": "357ee651f386e9896c30a76f0cb16f800b4cd4aa90d9deb2d79d8a04c90fcdce",
+        "persona.md": "677028761310b4128aa154c4460f8d8cd907fcab07f006663a8ceed548a9d05f"
       },
       "updated_at": "2026-12-14T11:00:00Z"
     },
