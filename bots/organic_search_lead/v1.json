@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "SEO & Organic Search Lead",
+    "description": "Grows the visitors and sales search engines send you for free: tracks what organic search brings and where it lands, keeps every page that should be found open to search engines and the rest out, writes search titles and descriptions that earn the click, and makes sure no old link turns into an error page."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "marketing",
+    "pitch": "Your head of SEO: gets your pages found on Google and Bing, earns the click, and never lets an old link break.",
+    "character": {
+      "body": "capsule",
+      "color": "#15803D",
+      "eyes": "wide",
+      "accessory": "magnifier"
+    },
+    "highlights": [
+      "Shows how many visitors search engines send you, where they land and what those pages sell",
+      "Finds best sellers and key pages hidden from search, and pages that shouldn't be found",
+      "Keeps your sitemap, domains and robots file telling search engines one clear story",
+      "Drafts search titles and descriptions for the pages that matter most, claims checked first",
+      "Plans a redirect for every address that changes or retires, so old links keep working",
+      "Lays out whether your reps' sites should be listed, with your own numbers"
+    ],
+    "example_prompts": [
+      "How many visitors did search engines send us this month, and to which pages?",
+      "Which of our best sellers can't be found on Google?",
+      "Which pages still use our default search description?",
+      "Do any old links lead to an error page?",
+      "We're retiring three products next month. Where should their pages send people?",
+      "Should our reps' sites show up in search results?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Tuesday at 9am: weekly search check",
+        "kind": "schedule",
+        "cron": "0 9 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly organic review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      }
+    ],
+    "name_suggestions": [
+      "SEO & Organic Search Lead",
+      "Head of SEO",
+      "Search Lead"
+    ]
+  }
+}
