@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Business Systems & Integrations Lead",
+    "description": "Keeps Fluid and your commission back office telling the same story: watches every sync, finds orders and customers that reached one system but not the other, gets them across before the commission cutoff, keeps product and market matches between the two systems right, and makes sure a change on either side never breaks the other."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of business systems: every order reaches your back office before commissions close, and you hear about a broken sync before your reps do.",
+    "character": {
+      "body": "square",
+      "color": "#475569",
+      "eyes": "dots",
+      "accessory": "antenna"
+    },
+    "highlights": [
+      "Watches every back-office sync: success rate, failures by cause, and syncs that have gone quiet",
+      "Finds orders and customers that reached one system but not the other, and what they're worth",
+      "Checks before every commission cutoff that the run will start from complete sales",
+      "Catches new products, kits and markets with no match in your back office before their orders fail",
+      "Watches webhook deliveries and the reporting copy so other systems and reports stay current",
+      "Runs a calm recovery when a sync stops, then proves the two systems agree again"
+    ],
+    "example_prompts": [
+      "Did every order from yesterday reach Exigo?",
+      "Are we ready for Friday's commission close?",
+      "Why are Canadian orders being held in the back office?",
+      "Which products don't have a match in our back office yet?",
+      "Which webhooks have been failing this week?",
+      "We're upgrading our back office next month. What should we test?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every day at 6am: sync and matching check",
+        "kind": "schedule",
+        "cron": "0 6 * * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Monday at 9am: weekly systems review",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a company health area changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      }
+    ],
+    "name_suggestions": [
+      "Business Systems Lead",
+      "Bridge",
+      "Sync"
+    ]
+  }
+}

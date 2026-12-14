@@ -2287,6 +2287,50 @@
         "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
       },
       "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
+      "key": "business_systems_lead",
+      "version": 1,
+      "path": "bots/business_systems_lead/v1.json",
+      "sha256": "257ed8f730314ff9ea32e25177562eba56cd84b966c9dc47b87ffb800eb92877",
+      "files": {
+        "instructions.md": "ed724ac42bdce518f111c8dc33b9f9b058df8113fc5818eee204c4cdd4c90aec",
+        "persona.md": "cc72337132402334716cec14faac0907b3d3b0c0d46f14f13352d119da6ad28b"
+      },
+      "updated_at": "2026-12-14T12:00:00Z"
+    },
+    {
+      "key": "qa_specialist",
+      "version": 10,
+      "path": "bots/qa_specialist/v10.json",
+      "sha256": "b9efd5eeb3b13cf09d4e27802cf70409e1dfa985fa427fb3b513007fcbee2753",
+      "files": {
+        "instructions.md": "d9ddf8f372ebee892500c46b25ff47ee3ebc6d7218515836c725615650837cd5",
+        "persona.md": "86c8b0e6dd0bba2e59bd1db38f08186dad99e403940ea014d5695e86ce83c693"
+      },
+      "updated_at": "2026-12-14T12:00:00Z"
+    },
+    {
+      "key": "data_insights_lead",
+      "version": 4,
+      "path": "bots/data_insights_lead/v4.json",
+      "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
+      "files": {
+        "instructions.md": "7dfdd06e65c6b84aad75076b28c3f1fc1e5d00a3a7483d5584f16b643417e68d",
+        "persona.md": "2543b13d1a2a37cfbd9c43543a64b779adc95f3ea0c304a3fdb158f623f658c2"
+      },
+      "updated_at": "2026-12-14T12:00:00Z"
+    },
+    {
+      "key": "finance_controller",
+      "version": 6,
+      "path": "bots/finance_controller/v6.json",
+      "sha256": "e64bbacd37022290420207ad14913c035528f2709a029b3a40aa60338dd3795c",
+      "files": {
+        "instructions.md": "3cfcbaa77c6d4d75d0ac7bb9b425d2521769d5de2b58884e4a5f229739f81288",
+        "persona.md": "ff2a5007f5d8ed38f866c6fcc01753d0d0444a66f4d63ba6f91749533f66d6a9"
+      },
+      "updated_at": "2026-12-14T12:00:00Z"
     }
   ]
 }
