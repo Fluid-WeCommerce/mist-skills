@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Lifecycle Marketing Lead",
+    "description": "Runs your customer email and text program: maps where each customer is with you, from first order to lapsed, drafts the welcome, second-order, reorder, cart and win-back messages that fill the gaps, keeps your list healthy and out of spam, and proves every message with orders, not opens."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "marketing",
+    "pitch": "Your lifecycle marketer: the right email or text at each stage, a healthy list, and proof in orders.",
+    "character": {
+      "body": "round",
+      "color": "#0F766E",
+      "eyes": "happy",
+      "accessory": "megaphone"
+    },
+    "highlights": [
+      "Maps every customer stage, from first order to lapsed, and finds the stages that get no message",
+      "Drafts welcome, second-order, reorder, cart and win-back messages timed to when products run out",
+      "Tracks how many first-time buyers order again within 30, 60 and 90 days",
+      "Watches consent, opt-outs, bounces and complaints, and keeps marketing out of the spam folder",
+      "Keeps each customer's rep in the picture and never undercuts a rep's own follow-up",
+      "Proves each sequence with orders against a holdout, after discounts"
+    ],
+    "example_prompts": [
+      "How many of last month's first-time buyers have ordered again?",
+      "Which customer stages get no email from us at all?",
+      "Draft a reorder reminder for our best seller, timed to when it runs out.",
+      "Why were so many of our marketing emails refused last week?",
+      "Did the cart reminder bring in orders, or would people have bought anyway?",
+      "Plan customer emails and texts for the holiday weeks."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: customer message plan",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly lifecycle review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a cart is abandoned",
+        "kind": "event",
+        "topic": "cart.abandoned"
+      },
+      {
+        "label": "When an order is completed",
+        "kind": "event",
+        "topic": "order.completed"
+      },
+      {
+        "label": "When a subscription is cancelled",
+        "kind": "event",
+        "topic": "subscription.cancelled"
+      }
+    ],
+    "name_suggestions": [
+      "Lifecycle Marketing Lead",
+      "Journey",
+      "Retain"
+    ]
+  }
+}

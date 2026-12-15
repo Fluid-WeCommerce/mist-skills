@@ -2287,6 +2287,28 @@
         "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
       },
       "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
+      "key": "lifecycle_marketing_lead",
+      "version": 1,
+      "path": "bots/lifecycle_marketing_lead/v1.json",
+      "sha256": "c9ebc7a7354b5b4b258fa976cf25b1600ccdb5323f1d5f70faca636316d46665",
+      "files": {
+        "instructions.md": "42dc5016644a179c9c3171278d8ac8719b59e96e7ea13478ed2a10e520d2fed5",
+        "persona.md": "26247fd1b41f8a958e0f68940c9cc09b815bba2360c2604cb13f5477b3660055"
+      },
+      "updated_at": "2026-12-15T12:00:00Z"
+    },
+    {
+      "key": "privacy_officer",
+      "version": 3,
+      "path": "bots/privacy_officer/v3.json",
+      "sha256": "8370ca6e36f47b3715f2fced11c8f72ae41bfefab92c134ba68e19811c4f9673",
+      "files": {
+        "instructions.md": "77f264253d72c35197121a70dfad4a6a4754f9ee5e4dc56acfb1f76a7a6c3c02",
+        "persona.md": "2f05d34373f6ee0178c41d60254e98847536061f6358b6dcf49fb451ec0ed05e"
+      },
+      "updated_at": "2026-12-15T12:00:00Z"
     }
   ]
 }
