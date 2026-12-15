@@ -2331,6 +2331,28 @@
         "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
       },
       "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 3,
+      "path": "bots/marketplace_lead/v3.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "19298abfa33f0ce2e24cf67e578a31aa499e304d9b74877bba4b530f0797611e",
+        "persona.md": "57ab4df06429f30c8825c18e5ad27fc4555c1a9a076367a6877d58b8a8e4666f"
+      },
+      "updated_at": "2026-12-15T10:30:00Z"
+    },
+    {
+      "key": "field_communications_lead",
+      "version": 5,
+      "path": "bots/field_communications_lead/v5.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "2268c37c194baea4a9d7dd0e5d72eb5ada26b3525670abacf284a12e1dc56c61",
+        "persona.md": "c65f564ce76553a02f3822bff909c22a524f7472dcc0f56212944102ccc519aa"
+      },
+      "updated_at": "2026-12-15T10:30:00Z"
     }
   ]
 }
