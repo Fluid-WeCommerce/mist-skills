@@ -143,5 +143,28 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
         )
 
 
+    # A flat "you can't do it" teaches the bot to stop at the wall. Where a
+    # step really is the owner's (signing in to a marketplace), the template
+    # names that one step instead, and the bot does everything around it.
+    FLAT_REFUSAL = re.compile(r"\byou can't do (?:it|that|this)\b", re.IGNORECASE)
+
+    def test_newest_templates_name_the_step_instead_of_refusing(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.FLAT_REFUSAL.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_refusal_check_catches_a_flat_no(self) -> None:
+        self.assertIsNotNone(
+            self.FLAT_REFUSAL.search("Reconnecting needs the owner to sign in. You can't do it for them.")
+        )
+        self.assertIsNone(
+            self.FLAT_REFUSAL.search("You can't remove posts on outside platforms; flag them instead.")
+        )
+
 if __name__ == "__main__":
     unittest.main()
