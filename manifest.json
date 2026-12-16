@@ -1021,6 +1021,15 @@
       "icon": "trending-up",
       "path": "finance/revenue-outlook.md",
       "updated_at": "2026-12-12T12:00:00Z"
+    },
+    {
+      "slug": "finance/payment-backup-check",
+      "name": "Payment backup check",
+      "description": "Check, country by country, that checkout, autoship renewals and staff orders can still take payment if the main payment provider fails, find backups that can't take renewals or have never handled a payment, and fix the backup order only where you approve.",
+      "category": "finance",
+      "icon": "shield-check",
+      "path": "finance/payment-backup-check.md",
+      "updated_at": "2026-12-16T12:00:00Z"
     }
   ],
   "workflows": [
