@@ -1021,6 +1021,15 @@
       "icon": "trending-up",
       "path": "finance/revenue-outlook.md",
       "updated_at": "2026-12-12T12:00:00Z"
+    },
+    {
+      "slug": "sales/promo-dependence-check",
+      "name": "Promo dependence check",
+      "description": "Show how much of the last 90 days of revenue landed inside discount windows versus outside them, so you know whether shoppers and AI assistants are being trained to wait for the next sale.",
+      "category": "sales",
+      "icon": "percent",
+      "path": "sales/promo-dependence-check.md",
+      "updated_at": "2026-12-16T10:30:00Z"
     }
   ],
   "workflows": [
