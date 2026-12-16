@@ -2287,6 +2287,50 @@
         "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
       },
       "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
+      "key": "payments_lead",
+      "version": 1,
+      "path": "bots/payments_lead/v1.json",
+      "sha256": "d18cc00f3a9ad9e4c481ae8c20f37ddd3e6d1874ae8ae585b2a935b7c27d93c8",
+      "files": {
+        "instructions.md": "425227882e4c678a765d930a64f2f30d4648200792066b0f65787bce8c097279",
+        "persona.md": "ef5fea65d621f9d70ae0b87e14ebdda93f80e791961d5fd3e45c096e16cd74ac"
+      },
+      "updated_at": "2026-12-16T12:00:00Z"
+    },
+    {
+      "key": "finance_controller",
+      "version": 6,
+      "path": "bots/finance_controller/v6.json",
+      "sha256": "e64bbacd37022290420207ad14913c035528f2709a029b3a40aa60338dd3795c",
+      "files": {
+        "instructions.md": "3cfcbaa77c6d4d75d0ac7bb9b425d2521769d5de2b58884e4a5f229739f81288",
+        "persona.md": "c681b40318011a1bb97ca52eb555cc5b2f420fdee3d5a94a9abc609113701861"
+      },
+      "updated_at": "2026-12-16T12:00:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 5,
+      "path": "bots/international_expansion_lead/v5.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "85afcc8c8ec6269f1780eedcce22172aeb84de34d1d05fbdd38b80da0d25b999",
+        "persona.md": "ed9f6622c6b04cb5ea242a8c4e359041e90601104f2f807f1e62623fdedb77f2"
+      },
+      "updated_at": "2026-12-16T12:00:00Z"
+    },
+    {
+      "key": "qa_specialist",
+      "version": 10,
+      "path": "bots/qa_specialist/v10.json",
+      "sha256": "b9efd5eeb3b13cf09d4e27802cf70409e1dfa985fa427fb3b513007fcbee2753",
+      "files": {
+        "instructions.md": "b0bc54eaae868b7344da7593c029d6afba7c8c05827a8d17138746f27ee81d1e",
+        "persona.md": "0e44d8a30f43d636fbde307827ea15a5c998c174fd0b6e2b6aa900eebf6c1fae"
+      },
+      "updated_at": "2026-12-16T12:00:00Z"
     }
   ]
 }
