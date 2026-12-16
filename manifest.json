@@ -2353,6 +2353,17 @@
         "persona.md": "c65f564ce76553a02f3822bff909c22a524f7472dcc0f56212944102ccc519aa"
       },
       "updated_at": "2026-12-15T10:30:00Z"
+    },
+    {
+      "key": "privacy_officer",
+      "version": 3,
+      "path": "bots/privacy_officer/v3.json",
+      "sha256": "8370ca6e36f47b3715f2fced11c8f72ae41bfefab92c134ba68e19811c4f9673",
+      "files": {
+        "instructions.md": "238ddc6cc10d3c86d520abd8b52d72cfb27575232e757ab5e3746ec08f5d995c",
+        "persona.md": "65417a1e76145329761fbfc7c2e3802010af9962f2d57c7e99d5d320edd95e9f"
+      },
+      "updated_at": "2026-12-16T10:30:00Z"
     }
   ]
 }
