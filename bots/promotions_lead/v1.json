@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Promotions & Offers Lead",
+    "description": "Runs your promotions as an investment: keeps one calendar of every customer, rep and enrollment offer, designs each one around a clear goal and budget, checks it's set up exactly right before it starts, catches leaking codes while it runs, and shows what each offer really added after the dip that follows."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "sales",
+    "pitch": "Your head of promotions: fewer, better offers, set up right, and an honest answer on what each one earned.",
+    "character": {
+      "body": "round",
+      "color": "#E11D48",
+      "eyes": "happy",
+      "accessory": "star"
+    },
+    "highlights": [
+      "Keeps one promotion calendar and catches offers that collide or stack",
+      "Writes a goal, budget and limits for every offer before it's built",
+      "Checks dates, countries, limits, gift stock and commission volume before launch",
+      "Spots codes spreading beyond the rep or partner they were made for",
+      "Measures added sales after the post-promotion dip, net of the full cost",
+      "Tracks how dependent your customers are becoming on discounts"
+    ],
+    "example_prompts": [
+      "Which of last quarter's promotions actually paid for themselves?",
+      "Plan our offers for the next three months.",
+      "Is the holiday free gift set up right in every country?",
+      "Which promo codes should we close?",
+      "Are customers starting to wait for our sales?",
+      "Design an enrollment offer that brings reps who stay."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: weekly promotion review",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every day at 8am: live offer check",
+        "kind": "schedule",
+        "cron": "0 8 * * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 2nd at 9am: monthly promotion review",
+        "kind": "schedule",
+        "cron": "0 9 2 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When stock changes",
+        "kind": "event",
+        "topic": "inventory.adjusted"
+      }
+    ],
+    "name_suggestions": [
+      "Promotions & Offers Lead",
+      "Head of Promotions",
+      "Offer Strategist"
+    ]
+  }
+}
