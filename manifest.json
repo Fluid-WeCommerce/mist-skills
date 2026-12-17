@@ -1021,6 +1021,15 @@
       "icon": "trending-up",
       "path": "finance/revenue-outlook.md",
       "updated_at": "2026-12-12T12:00:00Z"
+    },
+    {
+      "slug": "finance/revenue-cutoff-check",
+      "name": "Revenue cut-off check",
+      "description": "At month end, find every paid order that hadn't shipped by the last day of the month, total the revenue that belongs in the next month by currency and country, show what moved since last month, and save a dated schedule your accountant can book from.",
+      "category": "finance",
+      "icon": "calendar-clock",
+      "path": "finance/revenue-cutoff-check.md",
+      "updated_at": "2026-12-17T12:00:00Z"
     }
   ],
   "workflows": [
