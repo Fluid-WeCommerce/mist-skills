@@ -2364,6 +2364,28 @@
         "persona.md": "65417a1e76145329761fbfc7c2e3802010af9962f2d57c7e99d5d320edd95e9f"
       },
       "updated_at": "2026-12-16T10:30:00Z"
+    },
+    {
+      "key": "finance_controller",
+      "version": 6,
+      "path": "bots/finance_controller/v6.json",
+      "sha256": "872101b79870e510bb2c5a796292d37f6d9c6c4c0f686515718d151d42ba8291",
+      "files": {
+        "instructions.md": "59300aa37b35b2db11cb1c6611951213bd3fc0e27a07ec6c3186c26180f3ad8d",
+        "persona.md": "1716b910caf9a9ddb0aa12d613dfbfed913651909fa393e7972d468d02761f20"
+      },
+      "updated_at": "2026-12-17T10:30:00Z"
+    },
+    {
+      "key": "financial_planning_lead",
+      "version": 3,
+      "path": "bots/financial_planning_lead/v3.json",
+      "sha256": "5e947a83fd515b389777aadd5d92ad5e81cac6da4b16881b4ecc6a0b64a31ae1",
+      "files": {
+        "instructions.md": "7122b6b31c4ed14e960b4b61e73ce9c84821ba029296f3f9d486293195099bbd",
+        "persona.md": "a0e8be059ee014f617b2f7d3e57f2feeb4f5ef5af49a2e2fe40af5bf83a4f22c"
+      },
+      "updated_at": "2026-12-17T10:30:00Z"
     }
   ]
 }
