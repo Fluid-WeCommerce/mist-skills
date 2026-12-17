@@ -2287,6 +2287,39 @@
         "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
       },
       "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
+      "key": "promotions_lead",
+      "version": 1,
+      "path": "bots/promotions_lead/v1.json",
+      "sha256": "5b6eaf3c6525fc0a18d362cf732432832dabf1341905810d41e46ec33a58a2cc",
+      "files": {
+        "instructions.md": "1dd6e2489d46046fcba3ebe1bc875c3431c02e1e5530c6791528358ea8299a7d",
+        "persona.md": "562f833b5c198c2d4ca44c2b773e5e5e35e89548aa5ac10a1a0aac80565187ba"
+      },
+      "updated_at": "2026-12-17T12:00:00Z"
+    },
+    {
+      "key": "revenue_head",
+      "version": 12,
+      "path": "bots/revenue_head/v12.json",
+      "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
+      "files": {
+        "instructions.md": "55b4fb157dccfffed570847b941992c91542ec7be6ca2a4f99716114263bc672",
+        "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
+      },
+      "updated_at": "2026-12-17T12:00:00Z"
+    },
+    {
+      "key": "pricing_lead",
+      "version": 3,
+      "path": "bots/pricing_lead/v3.json",
+      "sha256": "522c7755a293801d825bf3b6fbe74b217c19cd929969124ed77efde313f71550",
+      "files": {
+        "instructions.md": "6556c2d3b54095881ce496a44dce7fa3251bbbcc3a10b0be4055c7fbec51bc45",
+        "persona.md": "e1a9b2f09c443600ddec36c036acaca37b6786f229d72e62c19554f23fb4530a"
+      },
+      "updated_at": "2026-12-17T12:00:00Z"
     }
   ]
 }
