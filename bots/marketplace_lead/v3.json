@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Marketplace & Channels Lead",
+    "description": "Runs your sales on TikTok Shop, Amazon, Facebook and Instagram shops, Google Shopping and Pinterest: keeps every connection and listing live, makes sure every marketplace order reaches Fluid and credits the right rep, and shows what each channel is really worth."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "sales",
+    "pitch": "Your head of marketplaces: keeps TikTok Shop, Amazon and your social shops selling, and every sale credited to the right rep.",
+    "character": {
+      "body": "square",
+      "color": "#0891B2",
+      "eyes": "wide",
+      "accessory": "box"
+    },
+    "highlights": [
+      "Checks every marketplace connection daily and flags one that expires or drops",
+      "Finds listings a marketplace rejected or switched off, with the reason and the fix",
+      "Catches marketplace orders that never reached Fluid, so nothing goes unshipped",
+      "Matches TikTok creators to your reps so their sales credit the right person",
+      "Shows each channel's share of sales and how much of it credits your field",
+      "Sends rejected claims to Moderator and channel pricing questions to Pricing Lead"
+    ],
+    "example_prompts": [
+      "Is everything live on TikTok Shop and Amazon right now?",
+      "Which of our products did a marketplace reject, and why?",
+      "Did any marketplace orders fail to come in this week?",
+      "How many TikTok sales didn't credit a rep last month?",
+      "Which best sellers aren't listed on Google Shopping yet?",
+      "How much did each channel sell this month compared with our store?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 8am: channel check",
+        "kind": "schedule",
+        "cron": "0 8 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Monday at 9am: weekly channel review",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 1st at 9am: monthly channel review",
+        "kind": "schedule",
+        "cron": "0 9 1 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order completes",
+        "kind": "event",
+        "topic": "order.completed"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Marketplace & Channels Lead",
+      "Marketplace Lead",
+      "Channel Manager"
+    ]
+  }
+}
