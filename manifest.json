@@ -2386,6 +2386,50 @@
         "persona.md": "a0e8be059ee014f617b2f7d3e57f2feeb4f5ef5af49a2e2fe40af5bf83a4f22c"
       },
       "updated_at": "2026-12-17T10:30:00Z"
+    },
+    {
+      "key": "pricing_lead",
+      "version": 3,
+      "path": "bots/pricing_lead/v3.json",
+      "sha256": "522c7755a293801d825bf3b6fbe74b217c19cd929969124ed77efde313f71550",
+      "files": {
+        "instructions.md": "1395307235de356476641546b2fc5b846b464dd559e11546cb0a9a4df4483763",
+        "persona.md": "20e321190ee5cc664deb281df2a565ae4177e5429755f7061786485b4068c4ec"
+      },
+      "updated_at": "2026-12-18T10:30:00Z"
+    },
+    {
+      "key": "revenue_head",
+      "version": 12,
+      "path": "bots/revenue_head/v12.json",
+      "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
+      "files": {
+        "instructions.md": "9eae7998673a9cdd337d370affec5a50d46194110bf3dd00b2fafdecea6d8513",
+        "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
+      },
+      "updated_at": "2026-12-18T10:30:00Z"
+    },
+    {
+      "key": "supply_chain_lead",
+      "version": 7,
+      "path": "bots/supply_chain_lead/v7.json",
+      "sha256": "bbe035e7fc20fceee41aaa2e59901cd72c0770af957414b3e97ed837c3c77557",
+      "files": {
+        "instructions.md": "f4daa4611dd9be4320234b0c8880ee90f23463254a4434d41668671cc81c122a",
+        "persona.md": "9be8f3be247c576b7c3354404f6e9d86fa9397cf87936cd046d1291424659e3e"
+      },
+      "updated_at": "2026-12-18T10:30:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 4,
+      "path": "bots/product_lifecycle_lead/v4.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "124e11e3ff50a470e34f83d5ce301e64a82944a91aa0567f893d7c88de7744e0",
+        "persona.md": "e1af233f2b6b8bbac833737578d0c4240df36c8dfaf36b94d51b9c25b03ceaf1"
+      },
+      "updated_at": "2026-12-18T10:30:00Z"
     }
   ]
 }
