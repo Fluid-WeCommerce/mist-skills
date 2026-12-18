@@ -843,6 +843,15 @@
       "updated_at": "2026-11-30T12:00:00Z"
     },
     {
+      "slug": "marketing/ai-crawler-access-check",
+      "name": "AI Crawler Access Check",
+      "description": "Read the robots.txt on every domain this store answers on and report which AI search and shopping bots (ChatGPT, Claude, Perplexity, Google, Meta) are allowed in, which are blocked, and which rules would hide product pages from them.",
+      "category": "marketing",
+      "icon": "bot",
+      "path": "marketing/ai-crawler-access-check.md",
+      "updated_at": "2026-12-18T12:00:00Z"
+    },
+    {
       "slug": "finance/points-liability-report",
       "name": "Reward points liability report",
       "description": "Close the month on reward points \u2014 what customers earned, spent and got back on refunds, what the unspent balance is worth in each currency, and which markets or refunds need fixing before the books close.",
