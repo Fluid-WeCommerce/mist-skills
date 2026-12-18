@@ -166,5 +166,34 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             self.FLAT_REFUSAL.search("You can't remove posts on outside platforms; flag them instead.")
         )
 
+    # Each variant carries its cost of goods per country. A template that
+    # says Fluid has none sends the bot to ask the owner for numbers it can
+    # read, or to value stock and judge offers without them.
+    NO_COST_CLAIM = re.compile(
+        r"\bno (?:product|unit) costs?\b|\bthere is no cost of goods\b",
+        re.IGNORECASE,
+    )
+
+    def test_newest_templates_read_cost_of_goods_instead_of_asking(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.NO_COST_CLAIM.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_cost_check_catches_the_old_line(self) -> None:
+        self.assertIsNotNone(
+            self.NO_COST_CLAIM.search("- **No unit costs.** There is no cost of goods, so value stock at price.")
+        )
+        self.assertIsNotNone(
+            self.NO_COST_CLAIM.search("Fluid holds no product cost or margin.")
+        )
+        self.assertIsNone(
+            self.NO_COST_CLAIM.search("Where a product has no cost recorded, judge it on price.")
+        )
+
 if __name__ == "__main__":
     unittest.main()
