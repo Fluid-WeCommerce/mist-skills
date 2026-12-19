@@ -2430,6 +2430,28 @@
         "persona.md": "e1af233f2b6b8bbac833737578d0c4240df36c8dfaf36b94d51b9c25b03ceaf1"
       },
       "updated_at": "2026-12-18T10:30:00Z"
+    },
+    {
+      "key": "field_technology_lead",
+      "version": 3,
+      "path": "bots/field_technology_lead/v3.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "d111da7b7b8e1ec975799de055bb9f601ccd2929156b57a40c68b5918cc8537e",
+        "persona.md": "e67b64a068c4bfc17c52202728ddc047f269d1943646f104fe4dd9460a65664a"
+      },
+      "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 5,
+      "path": "bots/international_expansion_lead/v5.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "978d46ba944a2843e9be3907bf42b6f8805cc9a230926bafb8005176d3a7ce40",
+        "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
+      },
+      "updated_at": "2026-12-19T10:30:00Z"
     }
   ]
 }
