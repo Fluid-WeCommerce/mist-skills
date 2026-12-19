@@ -1021,6 +1021,15 @@
       "icon": "trending-up",
       "path": "finance/revenue-outlook.md",
       "updated_at": "2026-12-12T12:00:00Z"
+    },
+    {
+      "slug": "compliance/unfinished-enrollment-forms",
+      "name": "Unfinished enrollment forms",
+      "description": "Find new reps who paid to join but never finished the enrollment form you require after checkout (tax ID, payout details, agreements), show who is stuck, why and for how long, and send reminders, fix the settings that block them and ask sponsors to help, only with your approval.",
+      "category": "compliance",
+      "icon": "file-warning",
+      "path": "compliance/unfinished-enrollment-forms.md",
+      "updated_at": "2026-12-19T12:30:00Z"
     }
   ],
   "workflows": [
