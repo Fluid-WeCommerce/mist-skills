@@ -170,7 +170,7 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
     # says Fluid has none sends the bot to ask the owner for numbers it can
     # read, or to value stock and judge offers without them.
     NO_COST_CLAIM = re.compile(
-        r"\bno (?:product|unit) costs?\b|\bthere is no cost of goods\b",
+        r"\bno (?:product|unit|per-country) costs?\b|\bthere is no cost of goods\b",
         re.IGNORECASE,
     )
 
@@ -190,6 +190,9 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
         )
         self.assertIsNotNone(
             self.NO_COST_CLAIM.search("Fluid holds no product cost or margin.")
+        )
+        self.assertIsNotNone(
+            self.NO_COST_CLAIM.search("- **No per-country cost or profit.** Ask the owner for those.")
         )
         self.assertIsNone(
             self.NO_COST_CLAIM.search("Where a product has no cost recorded, judge it on price.")
