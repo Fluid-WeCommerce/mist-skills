@@ -2287,6 +2287,28 @@
         "persona.md": "91ef39e73a55c5d8a6d1bf4670dc94f3f9a34676f86a783ead4d6da2f092bbd9"
       },
       "updated_at": "2026-12-10T09:00:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 4,
+      "path": "bots/customer_experience_lead/v4.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "2b695b377d45a3211147a9d4d97872ba700ada39bb3c4e42e5493e4f10f454ac",
+        "persona.md": "017036901f63b320e11b657abb5fb7dc0a7b4731714ade28d18b0090e8848875"
+      },
+      "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "key": "customer_research_lead",
+      "version": 1,
+      "path": "bots/customer_research_lead/v1.json",
+      "sha256": "0ca917a00f50e59c81d570658c981be592f4e1c97819988e35fc546c4ed9c2c3",
+      "files": {
+        "instructions.md": "917063a15716459e305323552fcbd33b15affa70985b7a807e5615dfd64238b9",
+        "persona.md": "1b268d7fba69d9bf7df49ec28c2e6e937a4f464da641397181b561465ea8d9b4"
+      },
+      "updated_at": "2026-12-19T12:30:00Z"
     }
   ]
 }
