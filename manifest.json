@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "sales/second-order-nudge",
+      "name": "Second order nudge",
+      "description": "Find first-time buyers who are now due to reorder, time it to how long each product really lasts, keep only the people you may market to, and send one reorder reminder per product after you approve it.",
+      "category": "sales",
+      "icon": "repeat",
+      "path": "sales/second-order-nudge.md",
+      "updated_at": "2026-12-15T12:30:00Z"
     }
   ],
   "workflows": [
