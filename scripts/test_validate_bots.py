@@ -198,5 +198,37 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             self.NO_COST_CLAIM.search("Where a product has no cost recorded, judge it on price.")
         )
 
+    # A bot starts Mist work itself with start_mist_work. A template that
+    # prepares a Mist flow and then tells the owner it's "ready to run", or
+    # asks them to run it, hands back work the bot could have started.
+    OWNER_RUNS_MIST = re.compile(
+        r"\b(?:tell the owner it's ready to run|so the owner can run it|if you run [^.]{0,60} in mist)\b",
+        re.IGNORECASE,
+    )
+
+    def test_newest_templates_start_mist_work_instead_of_handing_it_back(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.OWNER_RUNS_MIST.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_mist_check_catches_the_old_lines(self) -> None:
+        self.assertIsNotNone(
+            self.OWNER_RUNS_MIST.search("Prepare what that flow will ask and tell the owner it's ready to run.")
+        )
+        self.assertIsNotNone(
+            self.OWNER_RUNS_MIST.search("prepares what that flow will ask so the owner can run it in minutes.")
+        )
+        self.assertIsNotNone(
+            self.OWNER_RUNS_MIST.search("If you run Open a Country in Mist for those two things this week, I can")
+        )
+        self.assertIsNone(
+            self.OWNER_RUNS_MIST.search("When the owner says to go ahead, start it yourself with `start_mist_work`.")
+        )
+
 if __name__ == "__main__":
     unittest.main()
