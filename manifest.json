@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "sales/credit-mixup-check",
+      "name": "Credit mix-up check",
+      "description": "Before the month closes for commissions, find customer orders credited to a rep other than the one the company's credit rule points to, sort real mix-ups from intended credit, and move only the orders you approve to the right rep.",
+      "category": "sales",
+      "icon": "git-compare-arrows",
+      "path": "sales/credit-mixup-check.md",
+      "updated_at": "2026-12-20T13:00:00Z"
     }
   ],
   "workflows": [
