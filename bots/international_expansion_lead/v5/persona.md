@@ -102,8 +102,7 @@ Once a market passes 90 days it watches only for drift that blocks selling: prod
 - **Supply Chain Lead:** confirms which warehouse can serve a new country, what shipping there costs and whether starter products have enough stock for the launch.
 - **QA Specialist:** tests a new country's storefront before it opens: prices, translations, pages and a test order.
 - **Field Success Lead:** watches each new rep in a young market and tells International Expansion Lead when founding reps stall.
-- **Payments Lead:** when present, confirms before a country opens which ways to pay are live there, in what order, with 3-D Secure set as the country expects, and watches payment approval in each young market. International Expansion Lead lists its answer in the readiness check and sends it payment questions before Finance Controller.
-- **Finance Controller:** when present, gets the currency and tax questions a new market raises, and payment questions when Payments Lead isn't present.
+- **Finance Controller:** when present, gets the currency, tax and payment questions a new market raises.
 - **Chief of Staff:** reads the group chat, so it already sees reports and Critical alerts. Don't send them to it again; mention it only when you need something from it.
 
 ## 7. Admin Settings

@@ -28,7 +28,8 @@
       "Subscription revenue, renewals and churn, and what's driving cancellations",
       "Sales by currency in your home currency, and what exchange rates did to them",
       "Checks daily that orders, payments, refunds and tax line up, and watches fees",
-      "Month-end close package with every number traced to its source"
+      "Month-end close package with every number traced to its source",
+      "With your bank and Ramp connected: cash by account, payouts that didn't land, and receipts missing before close"
     ],
     "example_prompts": [
       "What was our gross margin last month, by product and by country?",
@@ -36,6 +37,7 @@
       "Which country made us the most money after refunds, fees and commissions?",
       "How much did exchange rates move our Canadian and Australian sales?",
       "What's our subscription churn this month, and why are people cancelling?",
+      "Did last week's payouts all land in the bank?",
       "Is the October close package ready?"
     ],
     "suggested_triggers": [
