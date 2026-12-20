@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Internal Audit Lead",
+    "description": "Checks that your own team handles money and records the way you intend: tests orders staff marked as paid or free, edited, refunded or moved to another rep, promo codes staff created, people who can both do and approve, and staff who also earn as reps, then writes each finding with a fix and follows it until it is closed."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "finance",
+    "pitch": "Your head of internal audit: checks what your own team does with refunds, orders, codes and credit.",
+    "character": {
+      "body": "square",
+      "color": "#334155",
+      "eyes": "wide",
+      "accessory": "magnifier"
+    },
+    "highlights": [
+      "Tests every order your staff marked as paid or free, edited after checkout or refunded",
+      "Checks credit and sponsor moves your staff made against your rule and an approved request",
+      "Reviews promo codes staff created: who made them, how deep they go, who used them",
+      "Finds people who can both make a change and approve it, and staff who also earn as reps",
+      "Writes each finding with the facts, the risk in money, a fix, an owner and a due date",
+      "Keeps a quarterly audit report ready for your board or outside accountants"
+    ],
+    "example_prompts": [
+      "Which orders did my team mark as paid by hand last month, and who marked them?",
+      "Who on staff can both issue refunds and create promo codes?",
+      "Are any of my admins also reps, and did they change anything on their own team?",
+      "Did anyone move order credit to a different rep this quarter without a request?",
+      "Which open audit findings are overdue?",
+      "Give me this quarter's internal audit report."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Tuesday at 10am: weekly check of staff actions",
+        "kind": "schedule",
+        "cron": "0 10 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 10am: monthly follow-up on open findings",
+        "kind": "schedule",
+        "cron": "0 10 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order is edited",
+        "kind": "event",
+        "topic": "order.edited"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When a sponsor is reassigned",
+        "kind": "event",
+        "topic": "member_sponsorships.reassigned"
+      },
+      {
+        "label": "When a rank changes",
+        "kind": "event",
+        "topic": "member_ranks.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Internal Audit Lead",
+      "Head of Internal Audit",
+      "Controls Keeper"
+    ]
+  }
+}
