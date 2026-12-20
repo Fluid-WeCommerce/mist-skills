@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "finance/commission-cutoff-sync-check",
+      "name": "Commission cutoff sync check",
+      "description": "Before a commission period closes, check day by day that every Fluid order and customer reached the connected back office (Exigo, Pillars, ByDesign, InfoTrax), price what is missing in each currency, find the unmatched products or settings holding orders back, and give a clear go or no-go for the run.",
+      "category": "finance",
+      "icon": "git-compare-arrows",
+      "path": "finance/commission-cutoff-sync-check.md",
+      "updated_at": "2026-12-14T12:00:00Z"
     }
   ],
   "workflows": [
