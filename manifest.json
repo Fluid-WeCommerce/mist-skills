@@ -1014,6 +1014,15 @@
       "updated_at": "2026-12-08T12:00:00Z"
     },
     {
+      "slug": "finance/chargeback-evidence-pack",
+      "name": "Chargeback evidence pack",
+      "description": "Build the evidence for one card dispute from Fluid — the order, the card's history with you, accepted terms, delivery, autoship and refund records — matched to the dispute reason, then draft the response and say plainly whether it's worth fighting.",
+      "category": "finance",
+      "icon": "file-check",
+      "path": "finance/chargeback-evidence-pack.md",
+      "updated_at": "2026-12-18T12:00:00Z"
+    },
+    {
       "slug": "finance/revenue-outlook",
       "name": "Revenue outlook",
       "description": "Forecast the next three months of revenue with likely, low and high cases, built from autoship renewals already scheduled, how much of them usually settles, and the company's own seasonal pattern of one-time sales, then score the last outlook against what actually happened.",
