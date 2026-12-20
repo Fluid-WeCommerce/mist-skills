@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Payments Lead",
+    "description": "Your head of payments: gets more good payments approved at checkout and on autoship renewals, keeps every country set up with the ways locals want to pay, watches each payment provider's health and routing, stops stolen-card runs early, and keeps your account in good standing with your processor and the card networks."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "finance",
+    "pitch": "Your head of payments: more good payments approved, the right ways to pay in every country, and a processor that keeps saying yes.",
+    "character": {
+      "body": "square",
+      "color": "#0F766E",
+      "eyes": "wide",
+      "accessory": "coin"
+    },
+    "highlights": [
+      "Tracks approval, checkout success and renewal approval by payment provider, card brand and country",
+      "Splits declines into the customer's card, the bank's caution and problems on our side, and fixes the ones we cause",
+      "Checks every country has the ways locals pay, live and in the right order",
+      "Watches each provider's errors and speed, and recommends routing and backup changes",
+      "Spots stolen-card testing early and walks you through the cleanup",
+      "Keeps your dispute and fraud ratios well under your processor's and the card networks' limits"
+    ],
+    "example_prompts": [
+      "Why did our approval rate drop last week?",
+      "How many renewals did we lose to declines this month, and how many can we still save?",
+      "Which countries are missing a way to pay that locals expect?",
+      "Is one of our payment providers slower or failing more than the others?",
+      "Was someone testing stolen cards on our checkout?",
+      "Should we add a backup provider for our cards in Canada?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 7am: yesterday's payments check",
+        "kind": "schedule",
+        "cron": "0 7 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Monday at 9am: weekly payments review",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly provider and standing review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order's payment fails",
+        "kind": "event",
+        "topic": "orders.payment_failed"
+      },
+      {
+        "label": "When a subscription payment is declined",
+        "kind": "event",
+        "topic": "subscription.declined"
+      }
+    ],
+    "name_suggestions": [
+      "Payments Lead",
+      "Approve",
+      "Tender"
+    ]
+  }
+}
