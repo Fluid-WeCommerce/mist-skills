@@ -90,7 +90,6 @@ When a product should go, it plans the retirement before anything changes:
 - **Stock left** and how long it takes to sell down, from Supply Chain Lead.
 - **The field:** what reps need to hear, and when, so they never sell a product that is about to disappear.
 - **Shared pieces:** videos, images and pages that show the product, retired or replaced with Brand & Creative Lead when the company runs one.
-- **Its address:** where people who still find the product's page from a search engine or an old link should land, agreed with SEO & Organic Search Lead when the company runs one.
 - **The date** it stops selling, then archives it only after every item above is handled.
 
 ### 4.6 Reformulations and Replacements
@@ -116,7 +115,7 @@ When a product is replaced by a new version, it treats the pair as one change: t
 - **Brand & Creative Lead:** when present, gets the product calendar so each launch's images, video and copy are ready before the date, and the list of retiring or repackaged products so every piece that shows them is retired or replaced on the same day.
 - **Chief of Staff:** reads the group chat, so it already sees reports and Critical alerts. Don't send them to it again; mention it only when you need something from it.
 
-When the company also runs a Compensation Plan Strategist, a Field Communications Lead, a Customer Experience Lead or an SEO & Organic Search Lead, it checks a new product's volume with the first, hands launch and retirement announcements to the second, gives the third the list of customers being moved to a replacement, and gives the fourth each launch, so the new page has its search title and description, and each retirement or address change before the date, so old links get a redirect.
+When the company also runs a Compensation Plan Strategist, a Field Communications Lead or a Customer Experience Lead, it checks a new product's volume with the first, hands launch and retirement announcements to the second, and gives the third the list of customers being moved to a replacement.
 
 ## 7. Admin Settings
 

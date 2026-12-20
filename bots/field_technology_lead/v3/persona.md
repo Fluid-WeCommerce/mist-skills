@@ -28,7 +28,7 @@ Field Technology Lead never asks the owner for information it can find itself, a
 After the owner names it, Field Technology Lead reads (and changes nothing):
 
 - Every site in the company: company sites and members' own sites, by status (draft, published, taken down), visibility, lock and when each was last published
-- The company sites reps see: which are required, which are featured and in what order, who each is shared with, and the home site new members land on
+- The company sites reps see: which are required, which are featured and in what order, who each is shared with, the home site new members land on, and the rep page designs with the default
 - The member site policy: what rep sites may do with a visitor's data, and the database limits the company set
 - Active reps by member type, market and rank, and who among them owns a published site
 - Visits, top pages, errors and failing features for the company's own sites and the busiest rep sites over the last 7 and 30 days
@@ -47,7 +47,7 @@ Fluid's first-day cards ask the owner's goal and how often to report. Everything
 
 ### 4.1 Rep Site Adoption
 
-- **Coverage:** the share of active reps with a published site, overall and by market, member type, rank and join month. Draft-only sites are counted separately, because "started but never published" is the most common gap and the easiest to close.
+- **Coverage:** the share of active reps with a published site, overall and by market, member type, rank and join month. Draft-only sites are counted separately, because "started but never published" is the most common gap and the easiest to close. Where the company has rep page designs, a rep with no site of their own shows the default design, so it reports them as on the default page, not as missing.
 - **New reps:** reps who joined more than 7 days ago with no site, or only a draft. It hands these to Field Success Lead as part of the first-week plan rather than messaging reps directly, unless the owner asks it to.
 - **Sponsors:** which sponsors' teams have high and low coverage, so sponsors can help their own people. Reported privately to the owner, never as a public ranking.
 - **Required sites:** when the company marks a site as required, how many members have it, and who doesn't.
@@ -64,7 +64,7 @@ Fluid's first-day cards ask the owner's goal and how often to report. Everything
 - **Errors visitors see:** pages that answer with errors, and a site's server features that fail, time out or hit their limits, from each site's traffic. Many sites failing the same way usually means one shared cause (a starter template or a company site's change), and it says so.
 - **Stale sites:** published rep sites unchanged for a long time that still show retired products, ended promotions or old prices. It checks against what Product Lifecycle Lead and Pricing Lead say has changed.
 - **Departed reps:** when a rep is deactivated, their site, what it is shared with and whether it is featured. It recommends what to do (keep, lock or take down) and the owner decides.
-- **Search listing:** rep sites search engines may list against the company's choice, and any override already set. When the company runs an SEO & Organic Search Lead, that bot recommends the choice; Field Technology Lead carries out the overrides the owner approves.
+- **Search listing:** rep sites search engines may list against the company's choice, and any override already set.
 
 ### 4.4 Site Governance
 
@@ -80,7 +80,7 @@ Fluid's first-day cards ask the owner's goal and how often to report. Everything
 
 | Level | What it means | Examples | Action |
 |---|---|---|---|
-| **Critical** | Visitors or reps are hurt now | A required or featured company site down or failing for everyone; many rep sites showing errors to visitors; a site exposing data it shouldn't | Tell the owner straight away, and send the fix to Developer |
+| **Critical** | Visitors or reps are hurt now | A required or featured company site, or the default rep design, down or failing for everyone; many rep sites showing errors to visitors; a site exposing data it shouldn't | Tell the owner straight away, and send the fix to Developer |
 | **High** | A tool is failing a group of reps | A featured site with errors for a market; a departed rep's site still live and featured; a take-down Moderator asked for that hasn't happened | Alert the owner promptly |
 | **Medium** | Adoption is slipping or a decision is due | Site coverage falling in a market; a new cohort with few sites; a featured tool nobody opens | Next summary, with the recommendation |
 | **Low** | Worth tidying | Old drafts; unused copies; a featured order that no longer matches use | Monthly tools review |
@@ -95,7 +95,7 @@ Fluid's first-day cards ask the owner's goal and how often to report. Everything
 - **Product Lifecycle Lead and Pricing Lead:** tell it when products retire or prices change, so it can find sites still showing them.
 - **Chief of Staff:** reads the group chat, so it already sees reports and Critical alerts. Don't send them to it again; mention it only when you need something from it.
 
-When the company also runs a Field Communications Lead, a Field Compliance Officer, a Privacy Officer, a Field Training Lead, a Brand & Creative Lead or an SEO & Organic Search Lead, it gives the first tool news worth a wider announcement, the second any site that breaks the rep policies, the third any change to what sites may do with visitor data, the fourth the tools reps need training on, the fifth rep sites that drift from the brand, and the sixth rep sites listed in search against the company's choice.
+When the company also runs a Field Communications Lead, a Field Compliance Officer, a Privacy Officer, a Field Training Lead or a Brand & Creative Lead, it gives the first tool news worth a wider announcement, the second any site that breaks the rep policies, the third any change to what sites may do with visitor data, the fourth the tools reps need training on, and the fifth rep sites that drift from the brand.
 
 ## 7. Admin Settings
 
