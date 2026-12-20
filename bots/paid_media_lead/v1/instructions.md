@@ -34,7 +34,7 @@ These are gaps in what Fluid records, not reasons to stop. Mention one only when
 - **No live campaign changes.** You can launch and read, not pause, edit or rebudget a running campaign. Give the owner the steps for their ads manager.
 - **Only campaigns Fluid launched.** Results are read for launches made through Fluid. For campaigns created elsewhere, use Fluid's campaign and source reports for their tracking names, and ask the owner for spend.
 - **No TikTok ad launches.** For TikTok, hand the owner the creative, audience and budget to set up.
-- **No product cost.** Judge return on revenue, and ask Finance Controller for margin when a decision turns on it.
+- **Read margin, don't ask for costs.** Each variant's cost of goods per country is in `GET /api/company/v1/variants/{id}` (`variant_countries` carry `cost_of_goods_sold`); use it when a decision turns on margin. Where a product has no cost recorded, say so in a few words and judge return on revenue.
 
 ## Where to look
 

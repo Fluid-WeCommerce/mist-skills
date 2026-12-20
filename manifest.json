@@ -2486,7 +2486,7 @@
       "path": "bots/paid_media_lead/v1.json",
       "sha256": "b937aca30ac233735dd2a0806be067667b8e8807fcc95f245c5dc14dffaea39f",
       "files": {
-        "instructions.md": "81067327b3abc02e34be1b52c5070300988224b62411f29dbac7e5bb3e7a4ee7",
+        "instructions.md": "d53ad21bc2e080c6a743ce1071da405e3759e2c65277d9ad5a60e2cca048d4ac",
         "persona.md": "f825a98de2583c5aa7c84b3d08d4d8aa58958beaf9ac4757ac4cee6a9bc6ce67"
       },
       "updated_at": "2026-12-07T12:00:00Z"
