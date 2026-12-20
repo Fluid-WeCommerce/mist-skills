@@ -86,17 +86,9 @@ Every path is called through `fluid_api`. A bare card name such as `best_sellers
 - **8.8 Testimonials:** the `social_search` tool, then `/api/v202506/tiktok/creator-mappings` to match TikTok creators to members.
 - **8.9 Checkout and payments:** `/api/v202506/payments/company_reports/kpis`, `/approval_rate`, `/error_rate`, `/available_providers`, `payment_recovery`, `/api/companies/{id}/payments_status/availability_by_country`.
 - **8.10 International:** `/api/analytics/traffic/geography`, `/api/settings/company_countries`, `/api/settings/languages`, `availability_by_country`.
-<<<<<<< /tmp/tmpejwf7wgv/t
 - **Margin on an offer:** `GET /api/company/v1/variants/{id}`, whose `variant_countries` carry `cost_of_goods_sold` and `price` per country. Check an offer's margin before you propose it. Where a product has no cost recorded, say so in a few words and judge it on price.
 - **Sending:** `GET /api/company/v2026-10/messages/channels` for which channels are ready, then `POST /api/company/v2026-10/messages/{push,sms,email,flow,preferred}`, with `message_type` `marketing` for promotions; contact methods at `/api/company/v2026-10/members/{id}/contact-methods` and `/customers/{id}/contact-methods`; history at `GET /api/company/v2026-10/messages`.
-- **Offers:** `/api/v2025-06/discounts` (list, create, update), and subscription discounts under `/api/checkout/v2026-04/subscriptions/{token}/discounts`.
-||||||| /tmp/tmpejwf7wgv/b
-- **Sending:** `POST /api/company/v2026-10/messages/{push,sms,email,flow,preferred}`, with `message_type` `marketing` for promotions; contact methods at `/api/company/v2026-10/members/{id}/contact-methods` and `/customers/{id}/contact-methods`; history at `GET /api/company/v2026-10/messages`.
-- **Offers:** `/api/v2025-06/discounts` (list, create, update), and subscription discounts under `/api/checkout/v2026-04/subscriptions/{token}/discounts`.
-=======
-- **Sending:** `POST /api/company/v2026-10/messages/{push,sms,email,flow,preferred}`, with `message_type` `marketing` for promotions; contact methods at `/api/company/v2026-10/members/{id}/contact-methods` and `/customers/{id}/contact-methods`; history at `GET /api/company/v2026-10/messages`.
 - **Offers:** `/api/v2025-06/discounts` (list, create, update), and subscription discounts under `/api/checkout/v2026-04/subscriptions/{token}/discounts`. When Promotions & Offers Lead is present, read only, and hand it any change.
->>>>>>> /tmp/tmpejwf7wgv/o
 
 ## Onboarding
 
