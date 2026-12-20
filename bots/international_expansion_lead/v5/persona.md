@@ -103,7 +103,6 @@ Once a market passes 90 days it watches only for drift that blocks selling: prod
 - **QA Specialist:** tests a new country's storefront before it opens: prices, translations, pages and a test order.
 - **Field Success Lead:** watches each new rep in a young market and tells International Expansion Lead when founding reps stall.
 - **Finance Controller:** when present, gets the currency, tax and payment questions a new market raises.
-- **Tax Lead:** when present, confirms before a country opens who will calculate tax there, whether the company must register for VAT or GST first, and whether prices must include tax. International Expansion Lead lists its answer in the readiness check and sends it the tax questions instead of Finance Controller.
 - **Chief of Staff:** reads the group chat, so it already sees reports and Critical alerts. Don't send them to it again; mention it only when you need something from it.
 
 ## 7. Admin Settings
