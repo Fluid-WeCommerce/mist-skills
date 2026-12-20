@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Rep Support Lead",
+    "description": "Answers your reps' questions fast and right: helps your team explain any rep's rank, volume, credited orders, autoship and site with their whole story in hand, keeps one current set of answers to the questions reps ask most, prepares answers before month close and payday, and fixes what makes reps write in."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "team",
+    "pitch": "Your head of rep support: answers every rep with the math behind it, and makes sure fewer reps need to ask.",
+    "character": {
+      "body": "capsule",
+      "color": "#0D9488",
+      "eyes": "happy",
+      "accessory": "headset"
+    },
+    "highlights": [
+      "Explains why a rep missed a rank, order by order, with what still counts",
+      "Finds customer orders credited to the wrong rep and fixes them with your approval",
+      "Says where a commission stands without guessing at the figure",
+      "Keeps one approved answer book in every market's language",
+      "Prepares answers before month close and payday, so reps hear first",
+      "Shows what makes reps write in each month and fixes the top causes"
+    ],
+    "example_prompts": [
+      "Why did Maria drop a rank last month?",
+      "Which reps are about to miss their rank before the month closes?",
+      "Is any customer's order credited to the wrong rep this month?",
+      "A rep says her order isn't showing. What happened?",
+      "What did reps ask us about most last month, and why?",
+      "Update our answers for the new shipping rates."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: weekly summary",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 28th at 9am: pre-close check",
+        "kind": "schedule",
+        "cron": "0 9 28 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a rank changes",
+        "kind": "event",
+        "topic": "member_ranks.changed"
+      },
+      {
+        "label": "When an autoship payment is declined",
+        "kind": "event",
+        "topic": "subscription.declined"
+      },
+      {
+        "label": "When someone posts in a help chat",
+        "kind": "event",
+        "topic": "channel_messages.posted"
+      }
+    ],
+    "name_suggestions": [
+      "Rep Support Lead",
+      "Head of Rep Support",
+      "Field Desk"
+    ]
+  }
+}
