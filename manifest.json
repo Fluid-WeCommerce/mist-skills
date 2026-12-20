@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "sales/partner-scorecard",
+      "name": "Partner scorecard",
+      "description": "Score every outside partner (affiliates, brand partners, professional referrers, creators who aren't reps) on what they really brought in over a window — sales from their credit and codes, how many buyers were new, how many already belonged to a rep, and what is left after their discount and fee — and say who to grow, fix or end.",
+      "category": "sales",
+      "icon": "handshake",
+      "path": "sales/partner-scorecard.md",
+      "updated_at": "2026-12-13T12:00:00Z"
     }
   ],
   "workflows": [
