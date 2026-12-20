@@ -2479,6 +2479,39 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "brand_protection_lead",
+      "version": 1,
+      "path": "bots/brand_protection_lead/v1.json",
+      "sha256": "fd610ac68797b70b8f52e3aed19bb081c4848eef788d2f29354b8b0c922770c3",
+      "files": {
+        "instructions.md": "702435d12dded364d4ad7fd0209e37f08a9da96bed7dd37e07a4432fd3715eee",
+        "persona.md": "c3a9159e72838416ef7774d7fbbcb927e5d586c379fb5d8e9e6f71abca49a175"
+      },
+      "updated_at": "2026-12-18T09:00:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 4,
+      "path": "bots/marketplace_lead/v4.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "54f0b3e574e147918178f676369a179133700c06748501260e6f68be9160943d",
+        "persona.md": "3f36cf9e4bbf9bc1f327332ad724429f6f83a726d42981c25297ab411fed8d10"
+      },
+      "updated_at": "2026-12-18T09:00:00Z"
+    },
+    {
+      "key": "moderator",
+      "version": 10,
+      "path": "bots/moderator/v10.json",
+      "sha256": "a90ca0382c77f4cab4de391bcba590533d0eddbe8770cf366f8716ac6f69eff0",
+      "files": {
+        "instructions.md": "c5e6dddf8a26e92219355a57477799abda4dea33986539c390c81380dc2eebe6",
+        "persona.md": "5537fa5e4185755571ff8ff9dfd7ac6ae4e43e67ee9414caee3c295a77d81751"
+      },
+      "updated_at": "2026-12-18T09:00:00Z"
     }
   ]
 }

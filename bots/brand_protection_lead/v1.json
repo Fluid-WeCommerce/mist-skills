@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Brand Protection Lead",
+    "description": "Keeps your products sold the way you intend: watches Amazon, eBay, Walmart, TikTok Shop and discount sites for outside sellers of your products, traces where their stock most likely came from in your own orders, builds a fair, documented case for each seller, and drafts the next step for you or counsel."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of brand protection: finds who is selling your products where they shouldn't, and where the stock came from.",
+    "character": {
+      "body": "round",
+      "color": "#9F1239",
+      "eyes": "wide",
+      "accessory": "magnifier"
+    },
+    "highlights": [
+      "Turns your agreements into one written resale rule set, country by country",
+      "Watches marketplaces and discount sites for outside sellers of your top products",
+      "Flags listings below your member price and possible fakes or old stock",
+      "Traces possible sources: unusual quantities, shared ship-to addresses and packing warehouses",
+      "Builds a fact-based case per seller and drafts takedowns for you or counsel to file",
+      "Reports monthly on outside sellers, cases closed and listings that came back"
+    ],
+    "example_prompts": [
+      "Who is selling our products on Amazon below member price?",
+      "Which accounts bought far more of our best seller than anyone else this quarter?",
+      "Is this seller's stock likely coming from one of our reps?",
+      "Are any of our retired products still for sale online?",
+      "What should we check when the test buy arrives?",
+      "Give me this month's brand protection report."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Tuesday at 9am: weekly marketplace watch",
+        "kind": "schedule",
+        "cron": "0 9 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly brand protection report",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order completes",
+        "kind": "event",
+        "topic": "order.completed"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When a member is deactivated",
+        "kind": "event",
+        "topic": "member.deactivated"
+      }
+    ],
+    "name_suggestions": [
+      "Brand Protection Lead",
+      "Head of Brand Protection",
+      "Channel Guardian"
+    ]
+  }
+}
