@@ -230,5 +230,39 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             self.OWNER_RUNS_MIST.search("When the owner says to go ahead, start it yourself with `start_mist_work`.")
         )
 
+    # How an urgent alert reaches the owner depends on what the company has
+    # set up (the runtime's base instructions): text only once texting is
+    # ready and the owner has a number that can get one, push only with an
+    # active device. A template that asks "how should I reach you: text,
+    # push, or this chat?" offers a fixed list that can include a way that
+    # won't arrive.
+    FIXED_ALERT_CHOICES = re.compile(
+        r"\breach you\b[^?\n]{0,40}:\s*(?:text|push|sms)\b",
+        re.IGNORECASE,
+    )
+
+    def test_newest_templates_offer_only_alert_channels_that_reach_the_owner(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.FIXED_ALERT_CHOICES.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_alert_check_catches_the_old_question(self) -> None:
+        self.assertIsNotNone(
+            self.FIXED_ALERT_CHOICES.search(
+                "What counts as urgent enough to interrupt you, and how should I reach you then: text, push, or this chat?"
+            )
+        )
+        self.assertIsNone(
+            self.FIXED_ALERT_CHOICES.search(
+                "When something's urgent, where should I reach you? (I offer this chat, plus a private Flow message, "
+                "text or push only when it would reach my owner today.)"
+            )
+        )
+
 if __name__ == "__main__":
     unittest.main()
