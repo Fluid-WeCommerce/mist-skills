@@ -2479,6 +2479,39 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "accessibility_lead",
+      "version": 1,
+      "path": "bots/accessibility_lead/v1.json",
+      "sha256": "8ad8d7baf8fda33d103035de380cb28c2406fb3e8deb0ccb6a374a040e0415a2",
+      "files": {
+        "instructions.md": "64b32d5ebee447a96854771160d043f4673eab939d1e0a59310e9801d810dbd1",
+        "persona.md": "0000549983abc4ace54f14b488f3d4f68eb2b3afae44dff5e537f95a07df60eb"
+      },
+      "updated_at": "2026-12-21T12:00:00Z"
+    },
+    {
+      "key": "developer",
+      "version": 8,
+      "path": "bots/developer/v8.json",
+      "sha256": "356b552e1c1d07612518c0db3f22495cff47c075bdc3f835114c3e528c3ef1d6",
+      "files": {
+        "instructions.md": "35a2e2bb8ca3fd711304f59ea30f5633905ae49d5b7a5267b408f63939104f2b",
+        "persona.md": "992167ba2f29e57a0849f2111ca56b8f7eea20d3cb4c29f711063bc7a64da329"
+      },
+      "updated_at": "2026-12-21T12:00:00Z"
+    },
+    {
+      "key": "brand_creative_lead",
+      "version": 3,
+      "path": "bots/brand_creative_lead/v3.json",
+      "sha256": "a30f56a11b060900ebf672f533ef700465196c56b01d4025e8032c26dbc682d5",
+      "files": {
+        "instructions.md": "94dc42435fb5f0af9f45a92eb7139ccbc2cf6c79e34d0ea4eb0914762a3151bc",
+        "persona.md": "ffc6f4e777b7893666d7e1e62b96094cd2943a75ede1ba9ddd289fe934b268a8"
+      },
+      "updated_at": "2026-12-21T12:00:00Z"
     }
   ]
 }
