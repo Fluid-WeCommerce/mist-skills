@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "compliance/income-disclosure-statement",
+      "name": "Income disclosure statement",
+      "description": "Build the yearly income disclosure statement from your commission export and Fluid's rep records — every rep who took part, how many earned nothing, the median and range by rank, what it cost to join — check it against last year, and save a plain-language draft for counsel, without publishing anything.",
+      "category": "compliance",
+      "icon": "scale",
+      "path": "compliance/income-disclosure-statement.md",
+      "updated_at": "2026-12-21T12:00:00Z"
     }
   ],
   "workflows": [
