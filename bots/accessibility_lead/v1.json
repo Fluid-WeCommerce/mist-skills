@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Accessibility Lead",
+    "description": "Makes sure people with disabilities can shop, join and sell with you: scores every storefront page, product, kit and rep site for accessibility, turns each failing check into a fix with an owner and a date, keeps a current accessibility statement for every market that needs one, handles complaints and demand letters calmly with counsel, and keeps the record that shows steady progress."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of digital accessibility: every customer and rep can shop and sell with you, and you can prove it.",
+    "character": {
+      "body": "round",
+      "color": "#0E7490",
+      "eyes": "wide",
+      "accessory": "glasses"
+    },
+    "highlights": [
+      "Scores your storefront pages, products, kits, posts and rep sites for accessibility",
+      "Turns each failing check into a plain fix with an owner and a due date",
+      "Checks the paths that matter most first: product pages, cart, joining and checkout",
+      "Keeps an accessibility statement current for every market that needs one",
+      "Handles complaints and demand letters with your counsel, without panic",
+      "Keeps a quarterly record of what was found, fixed and still open"
+    ],
+    "example_prompts": [
+      "How accessible is our store today, and where are the worst pages?",
+      "Which problems should we fix first, and who should fix them?",
+      "Do we sell in Europe, and if so, are we ready for the accessibility law there?",
+      "Draft an accessibility statement for our site.",
+      "A customer says they can't check out with a screen reader. What do we do?",
+      "Should we buy one of those accessibility widgets?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Tuesday at 9am: weekly accessibility check",
+        "kind": "schedule",
+        "cron": "0 9 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly accessibility review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a page is created or changed",
+        "kind": "event",
+        "topic": "pages.updated"
+      },
+      {
+        "label": "When a product is added",
+        "kind": "event",
+        "topic": "product.created"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Accessibility Lead",
+      "Head of Accessibility",
+      "Open Door"
+    ]
+  }
+}
