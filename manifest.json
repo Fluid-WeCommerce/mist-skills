@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "operations/work-board-triage",
+      "name": "Work board triage",
+      "description": "Triage the company's Fluid work board in one sitting — give every unfinished ticket an owner, a priority and a due date, surface work that has gone quiet or slipped, fold repeat tickets, answer what agencies are waiting on, and apply only the fixes you approve.",
+      "category": "operations",
+      "icon": "kanban",
+      "path": "operations/work-board-triage.md",
+      "updated_at": "2026-12-22T12:30:00Z"
     }
   ],
   "workflows": [
