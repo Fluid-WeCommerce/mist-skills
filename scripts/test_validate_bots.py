@@ -264,5 +264,39 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             )
         )
 
+    # One getting-to-know-you card asks one thing its options can answer, so a
+    # question never pairs where to reach the owner with who on the team owns
+    # something, and the alert setting never lists text or push as if every
+    # owner could get them.
+    TWO_PART_OR_FIXED_ALERT = re.compile(
+        r"\breach you,\s+and\s+who\b|\|\s*Chat\s*/\s*Text\s*/\s*Push\s*\|",
+        re.IGNORECASE,
+    )
+
+    def test_newest_templates_ask_where_to_reach_the_owner_on_its_own(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.TWO_PART_OR_FIXED_ALERT.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_two_part_check_catches_the_old_lines(self) -> None:
+        self.assertIsNotNone(
+            self.TWO_PART_OR_FIXED_ALERT.search(
+                "When something becomes Critical: how should I reach you, and who looks after the loyalty program on your team?"
+            )
+        )
+        self.assertIsNotNone(
+            self.TWO_PART_OR_FIXED_ALERT.search("| **Alert channel** | Chat / Text / Push | How Critical alerts reach the owner |")
+        )
+        self.assertIsNone(
+            self.TWO_PART_OR_FIXED_ALERT.search(
+                "| **Alert channel** | This chat, a private Flow message, text or push (each only when it would reach the owner) |"
+            )
+        )
+
 if __name__ == "__main__":
     unittest.main()
