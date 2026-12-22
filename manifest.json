@@ -2338,6 +2338,28 @@
       "updated_at": "2026-12-07T09:00:00Z"
     },
     {
+      "key": "security_lead",
+      "version": 3,
+      "path": "bots/security_lead/v3.json",
+      "sha256": "65318cf9d091beb03246ba4cf3bdf83ab26d4d37950f34105a7704a2e9b7da63",
+      "files": {
+        "instructions.md": "49dd6a3dc6250414c60114177b61cdc116e321a6f2276fb136445da280979275",
+        "persona.md": "3490d64e2c8ff477cdffeeb4e998f2e3dd3e71ab2afd79c3cbcbe6cbf7618513"
+      },
+      "updated_at": "2026-12-22T12:00:00Z"
+    },
+    {
+      "key": "projects_agency_lead",
+      "version": 1,
+      "path": "bots/projects_agency_lead/v1.json",
+      "sha256": "090c96ac3e2ae37affce5e9aa7c35c7b37d75384a32c76759385971e3c24e889",
+      "files": {
+        "instructions.md": "ad15e056a0462580bb2307d3036a5c55a4ebbc4536fc7a30fe63d3872c7ba3e0",
+        "persona.md": "5f30665eee8666172e9f9d9b73706dfbc9fdcc21b0a2304ff2dbbf39d682992f"
+      },
+      "updated_at": "2026-12-22T12:00:00Z"
+    },
+    {
       "key": "marketplace_lead",
       "version": 2,
       "path": "bots/marketplace_lead/v2.json",
