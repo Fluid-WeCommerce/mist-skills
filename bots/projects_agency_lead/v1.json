@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Projects & Agency Lead",
+    "description": "Keeps your company's work moving to done: watches every ticket on your Fluid work board, makes sure each one has an owner, a priority and a date, chases work that has gone quiet, runs the work you send to outside agencies from quote to sign-off, and keeps launch dates honest."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your project lead: every ticket has an owner and a date, agencies deliver what they quoted, and launches land on time.",
+    "character": {
+      "body": "capsule",
+      "color": "#0E7490",
+      "eyes": "happy",
+      "accessory": "clipboard"
+    },
+    "highlights": [
+      "Keeps every ticket on your work board owned, prioritized and dated",
+      "Finds work that has gone quiet, slipped its date or is waiting on you",
+      "Runs agency work from quote to sign-off: quotes to answer, late deliveries, finished work to check",
+      "Checks finished agency work against what the ticket asked for before you accept it",
+      "Builds a dated plan for each launch and warns early when a date is at risk",
+      "Sends a short Monday board review and stays quiet when nothing changed"
+    ],
+    "example_prompts": [
+      "What's stuck on our work board right now?",
+      "Which agency quotes are waiting on me, and are they reasonable?",
+      "Is the spring launch still on track?",
+      "The agency says the new product page is done. Does it match what we asked for?",
+      "Who on the team has too much on their plate?",
+      "Turn this list of launch tasks into tickets with owners and dates."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 8:10am: board check",
+        "kind": "schedule",
+        "cron": "10 8 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Monday at 9:20am: weekly board review",
+        "kind": "schedule",
+        "cron": "20 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "1st of each month at 10:40am: launch calendar check",
+        "kind": "schedule",
+        "cron": "40 10 1 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Projects Lead",
+      "Foreman",
+      "Shipwright"
+    ]
+  }
+}
