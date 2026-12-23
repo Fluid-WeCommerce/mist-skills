@@ -298,5 +298,43 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             )
         )
 
+    # Fluid's cadence card carries its own choices and sets the bot's one
+    # regular report, and after the answer the bot is told to ask nothing
+    # more. A template that says it offers its usual schedules on that card,
+    # or right after it, asks for a list the card can't show, or posts a
+    # schedule interview and a second report on top of Fluid's.
+    SCHEDULES_ON_THE_CADENCE_CARD = re.compile(
+        r"\bWhen I ask the cadence, I offer\b|\banswers the cadence card, offer your suggested schedules\b",
+        re.IGNORECASE,
+    )
+
+    def test_newest_templates_offer_their_routine_when_it_helps_not_on_the_cadence_card(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.SCHEDULES_ON_THE_CADENCE_CARD.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_cadence_check_catches_the_old_lines(self) -> None:
+        self.assertIsNotNone(
+            self.SCHEDULES_ON_THE_CADENCE_CARD.search(
+                "When I ask the cadence, I offer my usual schedules (a site and pricing check every hour) and set up the ones my owner picks."
+            )
+        )
+        self.assertIsNotNone(
+            self.SCHEDULES_ON_THE_CADENCE_CARD.search(
+                "- When the owner answers the cadence card, offer your suggested schedules and create the ones they pick with `manage_triggers`."
+            )
+        )
+        self.assertIsNone(
+            self.SCHEDULES_ON_THE_CADENCE_CARD.search(
+                "The cadence card has its own choices and sets my one regular report, so I never add a second report or post a "
+                "list of schedules after it."
+            )
+        )
+
 if __name__ == "__main__":
     unittest.main()
