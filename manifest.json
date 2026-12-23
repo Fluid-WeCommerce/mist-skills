@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "operations/shipment-tracking-check",
+      "name": "Shipment tracking check",
+      "description": "Find orders marked shipped in the last few weeks that customers can't follow or you couldn't defend in a \"not received\" dispute — no tracking number, no carrier or link, a tracking number reused on another customer's order, or tracking added days late — rank them by value, group them by warehouse, and hand the warehouse a dated fix list.",
+      "category": "operations",
+      "icon": "truck",
+      "path": "operations/shipment-tracking-check.md",
+      "updated_at": "2026-12-23T12:45:00Z"
     }
   ],
   "workflows": [
