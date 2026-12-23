@@ -2479,6 +2479,39 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "market_intelligence_lead",
+      "version": 1,
+      "path": "bots/market_intelligence_lead/v1.json",
+      "sha256": "45ce2e781ae35794a43988cbee16b84abfb24976270b5f1de4d76340c1e68349",
+      "files": {
+        "instructions.md": "20360f279999d99272d58765ec40a9ebdf02d084a5f3c3251c6ec2ecc3ea76c5",
+        "persona.md": "4bfc89cb388bf31553637828429cb5d16e86ce56b8f974d6fa4a6c73cfbf1a78"
+      },
+      "updated_at": "2026-12-23T12:30:00Z"
+    },
+    {
+      "key": "pricing_lead",
+      "version": 4,
+      "path": "bots/pricing_lead/v4.json",
+      "sha256": "522c7755a293801d825bf3b6fbe74b217c19cd929969124ed77efde313f71550",
+      "files": {
+        "instructions.md": "a85c90df1ef0292d05c9254a5448a5ae7d53d6f263b9170467f3fbb4542488c5",
+        "persona.md": "2640aeea810725b5ec79b06e8404343d68e3836eeaeaed60f2d702e5bc69547b"
+      },
+      "updated_at": "2026-12-23T12:30:00Z"
+    },
+    {
+      "key": "recruiting_lead",
+      "version": 3,
+      "path": "bots/recruiting_lead/v3.json",
+      "sha256": "7c205eeda429f97fe5e7421de10e84cd752f7721f60730087f4a025b880cebaa",
+      "files": {
+        "instructions.md": "0ca6655d7cccd44ec7ba729ceb340af9adfb8989193a73f2ffbd126013ac5950",
+        "persona.md": "ac7e67bb3451387b9b5d7eaa1878fff0ab0bf4914f5bb5d95e53f0241f85c254"
+      },
+      "updated_at": "2026-12-23T12:30:00Z"
     }
   ]
 }
