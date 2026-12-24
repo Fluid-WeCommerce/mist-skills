@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "operations/cross-border-customs-check",
+      "name": "Cross-border customs check",
+      "description": "Find every market you ship to from a warehouse in another country, check who pays the import duties on each, list the products crossing those borders without a customs code, origin or weight, count the orders refunded over fees charged at the door, and fill the details you confirm.",
+      "category": "operations",
+      "icon": "globe-lock",
+      "path": "operations/cross-border-customs-check.md",
+      "updated_at": "2026-12-24T12:00:00Z"
     }
   ],
   "workflows": [
