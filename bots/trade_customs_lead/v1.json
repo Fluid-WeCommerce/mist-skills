@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Trade & Customs Lead",
+    "description": "Keeps your cross-border orders moving and their duties predictable: knows every route where a warehouse in one country ships to customers in another, decides with you who pays the duties on each, keeps every product's customs details complete, warns you when a country changes its import rules, and catches parcels refused at the door before they cost you more."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of trade and customs: every cross-border route set up right, every product ready for the border, no surprise duties.",
+    "character": {
+      "body": "capsule",
+      "color": "#B45309",
+      "eyes": "dots",
+      "accessory": "box"
+    },
+    "highlights": [
+      "Maps every route where one country's warehouse ships to another country's customers",
+      "Shows who pays duties on each route and what each route sells",
+      "Finds products shipping across borders without a customs code, origin or weight",
+      "Watches for import rule changes on your routes and sizes them on your own orders",
+      "Catches parcels refused or refunded over fees charged at the door",
+      "Checks a new country or new warehouse route before the first order crosses"
+    ],
+    "example_prompts": [
+      "Which of our countries ship from a warehouse in another country?",
+      "Which products we ship to Canada are missing a customs code?",
+      "The US ended duty-free small parcels. What does that mean for our Canadian warehouse?",
+      "Should we pay the duties for customers in the UK, or let them pay at the door?",
+      "How many orders were refunded last month because customers wouldn't pay import fees?",
+      "We want to serve Mexico from Texas. What do we need first?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: weekly cross-border check",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 5th at 10am: monthly customs details review",
+        "kind": "schedule",
+        "cron": "0 10 5 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Quarterly on the 2nd at 10am: import rule review",
+        "kind": "schedule",
+        "cron": "0 10 2 1,4,7,10 *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      }
+    ],
+    "name_suggestions": [
+      "Trade Lead",
+      "Customs Desk",
+      "Border Desk"
+    ]
+  }
+}
