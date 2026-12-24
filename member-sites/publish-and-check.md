@@ -1,25 +1,34 @@
 ---
 name: Publish and check a Site
-description: Build, lint and publish a Site with fluid sites publish, confirm destructive database changes only with the owner's yes, then open the live page and report its link.
+description: Build (when it has a build), lint and publish a Site, built or plain HTML, with fluid sites publish, confirm destructive database changes only with the owner's yes, then open the live page and report its link.
 icon: rocket
 ---
 
 # Goal
 
-Make the Site in this folder live: build it, check it with `fluid sites lint`, publish it with `fluid sites publish`, then read the live site back and give the user its link. Running this skill is the user asking to publish; still get their yes on each card below.
+Make the Site in this folder live: build it (a plain-HTML site has no build), check it with `fluid sites lint`, publish it with `fluid sites publish`, then read the live site back and give the user its link. Running this skill is the user asking to publish; still get their yes on each card below.
 
 # Steps
 
-1. Confirm the active folder is a Site: `read_file("package.json")` and check that `dependencies` or `devDependencies` names `@fluid-app/sites`. If not, stop and say: "This folder isn't a Site (its package.json doesn't depend on @fluid-app/sites), so I didn't publish anything." An old Liquid site publishes with its own Publish (`fluid member-site push --publish`), never with this skill.
+1. Confirm the active folder is a Site, and which kind. `read_file("package.json")` and `read_file(".member-site.json")`:
+   - **Built Site**: `package.json` exists and its `dependencies` or `devDependencies` names `@fluid-app/sites`.
+   - **Plain-HTML site**: there is no `package.json`, `.member-site.json` exists, and the folder has an `index.html` at its root. It has nothing to install or build: `fluid sites publish` serves the folder's own files.
+
+   If neither applies, stop and say: "This folder isn't a Site (it has no package.json that depends on @fluid-app/sites, and no .member-site.json binding beside an index.html), so I didn't publish anything." An old Liquid site (its `.member-site.json` sits beside `layouts/`, `pages/` and `config/pages.json`, with no root `index.html`) publishes with its own Publish (`fluid member-site push --publish`), never with this skill. A missing `package.json` alone is never a reason to refuse.
 2. Confirm the folder is bound to a site: `read_file(".member-site.json")` and note `handle` and `site_id`. If it is missing, stop: the site has not been created yet (run **New Site**, which binds it with `fluid sites create`). Never edit this file.
-3. Build. If `node_modules/` is missing, install with `install_project_dependencies` (`action: "install"`, with its own approval card) first. Then `npm run build` through `run_cli`. It typechecks and writes `dist/`; publish refuses a folder with no `dist/index.html`. On a build error, fix it or stop and show it.
-4. `fluid sites lint` through `run_cli`. It checks `dist/`, `db/schema.json` and `config/*.json` against the contracts and makes no request. A clean folder prints nothing; exit 1 means an error. Fix every error before going on.
+3. Build. **Plain-HTML site: skip this step.** Do not run `npm install` or `npm run build`, and do not look for `dist/index.html`: publish serves the folder's own `index.html`. **Built Site:** if `node_modules/` is missing, install with `install_project_dependencies` (`action: "install"`, with its own approval card) first. Then `npm run build` through `run_cli`. It typechecks and writes `dist/`; publish refuses a folder with no `dist/index.html`. On a build error, fix it or stop and show it.
+4. `fluid sites lint` through `run_cli`. It checks `dist/`, `db/schema.json` and `config/*.json` against the contracts and makes no request. A clean folder prints nothing; exit 1 means an error. Fix every error before going on. For a plain-HTML site it checks the folder's own servable files in place of `dist/`, and may print a "Left out N files" line for files a site does not serve; that is not an error, the exit code decides.
 5. Look for destructive database changes. If `db/schema.json` has a `migrations` array, list each migration's id and its steps in plain words (for example "Delete the column `note` of `rsvps`, and what every row holds in it"). The first publish of a database skips migrations; on a later publish each new one must be confirmed by the owner, or the publish is refused with nothing changed.
 6. Publish. Two ways:
-   - **In Mist, the Publish button** in the site's preview is the normal path. It runs `npm run build` and `fluid sites publish --json`, and when the schema has unconfirmed destructive migrations it lists their steps and asks the owner to confirm each one.
+   - **In Mist, the Publish button** in the site's preview is the normal path for a built Site. It runs `npm run build` and `fluid sites publish --json`, and when the schema has unconfirmed destructive migrations it lists their steps and asks the owner to confirm each one.
    - **From chat**, `run_cli` `fluid sites publish --json`. It writes to Fluid, so call it once without `approval_id` to get the card title, propose it with `human_in_the_loop`, end your turn, and after Approve run the same command with that `approval_id`. Do not add `--as`: the folder's binding names the site and its owner.
 
    It first commits the folder and pushes it to the site's own source repository (`site-<id>` on Fluid's GitHub), then uploads the build. It leaves out only `.env`, `.env.<name>`, `.envrc`, `.npmrc`, `.member-site.json`, `node_modules` and `dist/`: a file such as `.env-secret` would be committed, so never keep a secret in the folder. When Fluid cannot set the repository up, it says so and publishes without the source (`--no-source` skips it on purpose), so git usually, not always, holds every publish.
+
+   **Plain-HTML site:** use the From chat way, with a plain `fluid sites publish --json`; there is nothing to build. It serves the folder's servable files only. Dot names (`.member-site.json`, `.env`), `config/`, `db/`, `functions/` and `package.json` are never served and passed over without a word. A root `README.md`, `AGENTS.md` or `CLAUDE.md`, a link, and any file type a site cannot serve are left out too, and it prints one line with the count and an example. A plain publish follows the folder's checked-out branch, so first run `fluid sites branch current` to see which one that is, and add no `--branch` and no other flag to aim it:
+   - On `main`, or any folder that is not on a site branch, it publishes the live site.
+   - On a site branch it publishes that branch only and prints that the live site does not change. In its JSON line `site` is still the live site's handle, there is no `share_url`, and `url` (when present) is the branch's own preview address. Report that the branch was published and give that `url`; skip step 8, which reads the live site, and say the live site is unchanged. Making a branch live is `fluid sites branch promote --slug <slug>`, only when the user asks for it.
+   - If the user asked for a particular branch and the folder is not on that site branch, stop before publishing: a plain publish from a folder that is not on a site branch goes live. Run `fluid sites branch switch <slug>` through `run_cli` first, then publish. If they asked for the live site and the folder is on a branch, say so and ask; do not promote.
 
    Read the one JSON line it prints, and do not assume:
    - `{"ok":true,"site":…,"bundle":…,"manifestSha256":…}`: published. It uploads only the files the site does not store yet, and the new build serves only once the last step succeeds.

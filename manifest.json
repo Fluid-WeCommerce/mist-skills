@@ -536,11 +536,11 @@
     {
       "slug": "member-sites/publish-and-check",
       "name": "Publish and check a Site",
-      "description": "Build, lint and publish a Site with fluid sites publish, confirm destructive database changes only with the owner's yes, then open the live page and report its link.",
+      "description": "Build (when it has a build), lint and publish a Site, built or plain HTML, with fluid sites publish, confirm destructive database changes only with the owner's yes, then open the live page and report its link.",
       "category": "member-sites",
       "icon": "rocket",
       "path": "member-sites/publish-and-check.md",
-      "updated_at": "2026-11-10T00:00:00Z"
+      "updated_at": "2026-12-04T16:40:08Z"
     },
     {
       "slug": "member-sites/sync-an-outside-api",
@@ -549,7 +549,7 @@
       "category": "member-sites",
       "icon": "refresh-cw",
       "path": "member-sites/sync-an-outside-api/SKILL.md",
-      "updated_at": "2026-11-12T19:35:53Z",
+      "updated_at": "2026-12-04T16:40:08Z",
       "references": [
         "member-sites/sync-an-outside-api/references/sync-code.md"
       ]

@@ -10,7 +10,11 @@ Show data from another tool on a Site: Linear issues, GitHub releases, CRM deals
 
 # Steps
 
-1. Confirm the active folder is a Site: `read_file("package.json")` and check that it depends on `@fluid-app/sites`. If not, stop and say: "This folder isn't a Site (its package.json doesn't depend on @fluid-app/sites), so I didn't change anything." Read `db/schema.json`, `config/functions.json`, `functions/` and `src/` first, and extend what is there: a second sync joins the existing area function, `sync_runs` table and helpers rather than copying them.
+1. Confirm the active folder is a built Site: `read_file("package.json")` and check that it depends on `@fluid-app/sites`. If not, stop and say what applies, and that you didn't change anything:
+   - No `package.json`, but `.member-site.json` beside an `index.html` (a plain-HTML site): "This folder is a plain-HTML site, which has no package.json, so I didn't change anything. The steps and reference code here are written for a built Site: the page reads the synced rows with `fluid.db` from `@fluid-app/sites`, and `npm run build` typechecks it. A plain-HTML site can still be published as it is with the Publish and check a Site skill."
+   - Anything else: "This folder isn't a Site (its package.json doesn't depend on @fluid-app/sites), so I didn't change anything."
+
+   Read `db/schema.json`, `config/functions.json`, `functions/` and `src/` first, and extend what is there: a second sync joins the existing area function, `sync_runs` table and helpers rather than copying them.
 2. Ask the user:
    - Which API, and which records become rows (fields, and the record's stable id).
    - Who may see the rows (usually `signed_in`; staff-only data needs a staff check in the function and a narrower `read` rule).
