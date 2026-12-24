@@ -336,5 +336,43 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             )
         )
 
+    # Fluid asks the owner to approve every change a bot makes unless they
+    # made that kind automatic, so a template's setting that starts Off means
+    # the bot changes nothing on its own, not that it can't. A template that
+    # makes "do it" depend on an Off setting, hands the change back to "the
+    # owner's team", or labels its changes "when the owner allows them" leads
+    # to "your team handles that" when the owner has just said "do it".
+    DO_IT_REFUSED = re.compile(
+        r"\"do it\", make the change under your autonomy settings\b"
+        r"|\bthe (?:owner's|catalog) team (?:decides|makes (?:it|them)|changes counts)\b"
+        r"|\*\*Writes, when the owner allows them:\*\*",
+        re.IGNORECASE,
+    )
+
+    def test_newest_templates_make_the_change_the_owner_says_do_it_to(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in entry.get("files", {}):
+                text = (directory / name).read_text(encoding="utf-8")
+                for match in self.DO_IT_REFUSED.finditer(text):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_do_it_check_catches_the_old_lines(self) -> None:
+        for old in (
+            'When the owner says "do it", make the change under your autonomy settings, then read it back to confirm.',
+            "| **Stock changes** | Off / With approval | Starts Off: it recommends, the owner's team changes counts |",
+            "| **Catalog fixes** | Off / Suggest | Starts at Suggest: it lists fixes, the catalog team makes them |",
+            "- **Writes, when the owner allows them:** `POST /api/inventory_levels/adjust` for one count.",
+        ):
+            self.assertIsNotNone(self.DO_IT_REFUSED.search(old), old)
+        self.assertIsNone(
+            self.DO_IT_REFUSED.search(
+                'When the owner says "do it" about a change to the store, that is their go-ahead for that one change, even '
+                "where your settings start Off: make it (Fluid asks them to approve it unless they made that kind automatic)."
+            )
+        )
+
 if __name__ == "__main__":
     unittest.main()
