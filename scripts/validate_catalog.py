@@ -692,6 +692,16 @@ def _validate_streamlined_home_review_contract(workflow: Any) -> None:
             'mode: "theme_only"',
             ".mist-desktop/home-catalog-index.json",
             "priority_media.delivery_items",
+            "Inventory the interactive controls in the retained source HTML",
+            "Preserve each control's semantic kind and behavior",
+            "A source button stays a <button> wired to a real state change",
+            "aria-controls that names an element that exists",
+            "stays keyboard reachable",
+            "omit the control or render its label as plain non-interactive text",
+            "Never ship an inert control",
+            'href="#", an empty href, a javascript: href',
+            "Search the Home sections for inert controls",
+            "controls: [{ kind, source_selector, target_or_state, implementation }]",
         ),
         "streamlined workflow home-page implementation contract",
     )
@@ -732,7 +742,7 @@ def _validate_streamlined_home_review_contract(workflow: Any) -> None:
         },
         {
             "tool": "search_files",
-            "minSuccessfulCalls": 2,
+            "minSuccessfulCalls": 3,
             "distinctBy": ["query"],
         },
         {
@@ -780,6 +790,11 @@ def _validate_streamlined_home_review_contract(workflow: Any) -> None:
             "Screenshots are optional source-design context only",
             "completed priority_media reconciliation",
             "verified DAM delivery URLs",
+            "targeted code search of the Home sections for inert controls",
+            "any other hit is a hard Home finding",
+            "semantic kind (links as links with real destinations, buttons as buttons)",
+            "every aria-controls value names an element present in the DOM",
+            "rather than shown as inert controls",
         ),
         "streamlined workflow home-page review acceptance contract",
     )
@@ -1292,6 +1307,9 @@ def _validate_storefront_code_review(workflow: dict[str, Any]) -> None:
             "Put unprovable behavior in unresolved",
             "Blocking means",
             "Cosmetic means",
+            "must look for inert controls across the theme",
+            "every aria-controls value names an element that exists",
+            "A visible inert control is blocking when it is navigation, a primary CTA, or the mobile menu toggle",
         ),
         "streamlined workflow storefront-check implementation contract",
     )
@@ -1341,6 +1359,8 @@ def _validate_storefront_code_review(workflow: dict[str, Any]) -> None:
             "interaction behavior",
             "API-value parity",
             "blocking, cosmetic, and unresolved",
+            "One targeted code search looked for inert controls across the theme",
+            "reported as blocking (navigation, primary CTA, mobile menu toggle) or cosmetic",
         ),
         "streamlined workflow storefront-check review acceptance contract",
     )
