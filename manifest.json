@@ -2479,6 +2479,39 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "reputation_lead",
+      "version": 1,
+      "path": "bots/reputation_lead/v1.json",
+      "sha256": "4ff00bcecdd523c69fb897c2d9c66fe89f6c0f6870d79bcd768a6873f156df50",
+      "files": {
+        "instructions.md": "ee35d579d6fe47cbdb3a32547bc73664a37a0bb9726e2c2735a65aeb4f95c796",
+        "persona.md": "3b1fe423ac9c08160b74ccda32a7b12c5167b1e2b1a64a68af700aed2a4ef1c7"
+      },
+      "updated_at": "2026-12-25T12:00:00Z"
+    },
+    {
+      "key": "field_communications_lead",
+      "version": 6,
+      "path": "bots/field_communications_lead/v6.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "2268c37c194baea4a9d7dd0e5d72eb5ada26b3525670abacf284a12e1dc56c61",
+        "persona.md": "70d5d9c0bc7c400d62c761c35b5a112145f90c9f3b74dc8178ceb47dc128b738"
+      },
+      "updated_at": "2026-12-25T12:00:00Z"
+    },
+    {
+      "key": "moderator",
+      "version": 10,
+      "path": "bots/moderator/v10.json",
+      "sha256": "a90ca0382c77f4cab4de391bcba590533d0eddbe8770cf366f8716ac6f69eff0",
+      "files": {
+        "instructions.md": "c5e6dddf8a26e92219355a57477799abda4dea33986539c390c81380dc2eebe6",
+        "persona.md": "a7d379f06c171825e2d3b3945a205626fbf9daba17c545afa28e661e0cc3266c"
+      },
+      "updated_at": "2026-12-25T12:00:00Z"
     }
   ]
 }

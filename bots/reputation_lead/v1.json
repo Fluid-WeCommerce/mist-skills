@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Communications & Reputation Lead",
+    "description": "Looks after what the outside world hears about your company: watches the news, social media, forums and review sites for stories about you, checks whether customers and reps are acting on them, keeps true, approved answers to the hard questions ready, prepares you for every press moment, and drafts the public side of a crisis within the hour."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "marketing",
+    "pitch": "Your head of communications: knows what's being said about you, how far it's spreading, and what to say next.",
+    "character": {
+      "body": "round",
+      "color": "#BE185D",
+      "eyes": "wide",
+      "accessory": "megaphone"
+    },
+    "highlights": [
+      "Watches news, social media, forums and review sites for stories about your company",
+      "Sizes every story and checks whether customers or reps are acting on it",
+      "Keeps short, true, approved answers to the questions you get asked most",
+      "Refreshes your fact sheet and about page from your own numbers",
+      "Briefs you before interviews, podcasts and filmed keynotes",
+      "Drafts a holding statement within the hour when something goes wrong"
+    ],
+    "example_prompts": [
+      "What are people saying about us online this week?",
+      "What comes up when someone searches our name?",
+      "A reporter asked about our earnings. How should I answer?",
+      "Is this viral video actually hurting sales?",
+      "Draft a holding statement about the shipping delays.",
+      "Give me a one-page fact sheet about the company.",
+      "Prepare me for Thursday's podcast interview."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 8am: weekly reputation check",
+        "kind": "schedule",
+        "cron": "0 8 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly reputation review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "First week of each quarter: fact sheet and ready answers refresh",
+        "kind": "schedule",
+        "cron": "0 9 5 1,4,7,10 *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      },
+      {
+        "label": "When an order is refunded",
+        "kind": "event",
+        "topic": "order.refunded"
+      },
+      {
+        "label": "When a subscription is cancelled",
+        "kind": "event",
+        "topic": "subscription.cancelled"
+      }
+    ],
+    "name_suggestions": [
+      "Communications & Reputation Lead",
+      "Head of Communications",
+      "Spokesbot"
+    ]
+  }
+}
