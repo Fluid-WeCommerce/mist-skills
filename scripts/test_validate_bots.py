@@ -374,5 +374,37 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             )
         )
 
+    # A weekly review already sends nothing in a week with nothing new, but a
+    # monthly one listed the same figures every month whether or not they
+    # moved. Each monthly report line in a persona's reporting list must say
+    # that a month with nothing new and nothing waiting gets no message.
+    MONTHLY_REPORT = re.compile(r"^- \*\*Monthly [^*]*:\*\*.*$", re.MULTILINE)
+    QUIET_MONTH = re.compile(r"gets no message", re.IGNORECASE)
+
+    def monthly_reports_that_always_post(self, text: str) -> list[str]:
+        return [m.group(0) for m in self.MONTHLY_REPORT.finditer(text) if not self.QUIET_MONTH.search(m.group(0))]
+
+    def test_newest_templates_send_no_monthly_review_in_a_month_with_nothing_new(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            text = (directory / "persona.md").read_text(encoding="utf-8")
+            for line in self.monthly_reports_that_always_post(text):
+                found.append(f"{entry['key']} v{entry['version']}: {line[:80]!r}")
+        self.assertEqual(found, [])
+
+    def test_the_monthly_check_catches_the_old_line(self) -> None:
+        old = (
+            "- **Monthly review:** refund and cancellation trends by product, country and plan, the customer score, "
+            "and the fixes that worked."
+        )
+        self.assertEqual(self.monthly_reports_that_always_post(old), [old])
+        self.assertEqual(
+            self.monthly_reports_that_always_post(
+                old + " A month with nothing new and nothing waiting on the owner gets no message."
+            ),
+            [],
+        )
+
 if __name__ == "__main__":
     unittest.main()
