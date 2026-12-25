@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "compliance/agreement-reacceptance",
+      "name": "Agreement re-acceptance",
+      "description": "After you change a rep agreement or your policies and procedures, find every active rep who hasn't accepted the new text, rank them by what's at stake, and send reminders, a company announcement and sponsor nudges only with your approval.",
+      "category": "compliance",
+      "icon": "file-check",
+      "path": "compliance/agreement-reacceptance.md",
+      "updated_at": "2026-12-25T12:30:00Z"
     }
   ],
   "workflows": [
