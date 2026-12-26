@@ -2479,6 +2479,39 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "localization_lead",
+      "version": 1,
+      "path": "bots/localization_lead/v1.json",
+      "sha256": "6562bf383834e65319cb3b6ae1cbed6ff77fb444a604908f8f8b54e92b07612a",
+      "files": {
+        "instructions.md": "d48cfa0ccf68a24a3e5af857380bdba275180acd0c088f8ae1875596943abbca",
+        "persona.md": "207b3b60012ce728b4577b87be946532d3b12a0f4313e6ff99bcf05b14fb8f40"
+      },
+      "updated_at": "2026-12-26T12:00:00Z"
+    },
+    {
+      "key": "qa_specialist",
+      "version": 11,
+      "path": "bots/qa_specialist/v11.json",
+      "sha256": "b9efd5eeb3b13cf09d4e27802cf70409e1dfa985fa427fb3b513007fcbee2753",
+      "files": {
+        "instructions.md": "b0bc54eaae868b7344da7593c029d6afba7c8c05827a8d17138746f27ee81d1e",
+        "persona.md": "7a02c4c6dcfaec6725277a855b2e82ab58712466fd9a9ab7151e811e929fa1dc"
+      },
+      "updated_at": "2026-12-26T12:00:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 6,
+      "path": "bots/international_expansion_lead/v6.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "978d46ba944a2843e9be3907bf42b6f8805cc9a230926bafb8005176d3a7ce40",
+        "persona.md": "ad679eab06d3d5acc3ab6079add926f93e92eb9a3e90c14a61804a83814df6ec"
+      },
+      "updated_at": "2026-12-26T12:00:00Z"
     }
   ]
 }
