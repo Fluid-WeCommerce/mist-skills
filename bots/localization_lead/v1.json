@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Localization Lead",
+    "description": "Lets every customer and rep buy, join and sell in their own language: decides which languages each country gets, keeps one glossary so product names, ranks and claims say the same thing everywhere, fills translation gaps in order of what sells, catches translations left behind when the original changed, and never lets agreements or claims be translated loosely."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "marketing",
+    "pitch": "Your head of localization: every market reads you in its own language, with the best sellers and agreements first.",
+    "character": {
+      "body": "blob",
+      "color": "#B45309",
+      "eyes": "happy",
+      "accessory": "glasses"
+    },
+    "highlights": [
+      "Recommends which languages each country should offer, from who your customers and reps really are",
+      "Keeps one glossary and style guide per language that every bot writes with",
+      "Fills translation gaps in order of sales, starting with checkout, kits and best sellers",
+      "Catches translations that went stale when the original text changed",
+      "Sends every translated agreement, claim and plan document for review before it goes live",
+      "Shows how sales moved in a market after its language gaps were filled"
+    ],
+    "example_prompts": [
+      "Which of our best sellers are still in English for our Spanish-speaking customers?",
+      "Should we add Canadian French, and what would it take?",
+      "Is our enrollment agreement in the language of every country it covers?",
+      "Draft the French for our new starter kit using our glossary.",
+      "What changed in English this month that our translations haven't caught up with?",
+      "Which language should we add next?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Tuesday at 9am: weekly language review",
+        "kind": "schedule",
+        "cron": "0 9 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly language review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a member joins",
+        "kind": "event",
+        "topic": "member.created"
+      },
+      {
+        "label": "When a company post goes out to the field",
+        "kind": "event",
+        "topic": "today_posts.created"
+      }
+    ],
+    "name_suggestions": [
+      "Localization Lead",
+      "Head of Localization",
+      "Language Keeper"
+    ]
+  }
+}
