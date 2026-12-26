@@ -405,6 +405,33 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             ),
             [],
         )
+    # Since December 2026 a ticket starts no cloud run: Mist work a bot starts
+    # waits in the owner's Mist Desktop, Mist asks the owner there, and no
+    # result card is posted back. A template that still says the work has
+    # started, that the bot answers Mist with `reply`, or that waits for
+    # Mist's card to land leaves the owner with no result.
+    STALE_MIST = re.compile(r"Mist's card lands|answer it with `reply`|Say in a line that it's started")
+
+    def test_newest_templates_follow_mist_work_up_from_its_ticket(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in ("instructions.md", "persona.md"):
+                for match in self.STALE_MIST.finditer((directory / name).read_text(encoding="utf-8")):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_mist_check_catches_the_old_lines(self) -> None:
+        old = (
+            "Say in a line that it's started. When Mist needs something, answer it with `reply` when you know. "
+            "When Mist's card lands, say only what it leaves out."
+        )
+        self.assertEqual(len(self.STALE_MIST.findall(old)), 3)
+        self.assertIsNone(
+            self.STALE_MIST.search(
+                "Tell the owner in a line that it's waiting for them in Mist Desktop. Once the ticket has a result, show it."
+            )
+        )
 
 if __name__ == "__main__":
     unittest.main()
