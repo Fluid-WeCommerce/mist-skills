@@ -1722,6 +1722,28 @@
       "updated_at": "2026-11-25T12:00:00Z"
     },
     {
+      "key": "agentic_commerce_lead",
+      "version": 3,
+      "path": "bots/agentic_commerce_lead/v3.json",
+      "sha256": "752d2363a00b6f98ad2a6ea87d7c4a13b660872c34ebdcfe1095d8c251111e81",
+      "files": {
+        "instructions.md": "6d6443b36356b6f80fa48d8d6d3f0c70600d7032e467b8c35a226b133237eba2",
+        "persona.md": "f049b255354586a943de5af1ccb5e417ff939f4c80cca3d916d0e45f1ad5c8be"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "agentic_commerce_lead",
+      "version": 4,
+      "path": "bots/agentic_commerce_lead/v4.json",
+      "sha256": "752d2363a00b6f98ad2a6ea87d7c4a13b660872c34ebdcfe1095d8c251111e81",
+      "files": {
+        "instructions.md": "f936aa28f52390d99f1d1ad9864ff47c7eb7362efabddc9c7395a00e072a9a23",
+        "persona.md": "50ef16f4fe79284f4c7269f49e6b1c243cfa1229c8acad0635eb3492f61daa30"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "customer_experience_lead",
       "version": 2,
       "path": "bots/customer_experience_lead/v2.json",
@@ -1876,6 +1898,28 @@
       "updated_at": "2026-11-22T12:00:00Z"
     },
     {
+      "key": "field_success_lead",
+      "version": 7,
+      "path": "bots/field_success_lead/v7.json",
+      "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
+      "files": {
+        "instructions.md": "d8a004404ce7c25ac68667894b705310159b8b778117d84f6b92de7d6d502230",
+        "persona.md": "1b7076a4f308cd00c57b258d44558c95c363b005007785c41d156081c6213692"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "field_success_lead",
+      "version": 8,
+      "path": "bots/field_success_lead/v8.json",
+      "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
+      "files": {
+        "instructions.md": "8c15cd3c7fb9e15b2f41b5e9361afcac4b0088c66f3aa5ebf3ead332b4e06ec1",
+        "persona.md": "f055e1b7121a555246649fb3bfa8452bad8c37cea2a4e7801e059f86944e6667"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "social_selling_coach",
       "version": 2,
       "path": "bots/social_selling_coach/v2.json",
@@ -1918,6 +1962,28 @@
         "persona.md": "a9190d1368d7c3a40f3eeba0892f8e72f1e04405e2edeb805d6c483ab098523a"
       },
       "updated_at": "2026-11-23T12:30:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 4,
+      "path": "bots/customer_experience_lead/v4.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "5cd09219c7c77dde0bd7d904015b2ae38c9f7a0d9447211716c92dc63bc4a5ac",
+        "persona.md": "a88f5904fb044511f00f5be84857c7b55f1eeaf3e8bf0205fc9ec95332982e7a"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 5,
+      "path": "bots/customer_experience_lead/v5.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "c5cd916038ab945b8c95d1b03818bfec1fe19cc52af3e6e4a149b44007ce6642",
+        "persona.md": "5cf0abcf6a4e4d39288dc2f18a066342dc9afba6ff6c7be58b3b42c63dec2efd"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "field_communications_lead",
@@ -1997,6 +2063,28 @@
       "updated_at": "2026-12-14T11:00:00Z"
     },
     {
+      "key": "leader_relations_lead",
+      "version": 3,
+      "path": "bots/leader_relations_lead/v3.json",
+      "sha256": "5e1cd5e0fd68c0e5461f3b5ec60a6c2042717cfcff3a2fc14acb0028f06e5d7a",
+      "files": {
+        "instructions.md": "357ee651f386e9896c30a76f0cb16f800b4cd4aa90d9deb2d79d8a04c90fcdce",
+        "persona.md": "601e0118268c7891f3a8d587cd82687c5f516ac9b071ca7460f2a9124108c9dd"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "leader_relations_lead",
+      "version": 4,
+      "path": "bots/leader_relations_lead/v4.json",
+      "sha256": "5e1cd5e0fd68c0e5461f3b5ec60a6c2042717cfcff3a2fc14acb0028f06e5d7a",
+      "files": {
+        "instructions.md": "6e15345bfd31fd5bcb8bab2013167ba5144d959ee4164a49b2205d15383a9dd2",
+        "persona.md": "4b96ca7e5302d66aa396e1acd2b19b4fb7cac68c03686948f4508b313ff63791"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "comp_plan_strategist",
       "version": 3,
       "path": "bots/comp_plan_strategist/v3.json",
@@ -2074,6 +2162,28 @@
       "updated_at": "2026-12-05T03:00:00Z"
     },
     {
+      "key": "field_compliance_officer",
+      "version": 2,
+      "path": "bots/field_compliance_officer/v2.json",
+      "sha256": "4724aa52acf8e2f548ae05815144a7c691e0f4ebccf54bdade4f6d2083a2403a",
+      "files": {
+        "instructions.md": "03aaa0b3513673ebd528f2b7cacf3cc15840912708b5dfee778c43aa9507b1fe",
+        "persona.md": "7f909d8423702d2d040712bf1c90251d9d16c29963d1e215b4d0314e4ec8c4b5"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "field_compliance_officer",
+      "version": 3,
+      "path": "bots/field_compliance_officer/v3.json",
+      "sha256": "4724aa52acf8e2f548ae05815144a7c691e0f4ebccf54bdade4f6d2083a2403a",
+      "files": {
+        "instructions.md": "0330cb70665988af50b5d4f4d59a032632b6709f5d46e928fc6be59d135ab1e2",
+        "persona.md": "691fe328b0cf764c56a9ade5f53607de705dceccaef9e7fdc8ac6827fa24f521"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "moderator",
       "version": 8,
       "path": "bots/moderator/v8.json",
@@ -2094,6 +2204,28 @@
         "persona.md": "6e9eb83e4eafef88c5b389dcd52a03fed054e8b37999ddc5e47deb291da4755e"
       },
       "updated_at": "2026-12-05T03:00:00Z"
+    },
+    {
+      "key": "comp_plan_strategist",
+      "version": 5,
+      "path": "bots/comp_plan_strategist/v5.json",
+      "sha256": "b1b3ecb978221320b6ce2cd528fad25718e96f007365fb4daeb8a0ff28466d51",
+      "files": {
+        "instructions.md": "351f99b4c6cfd693982002cba3abbffb60d8a563bb069d0777f00a84eb46006e",
+        "persona.md": "a1a7e41531d553d4ea3fb34f119f1ae96e7ce2760e249b8f4c0e36c718694ec9"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "comp_plan_strategist",
+      "version": 6,
+      "path": "bots/comp_plan_strategist/v6.json",
+      "sha256": "b1b3ecb978221320b6ce2cd528fad25718e96f007365fb4daeb8a0ff28466d51",
+      "files": {
+        "instructions.md": "118503059056bc2897d1d2ffb4f5f82d28608e3d545015ba98df70646c0e45f3",
+        "persona.md": "6a68378a9398013551a659bb2bb1bef5dd563fc00230162c7288cc223de1e341"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "financial_planning_lead",
@@ -2151,6 +2283,17 @@
       "updated_at": "2026-12-10T09:00:00Z"
     },
     {
+      "key": "chief_of_staff",
+      "version": 8,
+      "path": "bots/chief_of_staff/v8.json",
+      "sha256": "e307d16f3a13bc86272b57bb37fc599f29c94d85ed8396e44b2db4002d05eeef",
+      "files": {
+        "instructions.md": "8783fafc36d8ca865deaceff5d4974f5ff2bf2ce16619034969b3a82c5af270e",
+        "persona.md": "9bc66fda6396284ffb889a5ffc5e0c02b50109753074e46e1b72a243e368f75e"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "loyalty_lead",
       "version": 3,
       "path": "bots/loyalty_lead/v3.json",
@@ -2160,6 +2303,28 @@
         "persona.md": "56e8dc20bbdff1ef488623129fbac7617cf4b1ceedb849f3b0d4990237c9ce0a"
       },
       "updated_at": "2026-12-09T09:00:00Z"
+    },
+    {
+      "key": "loyalty_lead",
+      "version": 4,
+      "path": "bots/loyalty_lead/v4.json",
+      "sha256": "54339e3883f2e36c395969bcfcfa15d89685fab929c5a1d32a34f20301663622",
+      "files": {
+        "instructions.md": "1e313c96938ed8ae386ce85e4c293f975ee8bb6d3fcd7393f4655f10319798b7",
+        "persona.md": "ffc4355647107bbc94edcf9637276a3251785a7aed66b1e420e162a4e7fc6fcd"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "loyalty_lead",
+      "version": 5,
+      "path": "bots/loyalty_lead/v5.json",
+      "sha256": "54339e3883f2e36c395969bcfcfa15d89685fab929c5a1d32a34f20301663622",
+      "files": {
+        "instructions.md": "71dce30377fde38b3b6daad0ebb523de69fb0a17c982d934ee79276dbab18d0f",
+        "persona.md": "88c697c880aefaf27adb1933d026dfa1c341490bacae2aa70a78b2c6ef3654b8"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "field_technology_lead",
@@ -2184,6 +2349,17 @@
       "updated_at": "2026-12-10T09:00:00Z"
     },
     {
+      "key": "developer",
+      "version": 8,
+      "path": "bots/developer/v8.json",
+      "sha256": "356b552e1c1d07612518c0db3f22495cff47c075bdc3f835114c3e528c3ef1d6",
+      "files": {
+        "instructions.md": "de9e9717112b4a7ba2e27f6afd3a55ae0d9a5963add8e040d95accfaa4444a66",
+        "persona.md": "6e8f80ee45cc2a4cb39b7911e65f274fa89d2b411a85c74adfc65f672ae8508b"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "finance_controller",
       "version": 5,
       "path": "bots/finance_controller/v5.json",
@@ -2206,6 +2382,28 @@
       "updated_at": "2026-12-07T09:00:00Z"
     },
     {
+      "key": "incentives_recognition_lead",
+      "version": 3,
+      "path": "bots/incentives_recognition_lead/v3.json",
+      "sha256": "9aba1e5c2fca8af78db4bfd77d58f3181b05ce745e5f057d294eaa8df34ed54e",
+      "files": {
+        "instructions.md": "c14c7b2fd24a87f82fb644d81a699d4c153aff8e1af59a6444ca65a2a09df41f",
+        "persona.md": "b469c663c2fd633a9e8296f7367f17184c2c74e91323fbb239da26561f97fa93"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "incentives_recognition_lead",
+      "version": 4,
+      "path": "bots/incentives_recognition_lead/v4.json",
+      "sha256": "9aba1e5c2fca8af78db4bfd77d58f3181b05ce745e5f057d294eaa8df34ed54e",
+      "files": {
+        "instructions.md": "0e6aa1677540887d64e5adf79e76dd086505ccc703ef5e9616f2c882cc6f084a",
+        "persona.md": "4642a2dc4de365179d30cce9694c8c53f64ffff1a64dc620ba7c9d22424501b5"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "revenue_head",
       "version": 11,
       "path": "bots/revenue_head/v11.json",
@@ -2226,6 +2424,28 @@
         "persona.md": "4e5bf6484ddac9a9ad6ef4978744d18312deb6872a963cd2a657b1cff9283cae"
       },
       "updated_at": "2026-12-07T09:00:00Z"
+    },
+    {
+      "key": "social_selling_coach",
+      "version": 4,
+      "path": "bots/social_selling_coach/v4.json",
+      "sha256": "60ac571f5f43da3730eb1f7147a09d6f76e615d5cc23d164a89f5f1d51afa15e",
+      "files": {
+        "instructions.md": "b6b656d6eb4965b83e056d839dbbb401bad33608d31dc0de33c444150db5c47d",
+        "persona.md": "1e47d0b83050303df9763aeac2c28ccd6b7b311e7955392300bad5a4afda620b"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "social_selling_coach",
+      "version": 5,
+      "path": "bots/social_selling_coach/v5.json",
+      "sha256": "60ac571f5f43da3730eb1f7147a09d6f76e615d5cc23d164a89f5f1d51afa15e",
+      "files": {
+        "instructions.md": "1495df8078838c265ab9ba4aeda15223b35cd60b8463d6cbb7eaf7c2d7276e7a",
+        "persona.md": "8257a0607807e9861ca0555a47ae604c0bf11e3e5a39d49d6ffcd618152c9b56"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "privacy_officer",
@@ -2272,6 +2492,28 @@
       "updated_at": "2026-12-07T09:00:00Z"
     },
     {
+      "key": "brand_creative_lead",
+      "version": 3,
+      "path": "bots/brand_creative_lead/v3.json",
+      "sha256": "a30f56a11b060900ebf672f533ef700465196c56b01d4025e8032c26dbc682d5",
+      "files": {
+        "instructions.md": "94dc42435fb5f0af9f45a92eb7139ccbc2cf6c79e34d0ea4eb0914762a3151bc",
+        "persona.md": "9c16aa29918af3b9a077b063b7773cfcccf8c510090fc1467f17816f1dbecbe5"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "brand_creative_lead",
+      "version": 4,
+      "path": "bots/brand_creative_lead/v4.json",
+      "sha256": "a30f56a11b060900ebf672f533ef700465196c56b01d4025e8032c26dbc682d5",
+      "files": {
+        "instructions.md": "1e461c35f64b8027b12a79bfbeebc82976e5893ec4060d7fd8822da53b9d27e4",
+        "persona.md": "3bb371c75b6f3edb92644112dd9b5b344f83f91dfa3205d624e193da8af02912"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "field_training_lead",
       "version": 2,
       "path": "bots/field_training_lead/v2.json",
@@ -2283,6 +2525,28 @@
       "updated_at": "2026-12-07T09:00:00Z"
     },
     {
+      "key": "field_training_lead",
+      "version": 3,
+      "path": "bots/field_training_lead/v3.json",
+      "sha256": "7858e513ee007b10061e9646708ba42d98fb20cc58e1fb8080a00c0c51469406",
+      "files": {
+        "instructions.md": "1f9a41c1688d32393d1ab9b7cb2c38efeecade5e5aa0623c99095a3b32529ba5",
+        "persona.md": "111218fba15df377052212d966ae712b518c5e47a9e3fb45ad5a4aead0725854"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "field_training_lead",
+      "version": 4,
+      "path": "bots/field_training_lead/v4.json",
+      "sha256": "7858e513ee007b10061e9646708ba42d98fb20cc58e1fb8080a00c0c51469406",
+      "files": {
+        "instructions.md": "3fb50d07c1aa6d44cdfd54b2dc304eba489aa4f553a6b513e70d5f845d19c8f2",
+        "persona.md": "4443e7c30d932974597037eb34d118e76c41557b7eb054aba671f5c49c0d8775"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "recruiting_lead",
       "version": 2,
       "path": "bots/recruiting_lead/v2.json",
@@ -2292,6 +2556,28 @@
         "persona.md": "075cd6edce367b96342606825c57347623b90910946fac2bff7e98fbee2cb7f2"
       },
       "updated_at": "2026-12-07T09:00:00Z"
+    },
+    {
+      "key": "recruiting_lead",
+      "version": 3,
+      "path": "bots/recruiting_lead/v3.json",
+      "sha256": "7c205eeda429f97fe5e7421de10e84cd752f7721f60730087f4a025b880cebaa",
+      "files": {
+        "instructions.md": "0ca6655d7cccd44ec7ba729ceb340af9adfb8989193a73f2ffbd126013ac5950",
+        "persona.md": "8dbbbf9598e60a56e88487ee1566523a88dd0e4a4052b389de926b23129958b8"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "recruiting_lead",
+      "version": 4,
+      "path": "bots/recruiting_lead/v4.json",
+      "sha256": "7c205eeda429f97fe5e7421de10e84cd752f7721f60730087f4a025b880cebaa",
+      "files": {
+        "instructions.md": "5843c6f8f0acf05ce7bb6baf90f344069757387563a413a6faa33b33d616d595",
+        "persona.md": "ca60cad86ee2182f50a8343d767d92283e9ba971e035228a415ff9153c711a1e"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "data_insights_lead",
@@ -2316,6 +2602,28 @@
       "updated_at": "2026-12-14T11:00:00Z"
     },
     {
+      "key": "data_insights_lead",
+      "version": 5,
+      "path": "bots/data_insights_lead/v5.json",
+      "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
+      "files": {
+        "instructions.md": "94c50e496c75843d8dc59280a0c06bacace00e84accceda458076c08bab18d90",
+        "persona.md": "e00c02abd5b01668250f91d1cc7fb5b7524d0c63d50b4494375a91897cfef867"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "data_insights_lead",
+      "version": 6,
+      "path": "bots/data_insights_lead/v6.json",
+      "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
+      "files": {
+        "instructions.md": "73c27bf1eab7c0f12abb590b79f855075671a688632339ba518f81a871e018df",
+        "persona.md": "5e5dab7618c0e25362279a57c1d4a3092c615a25b7bdbf56c818f2e26df61009"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "product_safety_lead",
       "version": 2,
       "path": "bots/product_safety_lead/v2.json",
@@ -2327,6 +2635,28 @@
       "updated_at": "2026-12-07T09:00:00Z"
     },
     {
+      "key": "product_safety_lead",
+      "version": 3,
+      "path": "bots/product_safety_lead/v3.json",
+      "sha256": "b441f97236a50306fea1fa3fa67a397b8da17b5707a38a0c8e3ebddb42147fa3",
+      "files": {
+        "instructions.md": "2a0bdbbd2931bc37fd9d61753c3c442fa682c891b6c6048796fba4c6ab71508a",
+        "persona.md": "b0ac05dd850ae6b2c36b3ca192bf1bc9b35ecd23b073d8a21d887aab56181d16"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "product_safety_lead",
+      "version": 4,
+      "path": "bots/product_safety_lead/v4.json",
+      "sha256": "b441f97236a50306fea1fa3fa67a397b8da17b5707a38a0c8e3ebddb42147fa3",
+      "files": {
+        "instructions.md": "c700644f4454835ca8cc9b25f18be0ddf05da9036e1f84ea51941695598a4513",
+        "persona.md": "503f5a211586be5d0bf66c37345c0e4310b58db733752a219e80c9090a5ee1e2"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "security_lead",
       "version": 2,
       "path": "bots/security_lead/v2.json",
@@ -2336,6 +2666,17 @@
         "persona.md": "d4cfee401b94ac8470f88fde7441f183fb23c75109a367b0174dc088314ec64c"
       },
       "updated_at": "2026-12-07T09:00:00Z"
+    },
+    {
+      "key": "security_lead",
+      "version": 3,
+      "path": "bots/security_lead/v3.json",
+      "sha256": "65318cf9d091beb03246ba4cf3bdf83ab26d4d37950f34105a7704a2e9b7da63",
+      "files": {
+        "instructions.md": "4b92348fe77300ee4077531e4b716af5349db6c5d299bb945d5407d808a2a1e2",
+        "persona.md": "9d1364f5fcd017de88936fcad9bebcff85960a79159ff51243c91ae6121ed24f"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "marketplace_lead",
@@ -2360,6 +2701,17 @@
       "updated_at": "2026-12-10T09:00:00Z"
     },
     {
+      "key": "moderator",
+      "version": 10,
+      "path": "bots/moderator/v10.json",
+      "sha256": "a90ca0382c77f4cab4de391bcba590533d0eddbe8770cf366f8716ac6f69eff0",
+      "files": {
+        "instructions.md": "50b8d08c158520cf303ed6ba597c8ec6ea0dc0f1dc98c52e0ff4c889d54397ed",
+        "persona.md": "20b97faaa7a86d2bb78b70fb7841cd50c6a541ee2f1a2b19c5e826a47c4fb0b9"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "marketplace_lead",
       "version": 3,
       "path": "bots/marketplace_lead/v3.json",
@@ -2369,6 +2721,28 @@
         "persona.md": "57ab4df06429f30c8825c18e5ad27fc4555c1a9a076367a6877d58b8a8e4666f"
       },
       "updated_at": "2026-12-15T10:30:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 4,
+      "path": "bots/marketplace_lead/v4.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "19298abfa33f0ce2e24cf67e578a31aa499e304d9b74877bba4b530f0797611e",
+        "persona.md": "284307e9bf282bb02455d25ef16fa04502f0a20583ad42e46da70eda3927dbe9"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 5,
+      "path": "bots/marketplace_lead/v5.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "707ea8c6bc1a05afc5595c6124c5bb794d2d244b1e1d23f0f9b8c0029546266d",
+        "persona.md": "4131e86a00eebe439556366b88bfa829ce1eb45530e6ed9ed8c6368eeba8b255"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "field_communications_lead",
@@ -2382,6 +2756,28 @@
       "updated_at": "2026-12-15T10:30:00Z"
     },
     {
+      "key": "field_communications_lead",
+      "version": 6,
+      "path": "bots/field_communications_lead/v6.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "2268c37c194baea4a9d7dd0e5d72eb5ada26b3525670abacf284a12e1dc56c61",
+        "persona.md": "75dba9b7b1788459e483bd1845a452d091820de5bdc2d7b21affa8f68ab16133"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "field_communications_lead",
+      "version": 7,
+      "path": "bots/field_communications_lead/v7.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "18daf2dfcaed54b9b61a248cb272b5b2b54890cc1a0dfb779430f45d27b9936b",
+        "persona.md": "35f1a0943f32d859c448aac64360c545481912eb442d5af860154761d37fa8e6"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "privacy_officer",
       "version": 3,
       "path": "bots/privacy_officer/v3.json",
@@ -2391,6 +2787,28 @@
         "persona.md": "65417a1e76145329761fbfc7c2e3802010af9962f2d57c7e99d5d320edd95e9f"
       },
       "updated_at": "2026-12-16T10:30:00Z"
+    },
+    {
+      "key": "privacy_officer",
+      "version": 4,
+      "path": "bots/privacy_officer/v4.json",
+      "sha256": "8370ca6e36f47b3715f2fced11c8f72ae41bfefab92c134ba68e19811c4f9673",
+      "files": {
+        "instructions.md": "238ddc6cc10d3c86d520abd8b52d72cfb27575232e757ab5e3746ec08f5d995c",
+        "persona.md": "008e8f361bad5ddc2d4b28caf170e225a3421886a5b10deffc5c9b0ecee4f0cd"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "privacy_officer",
+      "version": 5,
+      "path": "bots/privacy_officer/v5.json",
+      "sha256": "8370ca6e36f47b3715f2fced11c8f72ae41bfefab92c134ba68e19811c4f9673",
+      "files": {
+        "instructions.md": "ffaa3fcbd07f7cfa3ef2733809c082d8a15c11de9788a75acf6ef5ec41aabd6c",
+        "persona.md": "6e19aab5fb7688f9bad1b45cd95b93205acb5deb04cc7de0960c12563e1135fa"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "finance_controller",
@@ -2404,6 +2822,17 @@
       "updated_at": "2026-12-17T10:30:00Z"
     },
     {
+      "key": "finance_controller",
+      "version": 7,
+      "path": "bots/finance_controller/v7.json",
+      "sha256": "872101b79870e510bb2c5a796292d37f6d9c6c4c0f686515718d151d42ba8291",
+      "files": {
+        "instructions.md": "23b2006419dbe18e0bfc5164bebf4d0a322c14cbd36ff5ad9c31d12b9e17fb74",
+        "persona.md": "cf39d81f0b3f2b061a3c69220b7f7bcc47a7fcdb7a0ffe1d428b1bc5ad3b1c16"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "financial_planning_lead",
       "version": 3,
       "path": "bots/financial_planning_lead/v3.json",
@@ -2413,6 +2842,17 @@
         "persona.md": "a0e8be059ee014f617b2f7d3e57f2feeb4f5ef5af49a2e2fe40af5bf83a4f22c"
       },
       "updated_at": "2026-12-17T10:30:00Z"
+    },
+    {
+      "key": "financial_planning_lead",
+      "version": 4,
+      "path": "bots/financial_planning_lead/v4.json",
+      "sha256": "5e947a83fd515b389777aadd5d92ad5e81cac6da4b16881b4ecc6a0b64a31ae1",
+      "files": {
+        "instructions.md": "a16bb70fcb11d93514c989a1fed19b59ca445c782f8b7c1ddb61428136fc7ce1",
+        "persona.md": "e906c2429e88fa3e8691589e1a9b75b3028558bdd032c09b03a6777ff3ac2330"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "pricing_lead",
@@ -2426,6 +2866,28 @@
       "updated_at": "2026-12-18T10:30:00Z"
     },
     {
+      "key": "pricing_lead",
+      "version": 4,
+      "path": "bots/pricing_lead/v4.json",
+      "sha256": "522c7755a293801d825bf3b6fbe74b217c19cd929969124ed77efde313f71550",
+      "files": {
+        "instructions.md": "1395307235de356476641546b2fc5b846b464dd559e11546cb0a9a4df4483763",
+        "persona.md": "4c39a7a958e109b7f88b6a076e824e91f2935cc96e6c02442090515226cd74f7"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "pricing_lead",
+      "version": 5,
+      "path": "bots/pricing_lead/v5.json",
+      "sha256": "522c7755a293801d825bf3b6fbe74b217c19cd929969124ed77efde313f71550",
+      "files": {
+        "instructions.md": "936c0232191161a749f5df7dca0a289a50ab92eab6304460d9f7e0f9d6d7cd1c",
+        "persona.md": "368809d3c40a609d371068427e386abb77c3665c15c0e382c6d8ddbc01394e3d"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "revenue_head",
       "version": 12,
       "path": "bots/revenue_head/v12.json",
@@ -2435,6 +2897,17 @@
         "persona.md": "7ea9f5ec49882e7e50a98cedd97dbd7e15482247d931413ecfae87c047a14362"
       },
       "updated_at": "2026-12-18T10:30:00Z"
+    },
+    {
+      "key": "revenue_head",
+      "version": 13,
+      "path": "bots/revenue_head/v13.json",
+      "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
+      "files": {
+        "instructions.md": "227534c5084e0b33ead23e3d2f3a46bbf48c6c8fc546193f6e7729d98010b21c",
+        "persona.md": "de7cd057b3c38503500c3c0aa2b0b93a82a216c28c7271edb28dc13f17f901c0"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "supply_chain_lead",
@@ -2448,6 +2921,28 @@
       "updated_at": "2026-12-18T10:30:00Z"
     },
     {
+      "key": "supply_chain_lead",
+      "version": 8,
+      "path": "bots/supply_chain_lead/v8.json",
+      "sha256": "bbe035e7fc20fceee41aaa2e59901cd72c0770af957414b3e97ed837c3c77557",
+      "files": {
+        "instructions.md": "f4daa4611dd9be4320234b0c8880ee90f23463254a4434d41668671cc81c122a",
+        "persona.md": "bf3c67943d12b82e63a6e093ce3cdf6ffac6ecb1597da04d11a97e95053820fb"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "supply_chain_lead",
+      "version": 9,
+      "path": "bots/supply_chain_lead/v9.json",
+      "sha256": "bbe035e7fc20fceee41aaa2e59901cd72c0770af957414b3e97ed837c3c77557",
+      "files": {
+        "instructions.md": "4c0b7abebf9489d80ccfa0c3d13ae5ec7155c2ab062d488ffd14e766282786e3",
+        "persona.md": "ce9b0c5931ef9c5d96eee44bac8c5f48a4419d8e1f6e7e9836dd9e5a93ed6d33"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "product_lifecycle_lead",
       "version": 4,
       "path": "bots/product_lifecycle_lead/v4.json",
@@ -2457,6 +2952,28 @@
         "persona.md": "e1af233f2b6b8bbac833737578d0c4240df36c8dfaf36b94d51b9c25b03ceaf1"
       },
       "updated_at": "2026-12-18T10:30:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 5,
+      "path": "bots/product_lifecycle_lead/v5.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "124e11e3ff50a470e34f83d5ce301e64a82944a91aa0567f893d7c88de7744e0",
+        "persona.md": "10feaa6bc78008884c3ebba0c759d75cc12cd8e0cfaca01c967b92bee567290b"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 6,
+      "path": "bots/product_lifecycle_lead/v6.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "43b7ac8ba13569624f11596524bc8d57ba816ac17818951a5f93e33716557a18",
+        "persona.md": "73f94a4cc3c02bbda88fd22b9af807f9a1e880d1b0f0fa59a51e89f934b2b964"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
     },
     {
       "key": "field_technology_lead",
@@ -2470,6 +2987,28 @@
       "updated_at": "2026-12-19T10:30:00Z"
     },
     {
+      "key": "field_technology_lead",
+      "version": 4,
+      "path": "bots/field_technology_lead/v4.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "d111da7b7b8e1ec975799de055bb9f601ccd2929156b57a40c68b5918cc8537e",
+        "persona.md": "19e1d89632605516610d0291df543ea96137263a0a510db66a56b8313a39b517"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "field_technology_lead",
+      "version": 5,
+      "path": "bots/field_technology_lead/v5.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "8bd12770ee7afb48ee9aa375a583e3de892bb32157d11c4b70d50c108509b2bc",
+        "persona.md": "e0c8d7e73a8d5285f421ab60915b8277a74e9adab12a3ac67f3cce8f6832950f"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
       "key": "international_expansion_lead",
       "version": 5,
       "path": "bots/international_expansion_lead/v5.json",
@@ -2479,6 +3018,468 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 6,
+      "path": "bots/international_expansion_lead/v6.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "6a9b6d672ce2a596148a65a2df054111fdbaf0cdecf30907d3ce7d814b141402",
+        "persona.md": "415773a8fcf27e9c6e29971e953ee751e0428cdfefdc8f376599adadf647bd19"
+      },
+      "updated_at": "2026-12-20T10:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 7,
+      "path": "bots/international_expansion_lead/v7.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "6a9b6d672ce2a596148a65a2df054111fdbaf0cdecf30907d3ce7d814b141402",
+        "persona.md": "7f1cd2a0ec575dd94fda8e81b2593b2f11dacfc674e95ddfacd67650fef61174"
+      },
+      "updated_at": "2026-12-22T10:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 8,
+      "path": "bots/international_expansion_lead/v8.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "2ac3d3b6c6f04088c627d886a822edf0de849b0e33cceee1b7c70cc5040f661f",
+        "persona.md": "df3b7c0b3013304944bbb8742692a7b955d43105169ecd6be1b5a95e7161591b"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
+      "key": "qa_specialist",
+      "version": 11,
+      "path": "bots/qa_specialist/v11.json",
+      "sha256": "b9efd5eeb3b13cf09d4e27802cf70409e1dfa985fa427fb3b513007fcbee2753",
+      "files": {
+        "instructions.md": "b0bc54eaae868b7344da7593c029d6afba7c8c05827a8d17138746f27ee81d1e",
+        "persona.md": "3caa8e70f053b0ee3ade6a4b0ff230e9efe5f076f22dfaea42a47f86bf33ef1b"
+      },
+      "updated_at": "2026-12-21T10:30:00Z"
+    },
+    {
+      "key": "qa_specialist",
+      "version": 12,
+      "path": "bots/qa_specialist/v12.json",
+      "sha256": "b9efd5eeb3b13cf09d4e27802cf70409e1dfa985fa427fb3b513007fcbee2753",
+      "files": {
+        "instructions.md": "5589a3de9d955c5cadf88228157a7595d5d8af30432ab664ae251426b05c4fd8",
+        "persona.md": "659bd820ca6fe68131c3e970a4ae4c6fb25285ed26fd5ffa26ea4e8098c1ddbc"
+      },
+      "updated_at": "2026-12-23T10:30:00Z"
+    },
+    {
+      "key": "agentic_commerce_lead",
+      "version": 5,
+      "path": "bots/agentic_commerce_lead/v5.json",
+      "sha256": "752d2363a00b6f98ad2a6ea87d7c4a13b660872c34ebdcfe1095d8c251111e81",
+      "files": {
+        "instructions.md": "3d203c976927273a6932bfe2d31ee5a5d448a28d95443622423c9bd9cd4ca583",
+        "persona.md": "60f4eb40ce34ca84e9e2468b75e85a36c9ca8be83582c6e6209065d320e65261"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "brand_creative_lead",
+      "version": 5,
+      "path": "bots/brand_creative_lead/v5.json",
+      "sha256": "a30f56a11b060900ebf672f533ef700465196c56b01d4025e8032c26dbc682d5",
+      "files": {
+        "instructions.md": "62e8ee9d0b9044a76ec0bfd76283774894fdd0432b200b93895ce051b9ed6fae",
+        "persona.md": "3bb371c75b6f3edb92644112dd9b5b344f83f91dfa3205d624e193da8af02912"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "comp_plan_strategist",
+      "version": 7,
+      "path": "bots/comp_plan_strategist/v7.json",
+      "sha256": "b1b3ecb978221320b6ce2cd528fad25718e96f007365fb4daeb8a0ff28466d51",
+      "files": {
+        "instructions.md": "16443edd2dc3b4a348db741326095cb0cfcfa5d366e3149e820932a6d54dfe27",
+        "persona.md": "002bcc40350e0d7aa67b623354b214b5c21b85a8e585ed1072da32fe9071717a"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "field_compliance_officer",
+      "version": 4,
+      "path": "bots/field_compliance_officer/v4.json",
+      "sha256": "4724aa52acf8e2f548ae05815144a7c691e0f4ebccf54bdade4f6d2083a2403a",
+      "files": {
+        "instructions.md": "2a28a355a621acd0da1d9b09e00d475d01ac36d9593cd0371feae7efa132197e",
+        "persona.md": "691fe328b0cf764c56a9ade5f53607de705dceccaef9e7fdc8ac6827fa24f521"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "field_success_lead",
+      "version": 9,
+      "path": "bots/field_success_lead/v9.json",
+      "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
+      "files": {
+        "instructions.md": "77c9505e1663533400d7e14a3978fbe436a6572e1861c8b92fd5df5b3e1c297f",
+        "persona.md": "0f03e0aeab0251c589c7019cb08fbf9ccf5a175303b4b92f08f062ab72507e90"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "field_technology_lead",
+      "version": 6,
+      "path": "bots/field_technology_lead/v6.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "c84f0d470ef1675ff99eccb0bdc66a8fc24389fb639e865a11817e8b6da25eb2",
+        "persona.md": "e0c8d7e73a8d5285f421ab60915b8277a74e9adab12a3ac67f3cce8f6832950f"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "field_training_lead",
+      "version": 5,
+      "path": "bots/field_training_lead/v5.json",
+      "sha256": "7858e513ee007b10061e9646708ba42d98fb20cc58e1fb8080a00c0c51469406",
+      "files": {
+        "instructions.md": "93effec986f966a46f52b27053c8ee59f34bb251ebb96fecc2ac0da820947646",
+        "persona.md": "4443e7c30d932974597037eb34d118e76c41557b7eb054aba671f5c49c0d8775"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "incentives_recognition_lead",
+      "version": 5,
+      "path": "bots/incentives_recognition_lead/v5.json",
+      "sha256": "9aba1e5c2fca8af78db4bfd77d58f3181b05ce745e5f057d294eaa8df34ed54e",
+      "files": {
+        "instructions.md": "327494140e980af74ac8e5e655f118deafa60b9dc0845edc73eb49804db2de16",
+        "persona.md": "4642a2dc4de365179d30cce9694c8c53f64ffff1a64dc620ba7c9d22424501b5"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "loyalty_lead",
+      "version": 6,
+      "path": "bots/loyalty_lead/v6.json",
+      "sha256": "54339e3883f2e36c395969bcfcfa15d89685fab929c5a1d32a34f20301663622",
+      "files": {
+        "instructions.md": "393825281d655d6aa9594b274d53cc52138f96f9bb4f242b2dc3415bd8f83f67",
+        "persona.md": "88c697c880aefaf27adb1933d026dfa1c341490bacae2aa70a78b2c6ef3654b8"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 6,
+      "path": "bots/marketplace_lead/v6.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "be495d2732aa19fa557798fee07d783d58c799ad5a5a41bf174960004f6395ca",
+        "persona.md": "4131e86a00eebe439556366b88bfa829ce1eb45530e6ed9ed8c6368eeba8b255"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 7,
+      "path": "bots/product_lifecycle_lead/v7.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "c0957c50ac250f96bbb77d99e0c6cb3e3b0dcb4b33a2cf49fd8dd582ee378e43",
+        "persona.md": "73f94a4cc3c02bbda88fd22b9af807f9a1e880d1b0f0fa59a51e89f934b2b964"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "product_safety_lead",
+      "version": 5,
+      "path": "bots/product_safety_lead/v5.json",
+      "sha256": "b441f97236a50306fea1fa3fa67a397b8da17b5707a38a0c8e3ebddb42147fa3",
+      "files": {
+        "instructions.md": "0b6f2c666811ecaa917260def7f848cc76e626797ddd0dbb7df18a3b67f0ab8b",
+        "persona.md": "503f5a211586be5d0bf66c37345c0e4310b58db733752a219e80c9090a5ee1e2"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "recruiting_lead",
+      "version": 5,
+      "path": "bots/recruiting_lead/v5.json",
+      "sha256": "7c205eeda429f97fe5e7421de10e84cd752f7721f60730087f4a025b880cebaa",
+      "files": {
+        "instructions.md": "e82de855d5d20df8fe6b25c5b9b30316a21908d9b568599e4470f7a056ecbd6a",
+        "persona.md": "ca60cad86ee2182f50a8343d767d92283e9ba971e035228a415ff9153c711a1e"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "supply_chain_lead",
+      "version": 10,
+      "path": "bots/supply_chain_lead/v10.json",
+      "sha256": "bbe035e7fc20fceee41aaa2e59901cd72c0770af957414b3e97ed837c3c77557",
+      "files": {
+        "instructions.md": "36d90580bda9080ec7b316b88a6162ff697ee69c01d09d474d420efc58b33f48",
+        "persona.md": "bbf90ff1b4989aeb6ab5494cd2e5f06aa8c7d1ff5e58466d57d2b4e43a7dca74"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 6,
+      "path": "bots/customer_experience_lead/v6.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "91fb652e3363eb3a8aac70a921c7ae9ce6e396fae95171e943cc59ace8e0c846",
+        "persona.md": "6653cfaf8629fba678e2406477dfccc486bd34f9bdd4f1c011020bacd65ebf8c"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "social_selling_coach",
+      "version": 6,
+      "path": "bots/social_selling_coach/v6.json",
+      "sha256": "60ac571f5f43da3730eb1f7147a09d6f76e615d5cc23d164a89f5f1d51afa15e",
+      "files": {
+        "instructions.md": "2578c5ccb5adb986467e435068244530bdb714cdf45dedcc51569af9ff25e897",
+        "persona.md": "8257a0607807e9861ca0555a47ae604c0bf11e3e5a39d49d6ffcd618152c9b56"
+      },
+      "updated_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "key": "agentic_commerce_lead",
+      "version": 6,
+      "path": "bots/agentic_commerce_lead/v6.json",
+      "sha256": "752d2363a00b6f98ad2a6ea87d7c4a13b660872c34ebdcfe1095d8c251111e81",
+      "files": {
+        "instructions.md": "3d203c976927273a6932bfe2d31ee5a5d448a28d95443622423c9bd9cd4ca583",
+        "persona.md": "0c86b866b7ef35a64b771097b20542a2a3f8d94e49da853d522205bacf44305d"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "brand_creative_lead",
+      "version": 6,
+      "path": "bots/brand_creative_lead/v6.json",
+      "sha256": "a30f56a11b060900ebf672f533ef700465196c56b01d4025e8032c26dbc682d5",
+      "files": {
+        "instructions.md": "62e8ee9d0b9044a76ec0bfd76283774894fdd0432b200b93895ce051b9ed6fae",
+        "persona.md": "b0f3f6d4c4a488f946ce7ebdd396d5fd6d4cb20920996cf4511e3fb154f3ba86"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "comp_plan_strategist",
+      "version": 8,
+      "path": "bots/comp_plan_strategist/v8.json",
+      "sha256": "b1b3ecb978221320b6ce2cd528fad25718e96f007365fb4daeb8a0ff28466d51",
+      "files": {
+        "instructions.md": "16443edd2dc3b4a348db741326095cb0cfcfa5d366e3149e820932a6d54dfe27",
+        "persona.md": "d21ed2ca5aa662e2e906c58a7001b7c2a92ca9ea57cd7681bceae479dbc755ab"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 7,
+      "path": "bots/customer_experience_lead/v7.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "91fb652e3363eb3a8aac70a921c7ae9ce6e396fae95171e943cc59ace8e0c846",
+        "persona.md": "14f9bcac9cf3d63018eba35824c3c9dcd8aecd14da43f03c7a0580a93b4af851"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "field_communications_lead",
+      "version": 8,
+      "path": "bots/field_communications_lead/v8.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "18daf2dfcaed54b9b61a248cb272b5b2b54890cc1a0dfb779430f45d27b9936b",
+        "persona.md": "3b41a20420dc6d257fa7890e1e2a89414b41f3cc55ae779c885273b0f2ab78ce"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "field_compliance_officer",
+      "version": 5,
+      "path": "bots/field_compliance_officer/v5.json",
+      "sha256": "4724aa52acf8e2f548ae05815144a7c691e0f4ebccf54bdade4f6d2083a2403a",
+      "files": {
+        "instructions.md": "2a28a355a621acd0da1d9b09e00d475d01ac36d9593cd0371feae7efa132197e",
+        "persona.md": "13cb71ab941dde2a17b939788cf5f6de500b345e2b839dcadbda1d1c2ac9a9a5"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "field_success_lead",
+      "version": 10,
+      "path": "bots/field_success_lead/v10.json",
+      "sha256": "56b5b74f86dcd4490c84697a58a3cb23be99d582f3198eca4284a09dc810d24d",
+      "files": {
+        "instructions.md": "77c9505e1663533400d7e14a3978fbe436a6572e1861c8b92fd5df5b3e1c297f",
+        "persona.md": "2c3d3520aa1f24c2c7bba833c50e504f358961025f0236a7c888849f89738142"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "field_technology_lead",
+      "version": 7,
+      "path": "bots/field_technology_lead/v7.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "c84f0d470ef1675ff99eccb0bdc66a8fc24389fb639e865a11817e8b6da25eb2",
+        "persona.md": "be5126a819f4113a1b9579ae17c76aa7ab27dc2c64a17a2994824ba00c9c692a"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "field_training_lead",
+      "version": 6,
+      "path": "bots/field_training_lead/v6.json",
+      "sha256": "7858e513ee007b10061e9646708ba42d98fb20cc58e1fb8080a00c0c51469406",
+      "files": {
+        "instructions.md": "93effec986f966a46f52b27053c8ee59f34bb251ebb96fecc2ac0da820947646",
+        "persona.md": "a547ce6fbcb29bd6f469113683ad60e595768dc87c491e1ad9bb9f924b7a29be"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "incentives_recognition_lead",
+      "version": 6,
+      "path": "bots/incentives_recognition_lead/v6.json",
+      "sha256": "9aba1e5c2fca8af78db4bfd77d58f3181b05ce745e5f057d294eaa8df34ed54e",
+      "files": {
+        "instructions.md": "327494140e980af74ac8e5e655f118deafa60b9dc0845edc73eb49804db2de16",
+        "persona.md": "cbdd6954ff5f32f275a55eae20d54a4ddda23b8dc777a791735181eea1617305"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 9,
+      "path": "bots/international_expansion_lead/v9.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "2ac3d3b6c6f04088c627d886a822edf0de849b0e33cceee1b7c70cc5040f661f",
+        "persona.md": "84164475b264770232cd8a1a3cbc9a52466bc231f47179479c8a34be0f6f1bd1"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "loyalty_lead",
+      "version": 7,
+      "path": "bots/loyalty_lead/v7.json",
+      "sha256": "54339e3883f2e36c395969bcfcfa15d89685fab929c5a1d32a34f20301663622",
+      "files": {
+        "instructions.md": "393825281d655d6aa9594b274d53cc52138f96f9bb4f242b2dc3415bd8f83f67",
+        "persona.md": "2ca6d4274dc01524605ecbd939bc91315b37a7440e6258396af8c35ccdc03d3b"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "marketplace_lead",
+      "version": 7,
+      "path": "bots/marketplace_lead/v7.json",
+      "sha256": "458f6e83237f602b3645a651a9c17917a459c149e323ab2e7a7b41f0c1f68fa4",
+      "files": {
+        "instructions.md": "be495d2732aa19fa557798fee07d783d58c799ad5a5a41bf174960004f6395ca",
+        "persona.md": "484d69e0d65c6518b89fc1c18f90b3002605c39199e6a4afa5126b7258591e69"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "pricing_lead",
+      "version": 6,
+      "path": "bots/pricing_lead/v6.json",
+      "sha256": "522c7755a293801d825bf3b6fbe74b217c19cd929969124ed77efde313f71550",
+      "files": {
+        "instructions.md": "936c0232191161a749f5df7dca0a289a50ab92eab6304460d9f7e0f9d6d7cd1c",
+        "persona.md": "c289a33537ff848c3df6918a897753fcb3ba4d22ec2758a08f26e3f9dddc4c0e"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "privacy_officer",
+      "version": 6,
+      "path": "bots/privacy_officer/v6.json",
+      "sha256": "8370ca6e36f47b3715f2fced11c8f72ae41bfefab92c134ba68e19811c4f9673",
+      "files": {
+        "instructions.md": "ffaa3fcbd07f7cfa3ef2733809c082d8a15c11de9788a75acf6ef5ec41aabd6c",
+        "persona.md": "b3cba0d386d7f6b9fcf2c11777b137583d1b7ccaf1a38c15199099bbd6aa6c1b"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 8,
+      "path": "bots/product_lifecycle_lead/v8.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "c0957c50ac250f96bbb77d99e0c6cb3e3b0dcb4b33a2cf49fd8dd582ee378e43",
+        "persona.md": "f6953b93af418d2b5aeca92cf7bcbe124ba901cfa44c2377de577ffbb4596fe1"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "product_safety_lead",
+      "version": 6,
+      "path": "bots/product_safety_lead/v6.json",
+      "sha256": "b441f97236a50306fea1fa3fa67a397b8da17b5707a38a0c8e3ebddb42147fa3",
+      "files": {
+        "instructions.md": "0b6f2c666811ecaa917260def7f848cc76e626797ddd0dbb7df18a3b67f0ab8b",
+        "persona.md": "b8c6c5f238899021dd75eac3aa841f7fcc9c98c50c35ebf980afce48fa1f205f"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "recruiting_lead",
+      "version": 6,
+      "path": "bots/recruiting_lead/v6.json",
+      "sha256": "7c205eeda429f97fe5e7421de10e84cd752f7721f60730087f4a025b880cebaa",
+      "files": {
+        "instructions.md": "e82de855d5d20df8fe6b25c5b9b30316a21908d9b568599e4470f7a056ecbd6a",
+        "persona.md": "622d68a64edcbc6a50011eae94a297b491a538247d9a8dc07f8260967d8f9238"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "social_selling_coach",
+      "version": 7,
+      "path": "bots/social_selling_coach/v7.json",
+      "sha256": "60ac571f5f43da3730eb1f7147a09d6f76e615d5cc23d164a89f5f1d51afa15e",
+      "files": {
+        "instructions.md": "2578c5ccb5adb986467e435068244530bdb714cdf45dedcc51569af9ff25e897",
+        "persona.md": "71caca8e5e522d2f228dd9d6dc89770598b4657df6e2293a3e23dce20a7ba1d4"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "financial_planning_lead",
+      "version": 5,
+      "path": "bots/financial_planning_lead/v5.json",
+      "sha256": "5e947a83fd515b389777aadd5d92ad5e81cac6da4b16881b4ecc6a0b64a31ae1",
+      "files": {
+        "instructions.md": "a16bb70fcb11d93514c989a1fed19b59ca445c782f8b7c1ddb61428136fc7ce1",
+        "persona.md": "82fbbba2ce9964bf8628112302aefa65d4bf81b33b2cc8ad1673f812671ebeed"
+      },
+      "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 10,
+      "path": "bots/international_expansion_lead/v10.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "5c821070c8c2d98535b0e783ee932aac9be30113e6bfb82adcb0b0f858509e21",
+        "persona.md": "84164475b264770232cd8a1a3cbc9a52466bc231f47179479c8a34be0f6f1bd1"
+      },
+      "updated_at": "2026-12-26T10:30:00Z"
     }
   ]
 }
