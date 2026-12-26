@@ -906,6 +906,15 @@
       "updated_at": "2026-11-28T12:00:00Z"
     },
     {
+      "slug": "marketing/translate-what-sells",
+      "name": "Translate what sells",
+      "description": "Find the products, kits, pages and menus still showing in the default language to shoppers who chose another one, rank them by the sales they carry in the countries that read that language, and translate the top ones with a glossary you approve.",
+      "category": "marketing",
+      "icon": "languages",
+      "path": "marketing/translate-what-sells.md",
+      "updated_at": "2026-12-26T12:00:00Z"
+    },
+    {
       "slug": "operations/autoship-billing-days",
       "name": "Autoship billing days",
       "description": "Map which days of the month autoship renewals bill on, find the days that hurt (month-end dates that slip past the commission close, overloaded peaks, days that decline more), then design, preview and save blackout rules that move them, with your approval.",
