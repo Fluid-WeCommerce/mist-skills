@@ -3469,6 +3469,17 @@
         "persona.md": "82fbbba2ce9964bf8628112302aefa65d4bf81b33b2cc8ad1673f812671ebeed"
       },
       "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "international_expansion_lead",
+      "version": 10,
+      "path": "bots/international_expansion_lead/v10.json",
+      "sha256": "4593a592c2242e64e09dda0fbd25d7da3303733c0bd029aaa075472fd1893275",
+      "files": {
+        "instructions.md": "5c821070c8c2d98535b0e783ee932aac9be30113e6bfb82adcb0b0f858509e21",
+        "persona.md": "84164475b264770232cd8a1a3cbc9a52466bc231f47179479c8a34be0f6f1bd1"
+      },
+      "updated_at": "2026-12-26T10:30:00Z"
     }
   ]
 }
