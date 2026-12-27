@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "compliance/rep-site-claims-sweep",
+      "name": "Rep site claims sweep",
+      "description": "Read every published rep site for income claims, health and disease claims, and other promises your policies forbid, grade each finding with the exact words quoted, ask the rep to fix it, and lock or take down a site only with your approval.",
+      "category": "compliance",
+      "icon": "shield-alert",
+      "path": "compliance/rep-site-claims-sweep.md",
+      "updated_at": "2026-12-27T12:30:00Z"
     }
   ],
   "workflows": [
