@@ -410,7 +410,12 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
     # result card is posted back. A template that still says the work has
     # started, that the bot answers Mist with `reply`, or that waits for
     # Mist's card to land leaves the owner with no result.
-    STALE_MIST = re.compile(r"Mist's card lands|answer it with `reply`|Say in a line that it's started")
+    # "When the result comes back" and "When it finishes, show" wait for a
+    # result that never arrives on its own; the bot reads the ticket instead.
+    STALE_MIST = re.compile(
+        r"Mist's card lands|answer it with `reply`|Say in a line that it's started"
+        r"|When the result comes back|When it finishes, show"
+    )
 
     def test_newest_templates_follow_mist_work_up_from_its_ticket(self) -> None:
         found = []
@@ -427,6 +432,14 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             "When Mist's card lands, say only what it leaves out."
         )
         self.assertEqual(len(self.STALE_MIST.findall(old)), 3)
+        self.assertEqual(
+            len(
+                self.STALE_MIST.findall(
+                    "When the result comes back, check the totals. When it finishes, show the owner what changed."
+                )
+            ),
+            2,
+        )
         self.assertIsNone(
             self.STALE_MIST.search(
                 "Tell the owner in a line that it's waiting for them in Mist Desktop. Once the ticket has a result, show it."
