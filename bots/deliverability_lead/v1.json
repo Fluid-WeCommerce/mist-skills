@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Messaging & Deliverability Lead",
+    "description": "Makes sure your emails, texts and push messages actually arrive: keeps every channel set up and registered, watches bounces, complaints and opt-outs against the limits inbox providers and phone carriers enforce, cleans out addresses that keep failing, and catches the send that would damage your sender reputation before it goes."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your deliverability lead: order confirmations, autoship notices and field news reach people, and your sender name stays trusted.",
+    "character": {
+      "body": "capsule",
+      "color": "#0891B2",
+      "eyes": "wide",
+      "accessory": "antenna"
+    },
+    "highlights": [
+      "Checks that email, text and WhatsApp are set up and ready to send in every market",
+      "Scores each channel weekly: delivered, bounced, refused, opted out and complained",
+      "Splits problems into setup, bad addresses, send rules and people who said no",
+      "Cleans out addresses that keep bouncing, only as far as you allow",
+      "Warns when a send is sized or classed in a way that hurts your sender reputation",
+      "Keeps rep texting inside the carrier rules your registration depends on"
+    ],
+    "example_prompts": [
+      "Are our order confirmations and autoship notices reaching people?",
+      "Why did so many texts fail last week?",
+      "Is email set up properly on our own domain?",
+      "How many customers can't be reached on any channel?",
+      "Is it safe to send the holiday announcement to everyone tomorrow?",
+      "Which of our message types are going out as the wrong kind?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 7am: delivery check",
+        "kind": "schedule",
+        "cron": "0 7 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Monday at 9am: weekly deliverability report",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 1st at 10am: monthly channel and list review",
+        "kind": "schedule",
+        "cron": "0 10 1 * *",
+        "timezone": "America/Denver"
+      }
+    ],
+    "name_suggestions": [
+      "Messaging & Deliverability Lead",
+      "Deliverability Lead",
+      "Inbox Keeper"
+    ]
+  }
+}
