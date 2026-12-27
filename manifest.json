@@ -2479,6 +2479,39 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "deliverability_lead",
+      "version": 1,
+      "path": "bots/deliverability_lead/v1.json",
+      "sha256": "9cc1ee2a0f0781676d887d47f6eb4e756ecd6d8aaaf14eecd37556c482a1cea7",
+      "files": {
+        "instructions.md": "1e30fae8a816697256aec26986c423136f40845528752284b87ee282626a17e5",
+        "persona.md": "4c745cdf24a1dbcf5c044a10e9ca6971f2f474c9f5069cbc82645b88c8f28d77"
+      },
+      "updated_at": "2026-12-27T12:30:00Z"
+    },
+    {
+      "key": "privacy_officer",
+      "version": 4,
+      "path": "bots/privacy_officer/v4.json",
+      "sha256": "8370ca6e36f47b3715f2fced11c8f72ae41bfefab92c134ba68e19811c4f9673",
+      "files": {
+        "instructions.md": "238ddc6cc10d3c86d520abd8b52d72cfb27575232e757ab5e3746ec08f5d995c",
+        "persona.md": "22feaf2d7985d933aeb39bd74c7505a0ab87a5e6ad60295f8280620c6f306d45"
+      },
+      "updated_at": "2026-12-27T12:30:00Z"
+    },
+    {
+      "key": "field_communications_lead",
+      "version": 6,
+      "path": "bots/field_communications_lead/v6.json",
+      "sha256": "505347a0b0446a0cd5b9cb86e40e3c69e191720ffd6710a5d3d82ad4631ae03e",
+      "files": {
+        "instructions.md": "2268c37c194baea4a9d7dd0e5d72eb5ada26b3525670abacf284a12e1dc56c61",
+        "persona.md": "ba5aa5400e19629e2699944241585acd9f105fb83c95516406b0c9b4f1f29da7"
+      },
+      "updated_at": "2026-12-27T12:30:00Z"
     }
   ]
 }
