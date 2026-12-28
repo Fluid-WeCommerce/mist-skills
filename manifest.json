@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "onboarding/migration-count-check",
+      "name": "Migration count check",
+      "description": "After reps, customers and autoships are moved onto Fluid from another platform, compare them with the old system's export, list who is missing, doubled, without a sponsor or without a rep, find autoships that will decline on their first renewal because no card came over, and hand over a fix list.",
+      "category": "onboarding",
+      "icon": "list-checks",
+      "path": "onboarding/migration-count-check.md",
+      "updated_at": "2026-12-28T12:45:00Z"
     }
   ],
   "workflows": [
