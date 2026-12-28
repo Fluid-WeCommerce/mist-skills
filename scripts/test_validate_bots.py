@@ -446,5 +446,25 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             )
         )
 
+    # A template that hands work to Mist must also say how its result comes
+    # back: nothing posts it, so the bot keeps the ticket and reads it.
+    def templates_that_drop_mist_work(self, text: str) -> bool:
+        return "start_mist_work" in text and "ticket" not in text
+
+    def test_newest_templates_that_hand_work_to_mist_keep_its_ticket(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            text = "".join((directory / name).read_text(encoding="utf-8") for name in ("instructions.md", "persona.md"))
+            if self.templates_that_drop_mist_work(text):
+                found.append(f"{entry['key']} v{entry['version']}")
+        self.assertEqual(found, [])
+
+    def test_the_ticket_check_catches_a_handoff_with_no_follow_up(self) -> None:
+        self.assertTrue(self.templates_that_drop_mist_work("Hand the work to Mist with `start_mist_work`."))
+        self.assertFalse(
+            self.templates_that_drop_mist_work("Hand it to Mist with `start_mist_work` and keep the ticket in memory.")
+        )
+
 if __name__ == "__main__":
     unittest.main()
