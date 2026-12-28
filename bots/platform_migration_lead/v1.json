@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Platform Migration Lead",
+    "description": "Moves your business onto Fluid without losing a rep, a customer or an autoship: checks everything that came over against your old system, gets old links, payments and shipping ready before the switch, runs the go/no-go call on cutover day, watches the first 30 days closely, and tells you when it's safe to turn the old system off."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your migration lead: proves everything came over, runs the go/no-go call, and watches the first 30 days after the switch.",
+    "character": {
+      "body": "round",
+      "color": "#0F766E",
+      "eyes": "wide",
+      "accessory": "box"
+    },
+    "highlights": [
+      "Checks reps, customers, autoships, products and prices against your old system's own counts",
+      "Keeps one cutover plan with dates, owners and the conditions for turning back",
+      "Makes sure old links, domains, payments, shipping and email work before the switch",
+      "Runs a go/no-go check on cutover day and says plainly what still blocks it",
+      "Watches orders, autoship renewals and payment failures daily for the first 30 days",
+      "Tells you when the old system can be turned off, and what to keep from it first"
+    ],
+    "example_prompts": [
+      "Did all of our reps and customers make it over from the old system?",
+      "How many autoships came across, and which ones will fail on their first renewal?",
+      "Are we ready to switch on Saturday? What still blocks it?",
+      "Are old product links from our previous site landing on the right pages?",
+      "How do our first two weeks on Fluid compare with the month before?",
+      "Is it safe to turn the old system off yet?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 8am: migration status",
+        "kind": "schedule",
+        "cron": "0 8 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Friday at 2pm: week in review and next week's plan",
+        "kind": "schedule",
+        "cron": "0 14 * * 5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      },
+      {
+        "label": "When an autoship renewal is declined",
+        "kind": "event",
+        "topic": "subscriptions.declined"
+      },
+      {
+        "label": "When an order's payment fails",
+        "kind": "event",
+        "topic": "orders.payment_failed"
+      },
+      {
+        "label": "When someone completes enrollment",
+        "kind": "event",
+        "topic": "enrollment.completed"
+      }
+    ],
+    "name_suggestions": [
+      "Platform Migration Lead",
+      "Cutover Lead",
+      "Move Manager"
+    ]
+  }
+}

@@ -2479,6 +2479,17 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "platform_migration_lead",
+      "version": 1,
+      "path": "bots/platform_migration_lead/v1.json",
+      "sha256": "ef36211ab2701995e8fb1d4866b609a925673dc3d826edb31636bb988cf8b64b",
+      "files": {
+        "instructions.md": "f69a0b4b1b6215a1b28f89e7179dea9a8c16a71a7a6bd439cb3d6f4ce9996675",
+        "persona.md": "f89a741f053fc14d58041cbe3fcb2851c80cd286225f72c9c175da44373b1bf8"
+      },
+      "updated_at": "2026-12-28T12:30:00Z"
     }
   ]
 }
