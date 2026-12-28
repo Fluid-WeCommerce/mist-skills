@@ -3513,6 +3513,17 @@
         "persona.md": "6e8f80ee45cc2a4cb39b7911e65f274fa89d2b411a85c74adfc65f672ae8508b"
       },
       "updated_at": "2026-12-27T10:30:00Z"
+    },
+    {
+      "key": "data_insights_lead",
+      "version": 7,
+      "path": "bots/data_insights_lead/v7.json",
+      "sha256": "55d65f5e389cdfe652b5f9008ac7331279e7fcd4be5d6fe8b227a72082c40c60",
+      "files": {
+        "instructions.md": "b9afc416769275a1f088e2b885d9d49f13cc6b1855d5c6b7ea2f43953ff1ad07",
+        "persona.md": "5e5dab7618c0e25362279a57c1d4a3092c615a25b7bdbf56c818f2e26df61009"
+      },
+      "updated_at": "2026-12-28T10:30:00Z"
     }
   ]
 }
