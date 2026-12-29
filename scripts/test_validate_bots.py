@@ -466,5 +466,32 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             self.templates_that_drop_mist_work("Hand it to Mist with `start_mist_work` and keep the ticket in memory.")
         )
 
+    # The owner reads a bot's brief to Mist word for word on the approval card
+    # and the ticket. A template that has the bot spell out query rules, table
+    # search or "the queries it used" puts database jargon in front of them;
+    # Mist finds the data itself and only ever reads it.
+    MIST_BRIEF_JARGON = re.compile(r"schema search|every query must be read-only|with the queries it used")
+
+    def test_newest_templates_brief_mist_in_words_the_owner_can_read(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            for name in ("instructions.md", "persona.md"):
+                for match in self.MIST_BRIEF_JARGON.finditer((directory / name).read_text(encoding="utf-8")):
+                    found.append(f"{entry['key']} v{entry['version']} {name}: {match.group(0)!r}")
+        self.assertEqual(found, [])
+
+    def test_the_brief_check_catches_the_old_lines(self) -> None:
+        old = (
+            "that every query must be read-only, that Mist should find tables with its schema search first, "
+            "and to return monthly totals in a table with the queries it used."
+        )
+        self.assertEqual(len(self.MIST_BRIEF_JARGON.findall(old)), 3)
+        self.assertIsNone(
+            self.MIST_BRIEF_JARGON.search(
+                "Write it as you'd brief a colleague: the question, the months, and the Fluid figures it should match."
+            )
+        )
+
 if __name__ == "__main__":
     unittest.main()
