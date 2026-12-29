@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "eCommerce & Merchandising Lead",
+    "description": "Runs your online shelf: puts the products that sell, earn and are in stock at the top of every category and collection, finds product pages that get looked at but not bought and fixes what's missing, shows how well the pages your reps link to turn visits into orders, places products people buy together side by side, keeps a merchandising calendar for launches and seasons, and measures every change before and after."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "sales",
+    "pitch": "Your head of eCommerce: the right products first on every shelf, product pages that sell, and proof each change worked.",
+    "character": {
+      "body": "round",
+      "color": "#0E7490",
+      "eyes": "happy",
+      "accessory": "box"
+    },
+    "highlights": [
+      "Ranks every category and collection on what sells, earns and is in stock",
+      "Finds product pages that get visits but few orders, and says what to fix first",
+      "Shows how the pages your reps link to turn visits into orders",
+      "Keeps sold-out products out of the best spots until they're back",
+      "Places products people buy together side by side for bigger baskets",
+      "Measures every change against the weeks before and undoes what didn't help"
+    ],
+    "example_prompts": [
+      "Which products should lead our Skin Care category?",
+      "Which product pages get the most visits but the fewest orders?",
+      "How well do the pages reps share turn visits into orders?",
+      "What do customers usually buy together, and are those products next to each other?",
+      "What should the store lead with next month?",
+      "Did last week's category changes work?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: weekly store review",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly merchandising review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When stock changes",
+        "kind": "event",
+        "topic": "inventory.adjusted"
+      }
+    ],
+    "name_suggestions": [
+      "eCommerce & Merchandising Lead",
+      "Head of eCommerce",
+      "Store Merchandiser"
+    ]
+  }
+}
