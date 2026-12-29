@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "sales/shelf-order-refresh",
+      "name": "Shelf order refresh",
+      "description": "Re-rank the products in your busiest categories and collections by what sells, earns and is in stock, apply the new order after approval, and check two weeks later whether it helped.",
+      "category": "sales",
+      "icon": "arrow-down-wide-narrow",
+      "path": "sales/shelf-order-refresh.md",
+      "updated_at": "2026-12-29T12:45:00Z"
     }
   ],
   "workflows": [
