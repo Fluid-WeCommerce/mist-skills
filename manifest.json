@@ -2479,6 +2479,28 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "ecommerce_merchandising_lead",
+      "version": 1,
+      "path": "bots/ecommerce_merchandising_lead/v1.json",
+      "sha256": "f662b77a06f6c49a77958858cb40ce47cf4b4409ce4c08df10ba9c5d8075091e",
+      "files": {
+        "instructions.md": "683d42060b2060f3e68f08c6f92df7d047546bb61b459f5392dd08be8f66ee24",
+        "persona.md": "e7e0c808b7c951b99fbc8511118ea0d9c9342112ce425361d419671a51369efd"
+      },
+      "updated_at": "2026-12-29T12:30:00Z"
+    },
+    {
+      "key": "product_lifecycle_lead",
+      "version": 5,
+      "path": "bots/product_lifecycle_lead/v5.json",
+      "sha256": "4d4c5d47f3bc952cd838d247f523d6e6126cfdacb8b5b22fa69b2ba2bc3196ef",
+      "files": {
+        "instructions.md": "124e11e3ff50a470e34f83d5ce301e64a82944a91aa0567f893d7c88de7744e0",
+        "persona.md": "f041028942d71d1286fb789564f336ff491c98c541caeab598925e90d4deaeba"
+      },
+      "updated_at": "2026-12-29T12:30:00Z"
     }
   ]
 }
