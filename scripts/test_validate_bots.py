@@ -493,5 +493,32 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             )
         )
 
+    # A MySite theme a member site backs has no Liquid: its files are read,
+    # saved and published through the member-site themes API. A template that
+    # changes themes through the Liquid template routes and doesn't know that
+    # sends its bot into a refused edit on those themes.
+    @staticmethod
+    def edits_themes_without_member_site_themes(text: str) -> bool:
+        return "theme template update" in text and "member-site-themes" not in text
+
+    def test_newest_templates_that_edit_themes_know_member_site_themes(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            if self.edits_themes_without_member_site_themes((directory / "instructions.md").read_text(encoding="utf-8")):
+                found.append(f"{entry['key']} v{entry['version']}")
+        self.assertEqual(found, [])
+
+    def test_the_theme_check_catches_a_liquid_only_template(self) -> None:
+        self.assertTrue(
+            self.edits_themes_without_member_site_themes("Template edits go through the theme template update routes.")
+        )
+        self.assertFalse(
+            self.edits_themes_without_member_site_themes(
+                "Template edits go through the theme template update routes. "
+                "`GET /api/company/v2026-10/member-site-themes/{theme_id}` answers when a member site backs it."
+            )
+        )
+
 if __name__ == "__main__":
     unittest.main()
