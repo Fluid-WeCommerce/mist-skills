@@ -2479,6 +2479,39 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "research_lead",
+      "version": 1,
+      "path": "bots/research_lead/v1.json",
+      "sha256": "8368a47355fb61ea91cdbfebdb0f38bd057e46612b38baa837e184c2c7ed32f7",
+      "files": {
+        "instructions.md": "2858375da87aba743a8aba80ae01bcbbf2a13220208ef7ff1d859d71d4f1c46f",
+        "persona.md": "9fcd1686d043a3bd5d57e00dc7c5670f8cd49710dbea5b2c25e583d43360f602"
+      },
+      "updated_at": "2026-12-30T12:00:00Z"
+    },
+    {
+      "key": "customer_experience_lead",
+      "version": 4,
+      "path": "bots/customer_experience_lead/v4.json",
+      "sha256": "889e434f65013b66d7da030dafdfe41ec8553fd4cc6c1015b140140ca9d77862",
+      "files": {
+        "instructions.md": "5cd09219c7c77dde0bd7d904015b2ae38c9f7a0d9447211716c92dc63bc4a5ac",
+        "persona.md": "63edb28e813aa73c3da6eda4ac7240e03c0a35673d709df0ffab7c75426d13a0"
+      },
+      "updated_at": "2026-12-30T12:00:00Z"
+    },
+    {
+      "key": "leader_relations_lead",
+      "version": 3,
+      "path": "bots/leader_relations_lead/v3.json",
+      "sha256": "5e1cd5e0fd68c0e5461f3b5ec60a6c2042717cfcff3a2fc14acb0028f06e5d7a",
+      "files": {
+        "instructions.md": "357ee651f386e9896c30a76f0cb16f800b4cd4aa90d9deb2d79d8a04c90fcdce",
+        "persona.md": "1c5baca453b4c904ffc43a3a6229180032aaf268c71837833e69ec62ba557211"
+      },
+      "updated_at": "2026-12-30T12:00:00Z"
     }
   ]
 }
