@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "marketing/form-answer-themes",
+      "name": "Form answer themes",
+      "description": "Read every answer to one of the company's forms or surveys over a window, group the free-text answers into ranked themes with counts and anonymous quotes, chart the choice questions, flag answers that report harm or a privacy request, and hand back a one-page readout with who should act on each theme.",
+      "category": "marketing",
+      "icon": "message-square-quote",
+      "path": "marketing/form-answer-themes.md",
+      "updated_at": "2026-12-30T12:00:00Z"
     }
   ],
   "workflows": [
