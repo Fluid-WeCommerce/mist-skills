@@ -3339,6 +3339,17 @@
       "updated_at": "2026-12-25T10:30:00Z"
     },
     {
+      "key": "field_technology_lead",
+      "version": 8,
+      "path": "bots/field_technology_lead/v8.json",
+      "sha256": "4c1b938b03a7048664e37b262c8300a5adf60f7372d91af620deeae1190828e4",
+      "files": {
+        "instructions.md": "7e3a9a0c6be8f0afe9a28a0c03cb82ae7b38ad352cf180547ec5faa5b13f2b17",
+        "persona.md": "be5126a819f4113a1b9579ae17c76aa7ab27dc2c64a17a2994824ba00c9c692a"
+      },
+      "updated_at": "2026-12-30T10:30:00Z"
+    },
+    {
       "key": "field_training_lead",
       "version": 6,
       "path": "bots/field_training_lead/v6.json",
@@ -3513,6 +3524,17 @@
         "persona.md": "6e8f80ee45cc2a4cb39b7911e65f274fa89d2b411a85c74adfc65f672ae8508b"
       },
       "updated_at": "2026-12-27T10:30:00Z"
+    },
+    {
+      "key": "developer",
+      "version": 10,
+      "path": "bots/developer/v10.json",
+      "sha256": "356b552e1c1d07612518c0db3f22495cff47c075bdc3f835114c3e528c3ef1d6",
+      "files": {
+        "instructions.md": "940cca12a43e90e4eb6f170a572a8f9782842319de1047bbc923f6c3f2d88269",
+        "persona.md": "6e8f80ee45cc2a4cb39b7911e65f274fa89d2b411a85c74adfc65f672ae8508b"
+      },
+      "updated_at": "2026-12-30T10:30:00Z"
     },
     {
       "key": "data_insights_lead",
