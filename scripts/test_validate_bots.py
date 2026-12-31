@@ -520,5 +520,33 @@ class LatestBotTemplateWordsTest(unittest.TestCase):
             )
         )
 
+    # A store can be hidden from search engines as a whole (the live theme's
+    # switch, or a company setting). Every page then says noindex and the
+    # sitemap and llms.txt list no pages. A template that checks SEO or the
+    # agent files and doesn't know that reports each emptied file as its own
+    # breakage, or misses the biggest SEO finding there is.
+    @staticmethod
+    def checks_search_without_hidden_store(text: str) -> bool:
+        checks_search = "/robots.txt" in text or "SEO" in text
+        return checks_search and "block_seo_indexing" not in text
+
+    def test_newest_templates_that_check_search_know_a_hidden_store(self) -> None:
+        found = []
+        for entry in self.latest_versions():
+            directory = (ROOT / entry["path"]).with_suffix("")
+            if self.checks_search_without_hidden_store((directory / "instructions.md").read_text(encoding="utf-8")):
+                found.append(f"{entry['key']} v{entry['version']}")
+        self.assertEqual(found, [])
+
+    def test_the_search_check_catches_a_template_that_misses_a_hidden_store(self) -> None:
+        self.assertTrue(self.checks_search_without_hidden_store("Fetch `/llms.txt` and `/robots.txt` on each domain."))
+        self.assertTrue(self.checks_search_without_hidden_store("Use `research_web` for SEO and page speed."))
+        self.assertFalse(
+            self.checks_search_without_hidden_store(
+                "Use `research_web` for SEO. `block_seo_indexing` in `GET /api/v202604/themes/active` says the store is hidden."
+            )
+        )
+        self.assertFalse(self.checks_search_without_hidden_store("Read the week's orders."))
+
 if __name__ == "__main__":
     unittest.main()
