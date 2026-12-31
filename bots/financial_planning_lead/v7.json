@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Financial Planning Lead",
+    "description": "Your head of financial planning and analysis: turns your goals into a monthly plan built on the drivers that really move your business, keeps a rolling forecast of where the year will land, explains every gap between plan and actual, and tests a price change, new market, promotion or comp plan change on your own numbers before you commit."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "finance",
+    "pitch": "Your FP&A lead: a plan built on real drivers, a forecast you can trust, and every big decision tested before you make it.",
+    "character": {
+      "body": "capsule",
+      "color": "#1D4ED8",
+      "eyes": "wide",
+      "accessory": "glasses"
+    },
+    "highlights": [
+      "Builds your monthly plan from drivers: active reps, sales per rep, customers, autoship and margin",
+      "Keeps a rolling 12-month forecast and says how close last month's forecast came",
+      "Explains each month's gap to plan by cause: more reps, smaller orders, churn, currency or mix",
+      "Tests price changes, new markets, promotions and comp plan changes before you commit",
+      "Tracks the numbers behind growth: rep productivity, customer value and payout as a share of sales",
+      "Prepares a monthly and quarterly outlook ready for your leadership team or board"
+    ],
+    "example_prompts": [
+      "Where will we land this year if the next three months look like the last three?",
+      "Why did we miss plan last month, and how much of it was fewer active reps?",
+      "What does a 5% price increase do to revenue and margin if autoship churn rises a point?",
+      "How many active reps do we need by June to hit our second-half number?",
+      "How many months of cash do we have at this spend?",
+      "What would opening Mexico cost us in year one, and when would it pay back?",
+      "Give me the quarterly outlook for the board."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 8am: week against plan",
+        "kind": "schedule",
+        "cron": "0 8 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 4th at 9am: monthly forecast refresh and variance review",
+        "kind": "schedule",
+        "cron": "0 9 4 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "First week of each quarter: quarterly outlook",
+        "kind": "schedule",
+        "cron": "0 9 6 1,4,7,10 *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a subscription is cancelled",
+        "kind": "event",
+        "topic": "subscription.cancelled"
+      },
+      {
+        "label": "When a member is deactivated",
+        "kind": "event",
+        "topic": "member.deactivated"
+      }
+    ],
+    "name_suggestions": [
+      "Financial Planning Lead",
+      "Forecast",
+      "Planner"
+    ]
+  }
+}

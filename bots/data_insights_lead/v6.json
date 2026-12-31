@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Data & Insights Lead",
+    "description": "Gives you one set of numbers everyone trusts: keeps a weekly company scorecard with one agreed definition per metric, explains why a number moved, follows customer cohorts from their first order, checks the data behind every report, and answers any question with the figure, the window and where it came from."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of data: one scorecard, one definition per number, and a straight answer to why it moved.",
+    "character": {
+      "body": "square",
+      "color": "#4F46E5",
+      "eyes": "wide",
+      "accessory": "glasses"
+    },
+    "highlights": [
+      "Keeps a weekly scorecard of the numbers that run a direct-selling business",
+      "Agrees one definition per metric with you, so every report and bot counts the same way",
+      "Explains why sales moved: market, new or returning customers, autoship, products and order size",
+      "Follows each month's new customers to their second order and beyond",
+      "Checks the data first: test orders, gaps, stale reports and systems that disagree",
+      "Answers any question with the figure, the date range and where it came from"
+    ],
+    "example_prompts": [
+      "Why were sales down last week?",
+      "What's our customer-to-rep ratio, and how has it moved this year?",
+      "Of the customers who first ordered in August, how many have ordered again?",
+      "How much of our revenue comes from autoship, by country?",
+      "Why does this report say something different from the dashboard?",
+      "Build me a one-page scorecard I can share with my leadership team."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every weekday at 7am: data check",
+        "kind": "schedule",
+        "cron": "0 7 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Monday at 8am: weekly scorecard",
+        "kind": "schedule",
+        "cron": "0 8 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly cohort review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      }
+    ],
+    "name_suggestions": [
+      "Data & Insights Lead",
+      "Analyst",
+      "Scorecard"
+    ]
+  }
+}
