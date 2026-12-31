@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "compliance/linked-accounts-check",
+      "name": "Linked accounts check",
+      "description": "Find recent enrollments that share a card, phone, email or address with other accounts on the same team, group them into possible matches with the kits, volume and sponsor behind each, and hand a dated, read-only review to whoever decides.",
+      "category": "compliance",
+      "icon": "users-round",
+      "path": "compliance/linked-accounts-check.md",
+      "updated_at": "2026-12-31T12:00:00Z"
     }
   ],
   "workflows": [
