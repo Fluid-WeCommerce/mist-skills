@@ -834,6 +834,15 @@
       "updated_at": "2026-11-17T12:00:00Z"
     },
     {
+      "slug": "marketing/grok-bot-store-setup",
+      "name": "Grok Bot Store Setup",
+      "description": "Get a store ready for Grok Bot's merchant program, by checking each domain lets signed bot traffic in, preparing the catalog for the merchant portal, and listing the steps only the merchant can take.",
+      "category": "marketing",
+      "icon": "bot",
+      "path": "marketing/grok-bot-store-setup.md",
+      "updated_at": "2026-12-31T22:00:00Z"
+    },
+    {
       "slug": "marketing/ai-assistant-traffic",
       "name": "AI assistant traffic",
       "description": "Show how many visitors ChatGPT, Perplexity, Claude, Gemini, Copilot and other AI assistants sent to the store, whether they bought, how they compare with Google and every other source, and which AI hosts the report cannot see.",
