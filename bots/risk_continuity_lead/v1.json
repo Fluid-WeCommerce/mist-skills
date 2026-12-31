@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Risk & Continuity Lead",
+    "description": "Keeps one bad day from becoming a bad year: keeps a short, scored list of what could hurt your business most, watches how much rests on a few leaders, products, countries, payment providers and warehouses, checks that every backup you count on is really there, and runs a calm, step-by-step response when something breaks."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of risk: knows what you depend on most, checks every backup is real, and leads the response when something breaks.",
+    "character": {
+      "body": "capsule",
+      "color": "#334155",
+      "eyes": "dots",
+      "accessory": "antenna"
+    },
+    "highlights": [
+      "Keeps a short risk list, each risk scored, owned and tied to a number it watches",
+      "Shows how much of your sales rests on your top leaders, products and countries",
+      "Checks each country can still take payment, ship and email if one provider fails",
+      "Warns early when a top leader's team or a key product starts to slip",
+      "Runs a step-by-step response when something breaks, then a short review after",
+      "Runs a quarterly what-if drill so the team knows the plan before it needs it"
+    ],
+    "example_prompts": [
+      "What are the five things most likely to hurt us this quarter?",
+      "How much of our sales depends on our top three leaders' teams?",
+      "If our card provider went down tonight, which countries could still take payment?",
+      "Which products would stop us shipping kits if they ran out?",
+      "Our main warehouse is closed for two days. What do we do first?",
+      "Run a what-if: our biggest leader leaves next month."
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Monday at 9am: weekly risk check",
+        "kind": "schedule",
+        "cron": "0 9 * * 1",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 3rd at 9am: monthly risk review",
+        "kind": "schedule",
+        "cron": "0 9 3 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "First day of each quarter at 10am: what-if drill",
+        "kind": "schedule",
+        "cron": "0 10 1 1,4,7,10 *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When company health changes",
+        "kind": "event",
+        "topic": "company_health.changed"
+      },
+      {
+        "label": "When a member is deactivated",
+        "kind": "event",
+        "topic": "member.deactivated"
+      },
+      {
+        "label": "When a sponsor is reassigned",
+        "kind": "event",
+        "topic": "member_sponsorships.reassigned"
+      }
+    ],
+    "name_suggestions": [
+      "Risk & Continuity Lead",
+      "Head of Risk",
+      "Continuity Keeper"
+    ]
+  }
+}
