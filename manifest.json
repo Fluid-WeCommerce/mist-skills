@@ -2910,6 +2910,17 @@
       "updated_at": "2026-12-23T10:30:00Z"
     },
     {
+      "key": "revenue_head",
+      "version": 14,
+      "path": "bots/revenue_head/v14.json",
+      "sha256": "c06c54495393563328f9f7e0602c53d2b071e87655464103bc6fd0b7da5df45f",
+      "files": {
+        "instructions.md": "e967ac5b8d6f87fa0a84fa2762e0a2e3a31423793183216dc26958d1f82ac729",
+        "persona.md": "de7cd057b3c38503500c3c0aa2b0b93a82a216c28c7271edb28dc13f17f901c0"
+      },
+      "updated_at": "2026-12-31T10:30:00Z"
+    },
+    {
       "key": "supply_chain_lead",
       "version": 7,
       "path": "bots/supply_chain_lead/v7.json",
@@ -3260,6 +3271,17 @@
         "persona.md": "0c86b866b7ef35a64b771097b20542a2a3f8d94e49da853d522205bacf44305d"
       },
       "updated_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "key": "agentic_commerce_lead",
+      "version": 7,
+      "path": "bots/agentic_commerce_lead/v7.json",
+      "sha256": "752d2363a00b6f98ad2a6ea87d7c4a13b660872c34ebdcfe1095d8c251111e81",
+      "files": {
+        "instructions.md": "9ff3447f9e64a2a3ad04f8f4dde7f435abbf8562ad9ed6bfd4801166af192383",
+        "persona.md": "0c86b866b7ef35a64b771097b20542a2a3f8d94e49da853d522205bacf44305d"
+      },
+      "updated_at": "2026-12-31T10:30:00Z"
     },
     {
       "key": "brand_creative_lead",
