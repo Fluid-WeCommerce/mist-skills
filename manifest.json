@@ -2479,6 +2479,28 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "risk_continuity_lead",
+      "version": 1,
+      "path": "bots/risk_continuity_lead/v1.json",
+      "sha256": "b87335eefd32925f3350a916f9f91b7c77b5e0acf2caa2bb1bb56521b5430911",
+      "files": {
+        "instructions.md": "715a48f420073b74135997b527cebc551c4aebe5eb0ffabd9d9f98920c4c58c4",
+        "persona.md": "20c0fddfcf3100bec804234fba3768dcb6f38c0c8f9a821de45c2929727f4d19"
+      },
+      "updated_at": "2026-12-31T12:00:00Z"
+    },
+    {
+      "key": "financial_planning_lead",
+      "version": 4,
+      "path": "bots/financial_planning_lead/v4.json",
+      "sha256": "3449c29f340d7725c7329492de6c65fe87fc84c2e4ca7c38a9183d69b38acbcb",
+      "files": {
+        "instructions.md": "7122b6b31c4ed14e960b4b61e73ce9c84821ba029296f3f9d486293195099bbd",
+        "persona.md": "e3830946198a753e3f17a4ff91643e78f1a9a2598af537c75c3231d08a7280a0"
+      },
+      "updated_at": "2026-12-31T12:00:00Z"
     }
   ]
 }
