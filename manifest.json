@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "compliance/prior-price-check",
+      "name": "Prior price check",
+      "description": "Find every struck-through price and live sale in India and the EU, work out what each item was actually offered at in the 30 days before, flag \"was\" prices that can't be backed up, and clear only the ones you approve.",
+      "category": "compliance",
+      "icon": "tag",
+      "path": "compliance/prior-price-check.md",
+      "updated_at": "2027-01-01T10:30:00Z"
     }
   ],
   "workflows": [
