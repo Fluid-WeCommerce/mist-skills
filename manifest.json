@@ -2479,6 +2479,28 @@
         "persona.md": "d8e64fbae193537ec907f86694024507056f6a5ccf76d13c215573ca1d1e8665"
       },
       "updated_at": "2026-12-19T10:30:00Z"
+    },
+    {
+      "key": "sales_enablement_lead",
+      "version": 1,
+      "path": "bots/sales_enablement_lead/v1.json",
+      "sha256": "b4b244b5fe78144ed16ef65999e47f96ad22f4887e7473243d29c08026e847df",
+      "files": {
+        "instructions.md": "93dd5c51a82f0e8f5d0c1a6c6703d6e556778d6db8d32319abf46f84284cb73d",
+        "persona.md": "308ce520634638813465ded03bc98df632c61953f9af9a9a7e029f44d58a76e0"
+      },
+      "updated_at": "2027-01-01T12:00:00Z"
+    },
+    {
+      "key": "social_selling_coach",
+      "version": 4,
+      "path": "bots/social_selling_coach/v4.json",
+      "sha256": "60ac571f5f43da3730eb1f7147a09d6f76e615d5cc23d164a89f5f1d51afa15e",
+      "files": {
+        "instructions.md": "b6b656d6eb4965b83e056d839dbbb401bad33608d31dc0de33c444150db5c47d",
+        "persona.md": "cdbdfab4a23733db996befea345e44956cbe9db0213f2895172d5b1e58650b7e"
+      },
+      "updated_at": "2027-01-01T12:00:00Z"
     }
   ]
 }
