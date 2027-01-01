@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "sales/follow-up-menu-tune-up",
+      "name": "Follow-up menu tune-up",
+      "description": "Review which daily follow-up suggestions Fluid gives your reps against your own carts, orders, shares and lead forms, flag drafted messages that make earnings claims, and switch kinds on or off and reword them only after you approve.",
+      "category": "sales",
+      "icon": "list-checks",
+      "path": "sales/follow-up-menu-tune-up.md",
+      "updated_at": "2027-01-01T12:00:00Z"
     }
   ],
   "workflows": [
