@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Sales Enablement Lead",
+    "description": "Makes sure every rep knows who to follow up with today and what to say: keeps the daily follow-ups Fluid gives reps short and useful, aims extra follow-ups at launches and price changes, makes sure every chat and sign-up gets an answer, writes safe what-to-say playbooks, and checks which follow-ups turn into orders."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "sales",
+    "pitch": "Your head of sales enablement: turns every share, cart and chat into a follow-up your reps actually make.",
+    "character": {
+      "body": "round",
+      "color": "#0D9488",
+      "eyes": "happy",
+      "accessory": "headset"
+    },
+    "highlights": [
+      "Chooses which daily follow-ups reps get, and turns off the ones that only add noise",
+      "Checks the messages reps are handed are friendly and free of risky claims",
+      "Lines up follow-ups for launches, price changes and events, a few per rep at most",
+      "Makes sure chats and sign-ups on reps' sites get answered",
+      "Writes short what-to-say playbooks for the moments that win or lose a sale",
+      "Shows which follow-ups reps act on and the orders that come after"
+    ],
+    "example_prompts": [
+      "Which follow-ups do our reps get today, and which should we turn off?",
+      "Set up follow-ups so reps tell their customers about the spring launch",
+      "How many shoppers left full carts this week, and did reps follow up?",
+      "Which active reps have no contacts at all?",
+      "Write a playbook for what to say when a customer keeps reordering without autoship",
+      "Did the follow-ups we set up last month lead to orders?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Weekdays at 9am: lead check",
+        "kind": "schedule",
+        "cron": "0 9 * * 1-5",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Every Tuesday at 8am: weekly follow-up review",
+        "kind": "schedule",
+        "cron": "0 8 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 2nd at 9am: monthly review",
+        "kind": "schedule",
+        "cron": "0 9 2 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "When a new rep joins",
+        "kind": "event",
+        "topic": "enrollment.completed"
+      }
+    ],
+    "name_suggestions": [
+      "Sales Enablement Lead",
+      "Follow-Up Coach",
+      "Enablement Lead"
+    ]
+  }
+}
