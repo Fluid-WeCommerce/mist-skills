@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Sustainability & Packaging Lead",
+    "description": "Keeps your packaging and green promises honest and on time: knows what every product ships in, works out how much packaging you send into each state and country for the packaging-fee laws there, catches eco claims on your pages that a regulator would challenge, cuts wasted boxes and split shipments, and tracks your packaging goals with numbers you can publish."
+  },
+  "instructions": {
+    "file": "instructions.md"
+  },
+  "persona": {
+    "file": "persona.md"
+  },
+  "model": "auto",
+  "min_model_tier": "complex",
+  "singleton": true,
+  "listing": {
+    "category": "operations",
+    "pitch": "Your head of sustainability: packaging fee reports on time, eco claims you can defend, and fewer boxes per order.",
+    "character": {
+      "body": "blob",
+      "color": "#15803D",
+      "eyes": "happy",
+      "accessory": "box"
+    },
+    "highlights": [
+      "Keeps one list of what every product ships in, by material and weight",
+      "Works out how much packaging you sent into each state and country from your own orders",
+      "Tracks each packaging-fee law's registration and report dates that apply to you",
+      "Finds eco and recycling claims on your product pages that you can't back up",
+      "Spots orders split into several boxes and shipments sent farther than they need to go",
+      "Measures progress on your packaging goals with figures fit for a sustainability report"
+    ],
+    "example_prompts": [
+      "How much packaging did we ship into California and Oregon last year?",
+      "Which packaging-fee reports are coming due for us?",
+      "Which product pages call something eco-friendly or recyclable?",
+      "How many orders went out in more than one box last month?",
+      "Are we on track to make all our packaging recyclable by 2030?",
+      "Can we still say our jar is recyclable in Europe?"
+    ],
+    "suggested_triggers": [
+      {
+        "label": "Every Tuesday at 9am: claims and shipping check",
+        "kind": "schedule",
+        "cron": "0 9 * * 2",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "On the 5th at 10am: monthly packaging review",
+        "kind": "schedule",
+        "cron": "0 10 5 * *",
+        "timezone": "America/Denver"
+      },
+      {
+        "label": "Each quarter on the 10th at 10am: packaging-law deadlines",
+        "kind": "schedule",
+        "cron": "0 10 10 1,4,7,10 *",
+        "timezone": "America/Denver"
+      }
+    ],
+    "name_suggestions": [
+      "Sustainability Lead",
+      "Packaging Lead",
+      "Green Desk"
+    ]
+  }
+}
