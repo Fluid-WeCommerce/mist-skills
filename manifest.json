@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "marketing/holiday-leftovers-sweep",
+      "name": "Holiday Leftovers Sweep",
+      "description": "Find the holiday sales, struck-through prices and holiday wording still live after the season, and list what to end, keep or rewrite, without changing anything.",
+      "category": "marketing",
+      "icon": "eraser",
+      "path": "marketing/holiday-leftovers-sweep.md",
+      "updated_at": "2027-01-02T10:08:01Z"
     }
   ],
   "workflows": [
