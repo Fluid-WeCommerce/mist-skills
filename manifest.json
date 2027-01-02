@@ -1048,6 +1048,15 @@
       "icon": "file-warning",
       "path": "compliance/unfinished-enrollment-forms.md",
       "updated_at": "2026-12-19T12:30:00Z"
+    },
+    {
+      "slug": "compliance/packaging-fee-figures",
+      "name": "Packaging fee figures",
+      "description": "Work out how much packaging the company shipped into each US state and country in a reporting year, by material, from its own orders and the packaging recorded on each product, with a fill-in list for products still missing packaging, ready for the state packaging-fee (EPR) reports.",
+      "category": "compliance",
+      "icon": "recycle",
+      "path": "compliance/packaging-fee-figures.md",
+      "updated_at": "2027-01-02T12:00:00Z"
     }
   ],
   "workflows": [
